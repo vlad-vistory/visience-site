@@ -1595,7 +1595,7 @@ a.rev-card__firma:hover { text-decoration: underline; }
     </div>
 
     <div class="revs__foot rv rv-d2">
-      <a class="btn btn-ghost" href="https://maps.google.com/?cid=5233500846285127119" target="_blank" rel="noopener noreferrer">Vezi toate recenziile pe Google <span aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost" href="https://maps.google.com/?cid=5233669568134233551" target="_blank" rel="noopener noreferrer">Vezi toate recenziile pe Google <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
@@ -1776,6 +1776,6 @@ a.rev-card__firma:hover { text-decoration: underline; }
   <a href="https://wa.me/40771486499" target="_blank" rel="noopener" class="wsp-bara__wa" aria-label="Scrie-ne pe WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
 </div>
 </main>
-0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]],null,"$L4"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"5O_VfemaGMP8ZIrezuKFY"}
+0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]],null,"$L4"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"rlv_4y9ql5XjCxZ_f7rVE"}
 4:["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]
 7:null
