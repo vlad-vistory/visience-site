@@ -1,6 +1,6 @@
 # Visience
 
-> Visience (Visience Creative Experience SRL) este o agenție de marketing digital și creare site-uri web din Iași, România. Construim website-uri de prezentare, magazine online, branding și identitate vizuală, campanii Google și Meta Ads, SEO și soluții software. 12 ani de experiență, peste 8.200 de leaduri generate în proiecte imobiliare (o parte în colaborare cu Vistory) și peste 1.000 de apartamente vândute în proiectele pe care le-am promovat. Prețuri publice, iar site-urile livrate rămân proprietatea clientului, fără chirie lunară.
+> Visience (Visience Creative Experience SRL) este o agenție de marketing digital și creare site-uri web din Iași, România. Construim website-uri de prezentare, magazine online, branding și identitate vizuală, campanii Google și Meta Ads, SEO și soluții software. 12 ani de experiență, peste 8.200 de leaduri generate în proiecte imobiliare (o parte în colaborare cu Vistory), 10 proiecte imobiliare și peste 1.000 de apartamente vândute în proiectele pe care le-am promovat. La cerere, Visience se ocupă și de vânzarea apartamentelor pentru dezvoltatori. Prețuri publice, iar site-urile livrate rămân proprietatea clientului, fără chirie lunară.
 
 ## Contact
 - Telefon: +40 771 486 499
@@ -27,7 +27,7 @@
 - [Marketing pentru dezvoltatori din Brașov](https://visience.ro/marketing-dezvoltatori-imobiliari-brasov/): aceleași servicii și prețuri, cu datele pieței locale
 - [Marketing pentru dezvoltatori din Constanța](https://visience.ro/marketing-dezvoltatori-imobiliari-constanta/): aceleași servicii și prețuri, cu datele pieței locale
 - Pentru dezvoltatori, Visience lucrează pe etape: teren (analiză de zonă 800€, raport de validare comercială de la 2.500€: ce merită construit, câte unități, la ce preț și dacă merită pornit), proiectare și autorizare (nume, brand, site cu grila de apartamente, tur virtual 3D), construcție și vânzare din șantier (campanii, CRM, vizionări), ultimele apartamente (remarketing, faza următoare)
-- Visience poate prelua și vânzarea: agenți care sună cererile, programează vizionări și duc discuția până la antecontract, cu onorariu lunar și comision stabilite pe proiect
+- Visience se ocupă și de vânzarea apartamentelor, la cerere: agenții sună cererile, programează vizionările și duc discuția până la antecontract, cu onorariu lunar și comision la vânzare, stabilite pe proiect
 - Raportare până la antecontract: cereri pe canal, cost pe cerere, cereri calificate, vizionări, antecontracte; exemplu, un ansamblu din Iași, iulie–octombrie 2026: 978 de cereri unice, ~9% vizionări, 9 antecontracte. Conturile de reclame, datele din CRM, site-ul și materialele sunt pe firma clientului
 - [Prețuri publice pentru toate serviciile](https://visience.ro/preturi/)
 - [Preț site de prezentare](https://visience.ro/pret-site-de-prezentare/): de la 500€ la 2.500€, plus costurile an de an după lansare
@@ -75,7 +75,9 @@
 - Cameo Residence (complex rezidențial, în colaborare cu Vistory): identitate de proiect, materiale de vânzare tipărite, conținut pentru social media
 - Vlaicu 87 (proiect rezidențial, în colaborare cu Vistory): site cu planuri pe tipologii de apartamente și sistemul prin care cererile ajung în CRM
 - Lapis Residence și Onyx (Dealul Galata, Iași): campaniile Meta făcute de Visience, câte una pentru fiecare ofertă, cu machete în patru formate, remarketing și raport la final
-- Picolina Bucium și Armur Design (Iași, în colaborare cu Vistory): campanii PPC, branding și social media
+- Evergreen Towers (Iași, în colaborare cu Vistory): peste 6.600 de lead-uri și peste 400 de apartamente vândute în 3 ani
+- Picolina Bucium (Iași, în colaborare cu Vistory): campanii PPC, branding și social media, peste 1.000 de lead-uri în 5 luni
+- Armur Design (Iași, în colaborare cu Vistory): campanii PPC, branding și social media, peste 600 de lead-uri în 5 luni și 10 case de 350.000€ vândute
 - 4Biz Properties (consultanță imobiliară comercială): site, identitate și comunicare pe LinkedIn pentru birouri și spații industriale
 
 ## Ghiduri pentru dezvoltatori imobiliari
