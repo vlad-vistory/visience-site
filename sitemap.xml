@@ -526,6 +526,11 @@
 <priority>0.5</priority>
 </url>
 <url>
+<loc>https://visience.ro/proiecte/bucegii-la-fereastra/</loc>
+<changefreq>yearly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
 <loc>https://visience.ro/proiecte/solutii-alpensam/</loc>
 <changefreq>yearly</changefreq>
 <priority>0.5</priority>
@@ -701,6 +706,11 @@
 <priority>0.5</priority>
 </url>
 <url>
+<loc>https://visience.ro/en/projects/bucegii-la-fereastra/</loc>
+<changefreq>yearly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
 <loc>https://visience.ro/en/projects/solutii-alpensam/</loc>
 <changefreq>yearly</changefreq>
 <priority>0.5</priority>
@@ -872,6 +882,11 @@
 </url>
 <url>
 <loc>https://visience.ro/fr/projets/carmangeria-evei/</loc>
+<changefreq>yearly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://visience.ro/fr/projets/bucegii-la-fereastra/</loc>
 <changefreq>yearly</changefreq>
 <priority>0.5</priority>
 </url>
