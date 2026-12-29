@@ -13,6 +13,7 @@
 :HL["/_next/static/media/a218039a3287bcfd-s.p.43zbiuwnnoiok.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/c875c6f5d3e977ac-s.p.1h18_wedhzk4h.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/e2334d715941921e-s.p.3o_v2fun1jzxk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2ax81x8v0hmw7.css","style"]
 :HL["https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css","style"]
 2:["$","link",null,{"rel":"stylesheet","href":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"}]
 3:T987,(function(){
@@ -33,13 +34,13 @@
   if(p)apply(!!p.a,!!p.m);
   gtag('js',new Date());gtag('config','GT-MJWWD7S8');
   var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=GT-MJWWD7S8';var f=document.getElementsByTagName('script')[0];f.parentNode.insertBefore(s,f);
-})();0:{"P":null,"c":["","creare-site-prezentare-bucuresti",""],"q":"","i":false,"f":[[["",{"children":["creare-site-prezentare-bucuresti",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1fkw942u-_dr5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/24ag4weogx3og.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"poppins_4a4fd412-module__BJHxKW__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","as":"style","href":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css';document.head.appendChild(l);})();"}}],["$","noscript",null,{"children":"$2"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{},null,false,null]},null,false,"$@7"]},null,false,null],"$L8",false]],"m":"$undefined","G":["$9",["$La"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"HwwfSI3j_Dd4xc6zbdrCS"}
+})();0:{"P":null,"c":["","creare-site-prezentare-bucuresti",""],"q":"","i":false,"f":[[["",{"children":["creare-site-prezentare-bucuresti",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1fkw942u-_dr5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/24ag4weogx3og.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"poppins_4a4fd412-module__BJHxKW__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","as":"style","href":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css';document.head.appendChild(l);})();"}}],["$","noscript",null,{"children":"$2"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{},null,false,null]},null,false,"$@7"]},null,false,null],"$L8",false]],"m":"$undefined","G":["$9",["$La"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"suN1kaTyzXdDx1FUEvKZ3"}
 c:I[36621,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 17:I[39756,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 18:I[37457,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
-1d:I[97367,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"ViewportBoundary"]
-1f:I[97367,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"MetadataBoundary"]
-20:"$Sreact.suspense"
+1e:I[97367,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"ViewportBoundary"]
+20:I[97367,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"MetadataBoundary"]
+21:"$Sreact.suspense"
 b:T698,{"@context":"https://schema.org","@graph":[{"@type":["Organization","LocalBusiness","ProfessionalService"],"@id":"https://visience.ro/#organization","name":"Visience","legalName":"Visience Creative Experience SRL","url":"https://visience.ro/","logo":{"@type":"ImageObject","url":"https://visience.ro/media/sigla-mark-visience-new-colors.avif","width":1276,"height":267},"description":"Agenție de marketing digital și creare site-uri web din Iași. Branding, website-uri, magazine online, social media, Google și Meta Ads, SEO. 12 ani de experiență.","slogan":"Nu facem doar website-uri. Transformăm companii.","foundingDate":"2014","telephone":"+40771486499","email":"contact@visience.ro","priceRange":"€€€","vatID":"RO44755311","taxID":"44755311","areaServed":[{"@type":"Country","name":"România"},{"@type":"City","name":"Iași"},{"@type":"City","name":"București"},{"@type":"City","name":"Timișoara"},{"@type":"City","name":"Cluj-Napoca"},{"@type":"City","name":"Suceava"},{"@type":"City","name":"Bacău"}],"address":{"@type":"PostalAddress","streetAddress":"Bulevardul Nicolae Iorga 18, sc. 904A, ap. 19","addressLocality":"Iași","addressRegion":"Iași","postalCode":"700224","addressCountry":"RO"},"geo":{"@type":"GeoCoordinates","latitude":47.145365,"longitude":27.582157},"hasMap":"https://maps.google.com/?cid=5233669568134233551","sameAs":["https://www.facebook.com/visience.ro","https://www.instagram.com/visience.ro","https://www.tiktok.com/@visience.ro"],"knowsLanguage":["ro"]},{"@type":"WebSite","@id":"https://visience.ro/#website","url":"https://visience.ro/","name":"Visience","publisher":{"@id":"https://visience.ro/#organization"},"inLanguage":"ro-RO"}]}d:T1090,<header class="nav" id="nav" role="banner">
   <div class="wrap nav__in">
     <a href="/" class="nav__logo" aria-label="Visience — Acasă">
@@ -122,7 +123,7 @@ b:T698,{"@context":"https://schema.org","@graph":[{"@type":["Organization","Loca
     </div>
   </div>
 </nav>
-e:T2272,<footer class="footer" role="contentinfo">
+e:T2256,<footer class="footer" role="contentinfo">
   <div class="wrap">
 
     <div class="footer__grid">
@@ -204,8 +205,8 @@ e:T2272,<footer class="footer" role="contentinfo">
         <ul class="footer__links">
           <li><a href="/creare-site-prezentare/">Creare site de prezentare</a></li>
           <li><a href="/creare-site-prezentare-iasi/">Creare site Iași</a></li>
-          <li><a href="/creare-site-prezentare-bacau/">Creare site de prezentare Bacău</a></li>
-          <li><a href="/creare-site-prezentare-bucuresti/">Creare site de prezentare București</a></li>
+          <li><a href="/creare-site-prezentare-bacau/">Creare site Bacău</a></li>
+          <li><a href="/creare-site-prezentare-bucuresti/">Creare site București</a></li>
           <li><a href="/creare-magazin-online/">Creare magazin online</a></li>
           <li><a href="/site-fonduri-europene/">Site pentru fonduri europene</a></li>
           <li><a href="/branding-identitate-vizuala/">Branding &amp; identitate</a></li>
@@ -690,330 +691,52 @@ f:Tf55,<header class="nav" id="nav" role="banner">
 </footer>
 4:["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$b"}}],["$","$Lc",null,{"headerRo":"$d","footerRo":"$e","headerEn":"$f","footerEn":"$10","headerFr":"$11","footerFr":"$12","headerReclama":"<header class=\"nav nav--lp\" id=\"nav\" role=\"banner\">\r\n  <div class=\"wrap nav__in\">\r\n    <span class=\"nav__logo\">\r\n      <img class=\"nav__logo-img nav__logo-img--light\" src=\"/media/sigla-mark-visience-new-colors.avif\"\r\n           alt=\"Visience\" width=\"160\" height=\"30\" fetchpriority=\"high\">\r\n      <img class=\"nav__logo-img nav__logo-img--dark\" src=\"/media/sigla-visience-dark.avif\"\r\n           alt=\"\" aria-hidden=\"true\" width=\"160\" height=\"30\">\r\n    </span>\r\n\r\n    <div class=\"nlp\">\r\n      <a href=\"tel:+40771486499\" class=\"nlp__tel\" aria-label=\"Sună la 0771 486 499\">\r\n        <i class=\"fas fa-phone\" aria-hidden=\"true\"></i><span>0771 486 499</span>\r\n      </a>\r\n      <a href=\"https://wa.me/40771486499\" target=\"_blank\" rel=\"noopener\" class=\"nlp__wa\" aria-label=\"Scrie pe WhatsApp\">\r\n        <i class=\"fab fa-whatsapp\" aria-hidden=\"true\"></i><span>WhatsApp</span>\r\n      </a>\r\n    </div>\r\n  </div>\r\n</header>\r\n","footerReclama":"$13","children":"$L14"}],"$L15","$L16"]}]
 5:["$","$1","c",{"children":[null,["$","$L17",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L18",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-19:Td9a,{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://visience.ro/creare-site-prezentare-bucuresti/#service","name":"Creare site de prezentare în București","serviceType":"Creare site de prezentare și web design","description":"Creare site de prezentare pentru firme din București: landing page, site de companie, site portofoliu sau site premium cu design custom. Colaborare integral online, cu SEO tehnic și CMS editabil.","url":"https://visience.ro/creare-site-prezentare-bucuresti/","provider":{"@id":"https://visience.ro/#organization"},"areaServed":[{"@type":"City","name":"București"},{"@type":"Country","name":"România"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EUR","lowPrice":"500","highPrice":"2500","offerCount":"4"}},{"@type":"FAQPage","@id":"https://visience.ro/creare-site-prezentare-bucuresti/#faq","mainEntity":[{"@type":"Question","name":"De ce aș lucra cu o agenție din Iași și nu din București?","acceptedAnswer":{"@type":"Answer","text":"Pentru că primești aceeași calitate, dar fără suprataxa unei agenții mari din Capitală. Lucrăm de 12 ani, avem peste 120 de proiecte livrate și colaborăm integral online — deci pentru tine nu se schimbă nimic la nivel de experiență, doar la nivel de preț. În plus, nu pierzi timp cu ședințe față în față prin traficul din București."}},{"@type":"Question","name":"Cât costă un site de prezentare pentru o firmă din București?","acceptedAnswer":{"@type":"Answer","text":"Pornește de la 500€ pentru un landing page de campanie, de la 750€ pentru un site de prezentare și de la 2.500€ pentru unul premium cu design la comandă. Prețurile sunt aceleași pentru toți clienții, indiferent de oraș. Primești o ofertă clară în 24 de ore, fără obligații."}},{"@type":"Question","name":"În cât timp e gata site-ul?","acceptedAnswer":{"@type":"Answer","text":"Depinde de câte pagini are și de cât de repede primim textele și pozele. Termenul exact ți-l dăm în ofertă, după ce vedem proiectul, și îl respectăm. De regulă mergem mai repede decât se așteaptă clientul."}},{"@type":"Question","name":"O să apară site-ul meu în Google pentru căutări din București?","acceptedAnswer":{"@type":"Answer","text":"Site-ul e construit corect tehnic și optimizat SEO din start. Dar Bucureștiul e o piață foarte competitivă — pentru poziții serioase în căutări recomandăm și optimizarea SEO continuă, munca lunară care te urcă efectiv peste concurență."}},{"@type":"Question","name":"Pot să modific singur site-ul după predare?","acceptedAnswer":{"@type":"Answer","text":"Da. Îl construim pe un sistem simplu de administrare și îți dăm un ghid video la final, ca să schimbi texte, poze și prețuri fără ajutor. Pentru orice blocaj, suntem la un mesaj distanță."}},{"@type":"Question","name":"Am deja un site. Merită să-l refac?","acceptedAnswer":{"@type":"Answer","text":"Dacă e vechi, lent sau nu-ți aduce cereri, aproape sigur da — în București un site slab te costă clienți în fiecare zi. Ne uităm împreună la ce ai și îți spunem cinstit dacă merită reconstruit de la zero sau doar îmbunătățit."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Creare site de prezentare București","item":"https://visience.ro/creare-site-prezentare-bucuresti/"}]}]}6:["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$19"}}],"$L1a"],null,"$L1b"]}]
-1c:[]
-7:"$W1c"
-8:["$","$1","h",{"children":[null,["$","$L1d",null,{"children":"$L1e"}],["$","div",null,{"hidden":true,"children":["$","$L1f",null,{"children":["$","$20",null,{"name":"Next.Metadata","children":"$L21"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+19:T1106,{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://visience.ro/creare-site-prezentare-bucuresti/#service","name":"Creare site în București","serviceType":"Creare site de prezentare și web design","description":"Site de prezentare pentru firme din București și Ilfov, de la 750€. Vezi ce intră în fiecare variantă, cât plătești pe an și site-uri făcute de noi.","url":"https://visience.ro/creare-site-prezentare-bucuresti/","provider":{"@id":"https://visience.ro/#organization"},"areaServed":[{"@type":"City","name":"București"},{"@type":"AdministrativeArea","name":"Ilfov"},{"@type":"Country","name":"România"}],"offers":{"@type":"AggregateOffer","priceCurrency":"EUR","lowPrice":"500","highPrice":"2500","offerCount":"4"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Prețuri site de prezentare","itemListElement":[{"@type":"Offer","name":"Landing page de campanie","price":"500","priceCurrency":"EUR","description":"O singură pagină, cu formular și măsurarea conversiilor.","itemOffered":{"@type":"Service","name":"Landing page de campanie"}},{"@type":"Offer","name":"Website Basic","price":"750","priceCurrency":"EUR","description":"Până la 6 pagini, blog, galerie, GDPR și cookies, SEO de bază.","itemOffered":{"@type":"Service","name":"Website Basic"}},{"@type":"Offer","name":"Website Standard","price":"1200","priceCurrency":"EUR","description":"Design după analiza concurenței, SEO on-site complet, 10 pagini pentru orașe sau cartiere, 10 articole.","itemOffered":{"@type":"Service","name":"Website Standard"}},{"@type":"Offer","name":"Website Premium","price":"2500","priceCurrency":"EUR","description":"Trei variante de design pentru prima pagină, animații, analiza publicului, texte scrise pentru Google.","itemOffered":{"@type":"Service","name":"Website Premium"}}]}},{"@type":"FAQPage","@id":"https://visience.ro/creare-site-prezentare-bucuresti/#faq","mainEntity":[{"@type":"Question","name":"Cât costă un site de prezentare în București?","acceptedAnswer":{"@type":"Answer","text":"Un site de prezentare costă 750€ varianta Basic, 1.200€ varianta Standard și 2.500€ varianta Premium. O pagină de campanie costă 500€. Domeniul și găzduirea se plătesc separat, 100€ pe an."}},{"@type":"Question","name":"În cât timp este gata site-ul?","acceptedAnswer":{"@type":"Answer","text":"De regulă, varianta Basic este gata în 2–4 săptămâni, Standard în 3–6 săptămâni și Premium în 4–8 săptămâni. Termenul exact îl scriem în ofertă, după ce vedem proiectul, și îl respectăm."}},{"@type":"Question","name":"Aveți birou în București?","acceptedAnswer":{"@type":"Answer","text":"Biroul nostru este în Iași, pe Bulevardul Nicolae Iorga 18. Cu firmele din București lucrăm la telefon, pe e-mail și prin apeluri video."}},{"@type":"Question","name":"Am deja un site. Îl reparați sau faceți unul nou?","acceptedAnswer":{"@type":"Answer","text":"Putem face oricare dintre ele. Reparațiile și optimizările costă 60€ pe oră, iar un site nou pornește de la 750€. După ce vedem site-ul, îți spunem ce merită făcut."}},{"@type":"Question","name":"Faceți și campanii Google și Meta?","acceptedAnswer":{"@type":"Answer","text":"Da. Administrarea costă 200€ pe lună pentru fiecare platformă, pe minimum 3 luni. Configurarea costă 200€ și este gratuită la un contract pe 12 luni. Bugetul de reclamă se plătește separat."}},{"@type":"Question","name":"Faceți și magazine online pentru firme din București?","acceptedAnswer":{"@type":"Answer","text":"Da, de la 1.000€. Variantele, plățile și curierii sunt pe pagina creare magazin online București."}},{"@type":"Question","name":"Putem plăti site-ul din fonduri europene?","acceptedAnswer":{"@type":"Answer","text":"Da, dacă finanțarea firmei tale acoperă această cheltuială. Pentru dosar îți trimitem în 24 de ore o ofertă defalcată pe servicii. Pașii sunt pe pagina site prin fonduri europene."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Servicii","item":"https://visience.ro/#servicii"},{"@type":"ListItem","position":3,"name":"Creare site București","item":"https://visience.ro/creare-site-prezentare-bucuresti/"}]}]}6:["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$19"}}],"$L1a"],["$L1b"],"$L1c"]}]
+1d:[]
+7:"$W1d"
+8:["$","$1","h",{"children":[null,["$","$L1e",null,{"children":"$L1f"}],["$","div",null,{"hidden":true,"children":["$","$L20",null,{"children":["$","$21",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
 a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
-22:I[27961,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
-23:I[11015,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
-25:I[97367,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
+23:I[27961,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
+24:I[11015,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
+26:I[97367,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
 14:["$","$L17",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L18",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]
-15:["$","$L22",null,{}]
-16:["$","$L23",null,{}]
-24:T6ebe,<style>
-.csi-hero {
-  position: relative;
-  padding: calc(var(--nav-h) + 86px) 0 84px;
-  background: var(--ink);
-  color: var(--white);
-  overflow: hidden;
-}
-.csi-hero::before {
-  content: '';
-  position: absolute;
-  top: -120px; right: -160px;
-  width: 560px; height: 560px;
-  background: radial-gradient(circle, rgba(155,195,26,.16) 0%, transparent 62%);
-  pointer-events: none;
-}
-.csi-hero > .wrap { position: relative; z-index: 1; max-width: 920px; }
-.csi-breadcrumbs {
-  font-family: var(--f-m);
-  font-size: 11px;
-  color: rgba(255,255,255,.4);
-  letter-spacing: .05em;
-  margin-bottom: 26px;
-}
-.csi-breadcrumbs a { color: rgba(255,255,255,.55); transition: color .2s; }
-.csi-breadcrumbs a:hover { color: var(--acc2); }
-.csi-breadcrumbs .sep { margin: 0 9px; opacity: .4; }
-.csi-hero .eyebrow { color: var(--acc2); margin-bottom: 18px; }
-.csi-hero__h1 {
-  font-family: var(--f-d);
-  font-weight: 800;
-  font-size: clamp(36px, 5.4vw, 68px);
-  line-height: 1.0;
-  letter-spacing: -.035em;
-  margin-bottom: 24px;
-}
-.csi-hero__h1 .acc {
-  background: var(--acc);
-  color: var(--acc-ink);
-  padding: 0 12px 4px;
-  border-radius: 12px;
-  display: inline-block;
-  line-height: 1.05;
-}
-.csi-hero__lead {
-  font-size: 18px;
-  line-height: 1.74;
-  color: rgba(255,255,255,.7);
-  font-weight: 300;
-  max-width: 660px;
-  margin-bottom: 34px;
-}
-.csi-hero__acts { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 56px; }
-.csi-hero__stats {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 36px;
-  padding-top: 38px;
-  border-top: 1px solid rgba(255,255,255,.1);
-}
-.csi-hero__stat .n, .csi-hero__stat .l { display: block; }
-.csi-hero__stat .n {
-  font-family: var(--f-d);
-  font-weight: 800;
-  font-size: clamp(26px, 3.6vw, 40px);
-  color: var(--acc2);
-  letter-spacing: -.03em;
-  line-height: 1;
-  margin-bottom: 8px;
-}
-.csi-hero__stat .l {
-  font-family: var(--f-m);
-  font-size: 10px;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: rgba(255,255,255,.5);
-}
-
-.csi-sec { padding: clamp(64px, 9vw, 108px) 0; }
-.csi-sec.bg-white { background: var(--white); }
-.csi-sec.bg-cream { background: var(--cream); }
-.csi-sec.bg-cream2 { background: var(--cream2); }
-.csi-head { max-width: 760px; margin-bottom: 52px; }
-.csi-head.center { margin-left: auto; margin-right: auto; text-align: center; }
-.csi-head h2 { margin-bottom: 16px; }
-.csi-head h2 .hi { color: var(--mid); font-style: italic; font-weight: 300; }
-.csi-head .acc { color: var(--acc-deep); }
-
-.csi-prose { max-width: 820px; }
-.csi-prose p {
-  font-size: 16px;
-  line-height: 1.85;
-  color: var(--mid);
-  font-weight: 300;
-  margin-bottom: 18px;
-}
-.csi-prose p strong { color: var(--ink); font-weight: 600; }
-.csi-prose a { color: var(--acc-deep); border-bottom: 1px solid var(--acc); }
-.csi-prose a:hover { opacity: .7; }
-
-.csi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-.csi-card {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--rlg);
-  padding: 30px 26px 28px;
-  transition: transform .3s, border-color .3s, box-shadow .3s;
-}
-.csi-sec.bg-white .csi-card { background: var(--cream); }
-.csi-card:hover {
-  transform: translateY(-4px);
-  border-color: rgba(155,195,26,.3);
-  box-shadow: 0 18px 36px rgba(17,16,16,.06);
-}
-.csi-card__ico {
-  width: 48px; height: 48px;
-  border-radius: 12px;
-  background: var(--acc-bg);
-  color: var(--acc-deep);
-  display: flex; align-items: center; justify-content: center;
-  font-size: 20px;
-  margin-bottom: 20px;
-}
-.csi-card h3 {
-  font-family: var(--f-d);
-  font-weight: 700;
-  font-size: 17px;
-  letter-spacing: -.015em;
-  margin-bottom: 10px;
-  line-height: 1.25;
-}
-.csi-card p { font-size: 13px; color: var(--mid); line-height: 1.7; font-weight: 300; }
-
-.csi-types { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-.csi-type {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--rlg);
-  padding: 32px 30px;
-  display: flex;
-  gap: 22px;
-  align-items: flex-start;
-}
-.csi-type__n {
-  font-family: var(--f-d);
-  font-weight: 800;
-  font-size: 28px;
-  color: var(--acc-deep);
-  line-height: 1;
-  flex-shrink: 0;
-}
-.csi-type h3 {
-  font-family: var(--f-d);
-  font-weight: 700;
-  font-size: 19px;
-  letter-spacing: -.015em;
-  margin-bottom: 8px;
-}
-.csi-type p { font-size: 13.5px; color: var(--mid); line-height: 1.72; font-weight: 300; }
-
-.csi-porto { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
-.csi-shot {
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  overflow: hidden;
-  background: var(--cream2);
-}
-.csi-shot__img { aspect-ratio: 16 / 10; overflow: hidden; }
-.csi-shot__img img {
-  width: 100%; height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform .6s cubic-bezier(.25,.46,.45,.94);
-}
-.csi-shot:hover .csi-shot__img img { transform: scale(1.04); }
-.csi-shot__cap {
-  padding: 16px 20px;
-  font-size: 13px;
-  color: var(--mid);
-  font-weight: 300;
-}
-.csi-shot__cap strong { color: var(--ink); font-weight: 600; display: block; margin-bottom: 2px; font-family: var(--f-d); }
-
-.csi-pr { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
-.csi-pr-card {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--rlg);
-  padding: 28px 24px 24px;
-  position: relative;
-  display: flex;
-  flex-direction: column;
-}
-.csi-pr-card.feat { background: var(--ink); color: var(--white); border-color: var(--ink); }
-.csi-pr-card__badge {
-  position: absolute; top: -11px; left: 24px;
-  background: var(--acc); color: var(--acc-ink);
-  font-family: var(--f-m); font-size: 9px; font-weight: 600;
-  letter-spacing: .12em; text-transform: uppercase;
-  padding: 5px 12px; border-radius: 100px;
-}
-.csi-pr-card__name {
-  font-family: var(--f-m); font-size: 11px; letter-spacing: .12em;
-  text-transform: uppercase; color: var(--mid); margin-bottom: 10px;
-}
-.csi-pr-card.feat .csi-pr-card__name { color: rgba(255,255,255,.5); }
-.csi-pr-card__price {
-  font-family: var(--f-d); font-weight: 800; font-size: 32px;
-  letter-spacing: -.03em; color: var(--acc-deep); line-height: 1; margin-bottom: 14px;
-}
-.csi-pr-card__desc { font-size: 13px; line-height: 1.65; color: var(--mid); font-weight: 300; }
-.csi-pr-card.feat .csi-pr-card__desc { color: rgba(255,255,255,.6); }
-.csi-pr-note { text-align: center; max-width: 720px; margin: 32px auto 0; font-size: 14px; color: var(--mid); font-weight: 300; }
-.csi-pr-note a { color: var(--acc-deep); border-bottom: 1px solid var(--acc); }
-
-.csi-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-.csi-step { border-top: 2px solid var(--acc); padding-top: 22px; }
-.csi-step__n { font-family: var(--f-m); font-size: 11px; letter-spacing: .14em; color: var(--light); margin-bottom: 12px; }
-.csi-step h3 { font-family: var(--f-d); font-weight: 700; font-size: 17px; margin-bottom: 8px; letter-spacing: -.01em; }
-.csi-step p { font-size: 13px; color: var(--mid); line-height: 1.7; font-weight: 300; }
-
-.csi-faq { max-width: 860px; margin: 0 auto; border-top: 1px solid var(--border); }
-.csi-faq details { border-bottom: 1px solid var(--border); padding: 22px 0; }
-.csi-faq summary {
-  font-family: var(--f-d); font-weight: 700; font-size: 17px;
-  letter-spacing: -.01em; color: var(--ink); cursor: pointer;
-  list-style: none; display: flex; justify-content: space-between;
-  align-items: center; gap: 16px; transition: color .2s;
-}
-.csi-faq summary::-webkit-details-marker { display: none; }
-.csi-faq summary::after {
-  content: '+'; font-family: var(--f-d); font-size: 26px; font-weight: 300;
-  color: var(--acc-deep); transition: transform .3s; flex-shrink: 0; line-height: 1;
-}
-.csi-faq details[open] summary::after { transform: rotate(45deg); }
-.csi-faq summary:hover { color: var(--acc-deep); }
-.csi-faq details p { margin-top: 14px; font-size: 14px; color: var(--mid); line-height: 1.75; font-weight: 300; max-width: 760px; }
-
-.csi-cta {
-  padding: clamp(70px, 10vw, 120px) 0;
-  background: var(--ink);
-  color: var(--white);
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-}
-.csi-cta::before {
-  content: '';
-  position: absolute;
-  top: -100px; left: 50%; transform: translateX(-50%);
-  width: 460px; height: 320px;
-  background: radial-gradient(circle, rgba(155,195,26,.22) 0%, transparent 70%);
-  pointer-events: none;
-}
-.csi-cta > .wrap { position: relative; z-index: 1; max-width: 680px; }
-.csi-cta__h { color: var(--white); margin-bottom: 18px; }
-.csi-cta__h .acc { color: var(--acc2); font-style: italic; font-weight: 300; }
-.csi-cta__p { color: rgba(255,255,255,.6); font-size: 16px; line-height: 1.7; font-weight: 300; max-width: 520px; margin: 0 auto 34px; }
-.csi-cta__acts { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-
-@media (max-width: 1024px) {
-  .csi-hero__stats { grid-template-columns: repeat(2, 1fr); gap: 28px; }
-  .csi-grid { grid-template-columns: repeat(2, 1fr); }
-  .csi-pr { grid-template-columns: repeat(2, 1fr); }
-  .csi-steps { grid-template-columns: repeat(2, 1fr); }
-}
-@media (max-width: 640px) {
-  .csi-hero__stats { grid-template-columns: 1fr 1fr; gap: 20px; }
-  .csi-grid, .csi-types, .csi-porto, .csi-pr, .csi-steps { grid-template-columns: 1fr; }
-  .csi-hero__acts .btn, .csi-cta__acts .btn { width: 100%; justify-content: center; }
-}
-</style>
-
-
-<main id="main">
+15:["$","$L23",null,{}]
+16:["$","$L24",null,{}]
+25:T3bdb,<main id="main">
 
 <section class="csi-hero" aria-labelledby="csi-h1">
   <div class="line-bg" aria-hidden="true">
     <svg width="100%" height="100%" preserveAspectRatio="none">
-      <line x1="0" y1="18%" x2="100%" y2="76%"/>
-      <line x1="0" y1="72%" x2="100%" y2="14%"/>
-      <line x1="20%" y1="0" x2="88%" y2="100%"/>
-      <line x1="76%" y1="0" x2="10%" y2="100%"/>
+      <line x1="0" y1="20%" x2="100%" y2="62%"/>
+      <line x1="0" y1="60%" x2="100%" y2="16%"/>
+      <line x1="22%" y1="0" x2="76%" y2="100%"/>
+      <line x1="68%" y1="0" x2="16%" y2="100%"/>
     </svg>
   </div>
-
   <div class="wrap">
     <nav class="csi-breadcrumbs" aria-label="Breadcrumbs">
       <a href="/">Acasă</a><span class="sep">/</span>
       <a href="/#servicii">Servicii</a><span class="sep">/</span>
-      <span>Creare site de prezentare București</span>
+      <span>Creare site București</span>
     </nav>
 
-
-    <h1 class="csi-hero__h1" id="csi-h1">
-      Creare site de prezentare<br>
-      <span class="acc">în București</span>
+    <h1 class="csi-hero__h1 csi-hero__h1--sp" id="csi-h1">
+      Creare site în București<br>
+      <span class="acc">de la 750€</span>
     </h1>
 
-    <p class="csi-hero__lead">
-      În <strong style="color:#fff;font-weight:500">București</strong> concurența online e uriașă, iar agențiile mari cer prețuri pe măsură. Visience îți face un site de prezentare la același nivel de calitate, dar la un tarif corect, totul online, fără să te plimbi prin trafic la ședințe. De la landing page la site complet de companie, construim platforma care te scoate în față.
-    </p>
+    <p class="csi-hero__lead">Un site de prezentare costă între 750€ și 2.500€, în funcție de pagini, de SEO și de design. Îl plătești o dată și rămâne al firmei tale.</p>
 
     <div class="csi-hero__acts">
-      <a href="/contact/" class="btn btn-solid">Cere ofertă pentru site</a>
-      <a href="tel:+40771486499" class="btn btn-ghost" style="border-color:rgba(255,255,255,.25);color:#fff">+40 771 486 499</a>
+      <a href="/contact/" class="btn btn-solid">Cere ofertă</a>
+      <a href="#preturi" class="btn btn-ghost" style="border-color:rgba(255,255,255,.25);color:#fff">Vezi prețurile</a>
     </div>
 
     <div class="csi-hero__stats">
-      <div class="csi-hero__stat"><span class="n">120+</span><span class="l">Site-uri livrate</span></div>
-      <div class="csi-hero__stat"><span class="n">12 ani</span><span class="l">Experiență web design</span></div>
-      <div class="csi-hero__stat"><span class="n">100%</span><span class="l">Colaborare online</span></div>
-      <div class="csi-hero__stat"><span class="n">2–4 săpt.</span><span class="l">Termen de livrare</span></div>
+      <div class="csi-hero__stat"><span class="n">500€</span><span class="l">landing page de campanie</span></div>
+      <div class="csi-hero__stat"><span class="n">2–4</span><span class="l">săptămâni, de regulă</span></div>
+      <div class="csi-hero__stat"><span class="n">100€</span><span class="l">pe an, domeniu și găzduire</span></div>
+      <div class="csi-hero__stat"><span class="n">120+</span><span class="l">proiecte livrate</span></div>
     </div>
   </div>
 </section>
@@ -1022,167 +745,95 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
 <section class="csi-sec bg-white">
   <div class="wrap">
     <div class="csi-head rv">
-      <h2 class="dd dd-lg">Un <span class="acc">site de prezentare</span> pentru afacerea ta din București</h2>
-    </div>
-    <div class="csi-prose rv">
-      <p>În București, aproape orice afacere are deja un site, deci nu contează întrebarea „am sau n-am site" contează, ci „arată site-ul meu mai bine și convinge mai repede decât al concurenței?". Un <strong>site de prezentare</strong> gândit corect e diferența dintre un vizitator care închide tab-ul în trei secunde și unul care îți lasă un mesaj. Fie că ai nevoie de <strong>creare site</strong> pentru un business nou, fie că vrei să înlocuiești un site vechi care nu mai aduce nimic, contează ca fiecare detaliu să lucreze pentru tine.</p>
-      <p>Îți spunem direct: <strong>Visience e o agenție din Iași</strong>, nu din București. Și tocmai de aici vine avantajul tău: primești calitatea și atenția unei echipe cu 12 ani de experiență, dar fără să plătești suprataxa unei agenții mari din Capitală. Toată <strong>crearea site-ului de prezentare</strong> se face online: ne auzim la telefon, discutăm pe video, aprobi etapele din fața laptopului. Am livrat deja peste 120 de proiecte pentru clienți din București, din țară și din străinătate exact așa.</p>
-      <p>Nu-ți cerem să crezi pe cuvânt. Ai <a href="/preturi/">toate prețurile</a> afișate public și <a href="/portofoliu/">portofoliul complet</a> la un click. Iar dacă îți trebuie și <a href="/creare-magazin-online/">un magazin online</a> sau <a href="/optimizare-seo/">optimizare SEO</a> ca să concurezi serios în București, le facem tot noi.</p>
-    </div>
-  </div>
-</section>
-
-
-<section class="csi-sec bg-cream">
-  <div class="wrap">
-    <div class="csi-head rv">
-      <h2 class="dd dd-lg">Ce include un <span class="acc">site de prezentare</span> de la Visience</h2>
-      <p class="body-lg" style="margin-top:14px">Un proiect complet, gata de folosit, nu o machetă frumoasă care nu aduce clienți.</p>
-    </div>
-    <div class="csi-grid rv rv-d1">
-      <div class="csi-card">
-        <div class="csi-card__ico"><i class="fas fa-mobile-screen"></i></div>
-        <h3>Impecabil pe mobil</h3>
-        <p>Bucureștenii cumpără de pe telefon, în metrou și pe fugă. Site-ul se încarcă rapid și arată perfect pe orice ecran.</p>
-      </div>
-      <div class="csi-card">
-        <div class="csi-card__ico"><i class="fas fa-magnifying-glass-chart"></i></div>
-        <h3>Construit pentru Google</h3>
-        <p>Cu piața aglomerată din București, SEO tehnic nu e opțional. Îl punem în site din prima linie de cod, ca să ai o șansă reală.</p>
-      </div>
-      <div class="csi-card">
-        <div class="csi-card__ico"><i class="fas fa-pen-to-square"></i></div>
-        <h3>Îl controlezi tu</h3>
-        <p>Panou simplu de administrare: schimbi texte, oferte și poze singur, fără să suni la un programator de fiecare dată.</p>
-      </div>
-      <div class="csi-card">
-        <div class="csi-card__ico"><i class="fas fa-gauge-high"></i></div>
-        <h3>Rapid și sigur</h3>
-        <p>Viteză mare, SSL, backup și protecție anti-spam. Un site care rezistă și când ai un vârf de trafic dintr-o campanie.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<section class="csi-sec bg-white">
-  <div class="wrap">
-    <div class="csi-head rv">
-      <h2 class="dd dd-lg">Ce fel de <span class="acc">site-uri</span> facem pentru București</h2>
-    </div>
-    <div class="csi-types rv rv-d1">
-      <div class="csi-type">
-        <span class="csi-type__n">01</span>
-        <div>
-          <h3>Landing page</h3>
-          <p>O pagină unică, dedicată unei oferte sau campanii. Ideală când rulezi reclame și ai nevoie de o pagină care convertește pe piața competitivă din București.</p>
-        </div>
-      </div>
-      <div class="csi-type">
-        <span class="csi-type__n">02</span>
-        <div>
-          <h3>Site de firmă</h3>
-          <p>Website complet, multi-pagină, pentru companii care vor o prezență serioasă: servicii, echipă, portofoliu, contact, toate aliniate brandului.</p>
-        </div>
-      </div>
-      <div class="csi-type">
-        <span class="csi-type__n">03</span>
-        <div>
-          <h3>Site de portofoliu</h3>
-          <p>Pentru profesioniști, creativi și agenții din București care trăiesc din felul în care își prezintă munca. Elegant și convingător.</p>
-        </div>
-      </div>
-      <div class="csi-type">
-        <span class="csi-type__n">04</span>
-        <div>
-          <h3>Site premium, la comandă</h3>
-          <p>Design 100% original, cu animații și interacțiuni care lasă impresie. Pentru brandurile care vor să domine vizual, nu doar să existe.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<section class="csi-sec bg-cream2">
-  <div class="wrap">
-    <div class="csi-head rv">
-      <h2 class="dd dd-lg">Câteva <span class="acc">proiecte recente</span></h2>
-      <p class="body-lg" style="margin-top:14px">Site-uri de prezentare livrate de Visience pentru clienți din România și din străinătate. Același nivel de care beneficiezi și tu, în București.</p>
+      <h2 class="dd dd-lg">Site-uri pentru firme <span class="acc">din București și Ilfov</span></h2>
+      <p class="body-lg" style="margin-top:14px">Apasă pe o imagine ca să deschizi site-ul clientului.</p>
     </div>
     <div class="csi-porto rv rv-d1">
-      <a class="csi-shot" href="/portofoliu/">
+      <a class="csi-shot" href="https://im-ds.ro/" target="_blank" rel="noopener">
         <div class="csi-shot__img">
-          <img src="/media/creare-site-de-prezentare-bucuresti-restaurant.avif"
-               alt="Creare site de prezentare pentru restaurant — proiect Visience, agenție care lucrează și cu firme din București"
-               title="Creare site de prezentare — Casa Vatră" loading="lazy" width="1898" height="949">
+          <img src="/media/nise/imds.avif" alt="Site pentru biroul de arhitectură IM Design Studio, realizat de Visience" loading="lazy" width="1200" height="750">
         </div>
-        <div class="csi-shot__cap"><strong>Casa Vatră — restaurant &amp; hotel</strong>Site de prezentare cu meniu și rezervări</div>
+        <div class="csi-shot__cap"><strong>IM Design Studio</strong>Site în română și engleză pentru un birou de arhitectură din București și Iași, cu portofoliul pe categorii și pagini despre echipă, presă și cariere.<span class="csi-shot__url">im-ds.ro ↗</span></div>
       </a>
-      <a class="csi-shot" href="/portofoliu/">
+      <a class="csi-shot" href="https://artesanomob.ro/" target="_blank" rel="noopener">
         <div class="csi-shot__img">
-          <img src="/media/realizare-site-web-prezentare-bucuresti-imobiliar.avif"
-               alt="Realizare site web de prezentare pentru o firmă de construcții — proiect Visience"
-               title="Realizare site web de prezentare — 2M Tech" loading="lazy" width="1898" height="949">
+          <img src="/media/nise/artesano.avif" alt="Site pentru atelierul de mobilă la comandă Artesano Mob, realizat de Visience" loading="lazy" width="1200" height="750">
         </div>
-        <div class="csi-shot__cap"><strong>2M Tech — construcții</strong>Site de prezentare pentru firmă de construcții cu ansamblu propriu<span class="csi-shot__url"><span class="cu-vistory">cu Vistory</span></span></div>
+        <div class="csi-shot__cap"><strong>Artesano Mob</strong>Site pentru un atelier din București care face bucătării, dormitoare și holuri la comandă. Am lucrat și la social media și la campaniile Google și Meta.<span class="csi-shot__url">artesanomob.ro ↗</span></div>
       </a>
-      <a class="csi-shot" href="/portofoliu/">
+      <a class="csi-shot" href="https://luciarosca.ro/" target="_blank" rel="noopener">
         <div class="csi-shot__img">
-          <img src="/media/creare-website-de-prezentare-firma-bucuresti.avif"
-               alt="Creare website de prezentare pentru firmă — proiect Ecologica2000, realizat de Visience"
-               title="Creare website de prezentare firmă — Ecologica2000" loading="lazy" width="1898" height="949">
+          <img src="/media/nise/luciarosca.avif" alt="Magazin online pentru brandul Lucia Roșca, realizat de Visience" loading="lazy" width="1200" height="750">
         </div>
-        <div class="csi-shot__cap"><strong>Ecologica2000 — waste management</strong>Site de companie pentru piața din Italia</div>
+        <div class="csi-shot__cap"><strong>Lucia Roșca</strong>Magazin online refăcut pentru un brand de modă feminină din București, cu pagini de colecție și formular pentru comenzile personalizate.<span class="csi-shot__url">luciarosca.ro ↗</span></div>
       </a>
-      <a class="csi-shot" href="/portofoliu/">
+      <a class="csi-shot" href="https://forajesiputuri.ro/" target="_blank" rel="noopener">
         <div class="csi-shot__img">
-          <img src="/media/site-cameo-residence-iasi.avif"
-               alt="Site de prezentare pentru ansamblul Cameo Residence din Iași, realizat de Visience"
-               title="Site de prezentare — Cameo Residence, Iași" loading="lazy" width="1280" height="800">
+          <img src="/media/nise/foraje.avif" alt="Site pentru firma Foraje și Puțuri din Ilfov, realizat de Visience" loading="lazy" width="1200" height="750">
         </div>
-        <div class="csi-shot__cap"><strong>Cameo Residence — ansamblu rezidențial</strong>Site de prezentare pentru un ansamblu din Iași<span class="csi-shot__url"><span class="cu-vistory">cu Vistory</span></span></div>
+        <div class="csi-shot__cap"><strong>Foraje și Puțuri</strong>Site cu pagini pe zone pentru o firmă de foraje din Mogoșoaia, care lucrează în București, Ilfov și județele din jur.<span class="csi-shot__url">forajesiputuri.ro ↗</span></div>
       </a>
-    </div>
-    <div class="rv rv-d2" style="text-align:center;margin-top:34px">
-      <a href="/portofoliu/" class="btn btn-ghost">Vezi tot portofoliul →</a>
     </div>
   </div>
 </section>
 
 
-<section class="csi-sec bg-white">
+<section class="csi-sec bg-cream" id="preturi">
   <div class="wrap">
-    <div class="csi-head center rv">
-      <h2 class="dd dd-lg">Cât costă un <span class="acc">site de prezentare</span> pentru o firmă din București?</h2>
-      <p class="body-lg" style="margin-top:14px">Aceleași pachete, același preț pentru toată lumea, indiferent că ești din București sau din alt colț de țară. Fără „taxă de Capitală", fără surprize.</p>
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Cât costă <span class="acc">un site de prezentare</span></h2>
+      <p class="body-lg" style="margin-top:14px">Prețurile sunt aceleași în toate orașele. Plătești jumătate la început și jumătate la livrare.</p>
     </div>
-    <div class="csi-pr rv rv-d1">
+    <div class="csi-pr csi-pr--c rv rv-d1">
       <div class="csi-pr-card">
-        <div class="csi-pr-card__name">Landing Page de Campanie</div>
+        <div class="csi-pr-card__name">Landing page de campanie</div>
         <div class="csi-pr-card__price">500€</div>
-        <p class="csi-pr-card__desc">O pagină curată, cu mesaj clar și buton de contact. Perfectă pentru o campanie sau ca să testezi o ofertă.</p>
+        <p class="csi-pr-card__desc">O singură pagină, făcută pentru o reclamă sau o ofertă, cu formular și măsurarea conversiilor.</p>
       </div>
       <div class="csi-pr-card">
         <div class="csi-pr-card__name">Website Basic</div>
         <div class="csi-pr-card__price">750€</div>
-        <p class="csi-pr-card__desc">Până la 6 pagini, cu galerie, blog și SEO de bază. Startul solid pentru o afacere aflată la început.</p>
+        <p class="csi-pr-card__desc">Până la 6 pagini, blog, galerie, pagini pentru GDPR și cookies și SEO de bază, în 25 de ore de lucru.</p>
       </div>
       <div class="csi-pr-card feat">
-        <span class="csi-pr-card__badge">Recomandat</span>
+        <span class="csi-pr-card__badge">Cel mai ales</span>
         <div class="csi-pr-card__name">Website Standard</div>
         <div class="csi-pr-card__price">1.200€</div>
-        <p class="csi-pr-card__desc">Design gândit după concurența ta din București, SEO on-site complet și texte optimizate. Cel mai cerut pachet.</p>
+        <p class="csi-pr-card__desc">Tot ce are Basic, plus design după analiza concurenței, SEO on-site complet, 10 pagini pentru orașe sau cartiere și 10 articole, în 50 de ore de lucru.</p>
       </div>
       <div class="csi-pr-card">
         <div class="csi-pr-card__name">Website Premium</div>
-        <div class="csi-pr-card__price">2.500€+</div>
-        <p class="csi-pr-card__desc">Design la comandă, animații, copywriting și strategie pe publicul tău. Pentru cine vrea să iasă net în evidență.</p>
+        <div class="csi-pr-card__price">2.500€</div>
+        <p class="csi-pr-card__desc">Tot ce are Standard, plus trei variante de design pentru prima pagină, animații, analiza publicului și textele paginilor, în 100 de ore de lucru.</p>
       </div>
     </div>
-    <p class="csi-pr-note rv rv-d2">
-      Peste pachet se adaugă doar niște costuri mici, o singură dată: domeniul (15€) și găzduirea (85€/an). Vrei un preț fix pentru proiectul tău? <a href="/preturi/">Vezi toate prețurile</a> sau <a href="/contact/">cere o ofertă</a>. Răspundem în 24 de ore.
-    </p>
+    <p class="csi-pr-note rv rv-d2">Cu domeniul și găzduirea, primul an costă 850€ la Basic, 1.300€ la Standard și 2.600€ la Premium. Celelalte servicii sunt pe pagina de <a href="/preturi/">prețuri</a>.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Cum compari <span class="acc">ofertele primite</span></h2>
+      <p class="body-lg" style="margin-top:14px">Pune aceleași întrebări fiecărei firme de la care ceri ofertă. În tabel sunt răspunsurile noastre.</p>
+    </div>
+    <div class="csi-tbl csi-tbl--stack csi-tbl--text rv rv-d1">
+      <table>
+        <thead>
+          <tr><th scope="col">Întrebarea</th><th scope="col">Răspunsul nostru</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Al cui este site-ul după plată?</td><td>Site-ul este al firmei tale, iar domeniul și găzduirea rămân pe numele tău.</td></tr>
+          <tr><td>Ce costuri rămân după lansare?</td><td>Plătești 100€ pe an pentru domeniu și găzduire. Mentenanța este opțională și pornește de la 100€ pe lună.</td></tr>
+          <tr><td>Cine scrie textele?</td><td>La Basic folosim textele tale. La Standard scriem 10 articole, iar la Premium scriem și textele paginilor.</td></tr>
+          <tr><td>Pot schimba singur textele și pozele?</td><td>Da, le schimbi din panoul de administrare.</td></tr>
+          <tr><td>Pot muta site-ul la altă firmă?</td><td>Da, orice firmă îl poate muta. Dacă îl mutăm noi, costul pornește de la 100€.</td></tr>
+          <tr><td>Cine repară site-ul dacă apare o problemă?</td><td>Îl reparăm noi, la 60€ pe oră sau în cadrul mentenanței.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="csi-pr-note rv rv-d2">Pe pagina <a href="/cine-iti-face-site-ul/">cine îți face site-ul</a> comparăm o agenție cu un freelancer și cu un constructor de site-uri.</p>
   </div>
 </section>
 
@@ -1190,13 +841,12 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
 <section class="csi-sec bg-cream">
   <div class="wrap">
     <div class="csi-head rv">
-      <h2 class="dd dd-lg">Cum lucrăm, <span class="acc">fără drumuri prin trafic</span></h2>
+      <h2 class="dd dd-lg">Pagini pentru <span class="acc">sectoare și cartiere</span></h2>
     </div>
-    <div class="csi-steps rv rv-d1">
-      <div class="csi-step"><div class="csi-step__n">PASUL 01</div><h3>Discuție</h3><p>Un apel sau o ședință video în care ne spui ce faci, cine e concurența și ce vrei de la site. Zero timp pierdut prin trafic.</p></div>
-      <div class="csi-step"><div class="csi-step__n">PASUL 02</div><h3>Design</h3><p>Îți propunem designul pe brandul tău și ți-l arătăm să-l aprobi înainte să construim ceva.</p></div>
-      <div class="csi-step"><div class="csi-step__n">PASUL 03</div><h3>Construcție &amp; SEO</h3><p>Punem site-ul cap la cap, rapid și optimizat pentru Google, gata să concureze pe piața din București.</p></div>
-      <div class="csi-step"><div class="csi-step__n">PASUL 04</div><h3>Lansare &amp; predare</h3><p>Îl publicăm, îți arătăm printr-un video cum îl administrezi și rămânem disponibili și după livrare.</p></div>
+    <div class="csi-prose rv">
+      <p>Un om din Titan poate căuta „instalator Titan”, iar unul din Voluntari „instalator Voluntari”. Varianta Standard are 10 pagini pentru orașe sau cartiere, iar zonele le alegi tu.</p>
+      <p>Pentru Foraje și Puțuri am făcut pagini separate pentru București, Mogoșoaia, Buftea, Snagov și Voluntari.</p>
+      <p>Locul în rezultate depinde de concurență și de timp. Pentru o creștere constantă avem <a href="/optimizare-seo/">optimizarea SEO</a>, la 600€ pe lună, pe minimum 6 luni.</p>
     </div>
   </div>
 </section>
@@ -1204,33 +854,52 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
 
 <section class="csi-sec bg-white">
   <div class="wrap">
-    <div class="csi-head center rv">
-      <h2 class="dd dd-lg">Ce ne întreabă <span class="acc">clienții din București</span></h2>
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Cum lucrăm <span class="acc">cu firmele din București</span></h2>
     </div>
-    <div class="csi-faq rv">
+    <div class="csi-steps rv rv-d1">
+      <div class="csi-step"><div class="csi-step__n">PASUL 01</div><h3>Discuția</h3><p>Vorbim la telefon sau într-un apel video despre ce vinzi, ce pagini îți trebuie și ce site-uri îți plac. Primești oferta în 24 de ore.</p></div>
+      <div class="csi-step"><div class="csi-step__n">PASUL 02</div><h3>Designul</h3><p>La Standard pornim de la analiza concurenței, iar la Premium primești trei variante pentru prima pagină.</p></div>
+      <div class="csi-step"><div class="csi-step__n">PASUL 03</div><h3>Construcția</h3><p>Punem textele și pozele, facem formularul și paginile legale și pregătim site-ul pentru Google.</p></div>
+      <div class="csi-step"><div class="csi-step__n">PASUL 04</div><h3>Lansarea</h3><p>Punem site-ul online pe domeniul tău și îți dăm accesul la panoul de administrare.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Întrebări despre <span class="acc"><span class="csi-nb">site-ul</span> firmei tale</span></h2>
+    </div>
+    <div class="csi-faq csi-lnk rv">
       <details>
-        <summary>De ce aș lucra cu o agenție din Iași și nu din București?</summary>
-        <p>Pentru că primești aceeași calitate, dar fără suprataxa unei agenții mari din Capitală. Lucrăm de 12 ani, avem peste 120 de proiecte livrate și colaborăm integral online, deci pentru tine nu se schimbă nimic la nivel de experiență, doar la nivel de preț. În plus, nu pierzi timp cu ședințe față în față prin traficul din București.</p>
+        <summary>Cât costă un site de prezentare în București?</summary>
+        <p>Un site de prezentare costă 750€ varianta Basic, 1.200€ varianta Standard și 2.500€ varianta Premium. O pagină de campanie costă 500€. Domeniul și găzduirea se plătesc separat, 100€ pe an.</p>
       </details>
       <details>
-        <summary>Cât costă un site de prezentare pentru o firmă din București?</summary>
-        <p>Pornește de la 500€ pentru un landing page de campanie, de la 750€ pentru un site de prezentare și de la 2.500€ pentru unul premium cu design la comandă. Prețurile sunt aceleași pentru toți clienții, indiferent de oraș. Primești o ofertă clară în 24 de ore, fără obligații.</p>
+        <summary>În cât timp este gata site-ul?</summary>
+        <p>De regulă, varianta Basic este gata în 2–4 săptămâni, Standard în 3–6 săptămâni și Premium în 4–8 săptămâni. Termenul exact îl scriem în ofertă, după ce vedem proiectul, și îl respectăm.</p>
       </details>
       <details>
-        <summary>În cât timp e gata site-ul?</summary>
-        <p>Depinde de câte pagini are și de cât de repede primim textele și pozele. Termenul exact ți-l dăm în ofertă, după ce vedem proiectul, și îl respectăm. De regulă mergem mai repede decât se așteaptă clientul.</p>
+        <summary>Aveți birou în București?</summary>
+        <p>Biroul nostru este în Iași, pe Bulevardul Nicolae Iorga 18. Cu firmele din București lucrăm la telefon, pe e-mail și prin apeluri video.</p>
       </details>
       <details>
-        <summary>O să apară site-ul meu în Google pentru căutări din București?</summary>
-        <p>Site-ul e construit corect tehnic și optimizat SEO din start, deci pornește bine. Dar Bucureștiul e o piață foarte competitivă. Pentru poziții serioase în căutări recomandăm și <a href="/optimizare-seo/">optimizarea SEO continuă</a>, munca lunară care te urcă efectiv peste concurență.</p>
+        <summary>Am deja un site. Îl reparați sau faceți unul nou?</summary>
+        <p>Putem face oricare dintre ele. Reparațiile și optimizările costă 60€ pe oră, iar un site nou pornește de la 750€. După ce vedem site-ul, îți spunem ce merită făcut.</p>
       </details>
       <details>
-        <summary>Pot să modific singur site-ul după predare?</summary>
-        <p>Da. Îl construim pe un sistem simplu de administrare și îți dăm un ghid video la final, ca să schimbi texte, poze și prețuri fără ajutor. Pentru orice blocaj, suntem la un mesaj distanță.</p>
+        <summary>Faceți și campanii Google și Meta?</summary>
+        <p>Da. Administrarea costă 200€ pe lună pentru fiecare platformă, pe minimum 3 luni. Configurarea costă 200€ și este gratuită la un contract pe 12 luni. Bugetul de reclamă se plătește separat.</p>
       </details>
       <details>
-        <summary>Am deja un site. Merită să-l refac?</summary>
-        <p>Dacă e vechi, lent sau nu-ți aduce cereri, aproape sigur da. În București, un site slab te costă clienți în fiecare zi. Ne uităm împreună la ce ai și îți spunem cinstit dacă merită reconstruit de la zero sau doar îmbunătățit. Vezi și <a href="/portofoliu/">portofoliul</a> pentru o idee de rezultat.</p>
+        <summary>Faceți și magazine online pentru firme din București?</summary>
+        <p>Da, de la 1.000€. Variantele, plățile și curierii sunt pe pagina <a href="/creare-magazin-online-bucuresti/">creare magazin online București</a>.</p>
+      </details>
+      <details>
+        <summary>Putem plăti site-ul din fonduri europene?</summary>
+        <p>Da, dacă finanțarea firmei tale acoperă această cheltuială. Pentru dosar îți trimitem în 24 de ore o ofertă defalcată pe servicii. Pașii sunt pe pagina <a href="/site-fonduri-europene/">site prin fonduri europene</a>.</p>
       </details>
     </div>
   </div>
@@ -1240,10 +909,10 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
 <section class="csi-cta" aria-labelledby="csi-cta-h">
   <div class="wrap">
     <div class="rv">
-      <h2 class="dd dd-lg csi-cta__h" id="csi-cta-h">Gata pentru un<br><span class="acc">site de prezentare în București?</span></h2>
-      <p class="csi-cta__p">Spune-ne câteva detalii despre firma ta din București și primești în 24 de ore o ofertă clară, cu preț fix: calitate de agenție mare, fără taxă de Capitală.</p>
+      <h2 class="dd dd-lg csi-cta__h" id="csi-cta-h">Cât ar costa<br><span class="acc"><span class="csi-nb">site-ul</span> firmei tale?</span></h2>
+      <p class="csi-cta__p">Scrie-ne ce vinzi, în ce zone lucrezi și dacă ai deja un site. În 24 de ore primești oferta, cu suma scrisă pe fiecare serviciu.</p>
       <div class="csi-cta__acts">
-        <a href="/contact/" class="btn btn-solid">Cere ofertă gratuită</a>
+        <a href="/contact/" class="btn btn-solid">Cere ofertă</a>
         <a href="tel:+40771486499" class="btn btn-dark">+40 771 486 499</a>
       </div>
     </div>
@@ -1251,29 +920,32 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
 </section>
 
 
-<section class="rel-strip" aria-label="Servicii conexe și prețuri transparente">
+<section class="rel-strip" aria-label="Prețuri și pagini înrudite">
   <div class="wrap rel-strip__in">
     <div class="rel-trans">
       <span class="rel-trans__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Fără prețuri ascunse</span>
       <h2>Vezi exact cât plătești.</h2>
-      <p>Nu lucrăm cu tarife ascunse sau surprize în factură. Toate pachetele și prețurile noastre sunt publice. Alegi în cunoștință de cauză, fără presiune.</p>
+      <p>Toate prețurile noastre sunt publice, serviciu cu serviciu. Alegi în cunoștință de cauză, fără presiune.</p>
       <a href="/preturi/" class="rel-trans__link">Vezi toate prețurile <span aria-hidden="true">→</span></a>
     </div>
     <div class="rel-links">
-      <div class="rel-links__title">Continuă cu</div>
+      <div class="rel-links__title">Pagini înrudite</div>
       <div class="rel-links__grid">
-        <a href="/creare-site-prezentare-iasi/" class="rel-link"><span class="rel-link__name">Creare site în Iași <span class="arr" aria-hidden="true">↗</span></span><span class="rel-link__desc">Pagina noastră pentru clienții din Iași.</span></a>
-        <a href="/creare-magazin-online/" class="rel-link"><span class="rel-link__name">Creare magazin online <span class="arr" aria-hidden="true">↗</span></span><span class="rel-link__desc">WooCommerce și Shopify optimizate pentru vânzări.</span></a>
-        <a href="/optimizare-seo/" class="rel-link"><span class="rel-link__name">SEO & content <span class="arr" aria-hidden="true">↗</span></span><span class="rel-link__desc">Ajungi pe prima pagină Google, organic.</span></a>
-        <a href="/portofoliu/" class="rel-link"><span class="rel-link__name">Portofoliu <span class="arr" aria-hidden="true">↗</span></span><span class="rel-link__desc">Proiecte reale livrate de echipa noastră.</span></a>
+        <a href="/creare-site-prezentare/" class="rel-link"><span class="rel-link__name">Creare site de prezentare <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/pret-site-de-prezentare/" class="rel-link"><span class="rel-link__name">Preț site de prezentare <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/creare-magazin-online-bucuresti/" class="rel-link"><span class="rel-link__name">Creare magazin online București <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-uri-pe-domenii/" class="rel-link"><span class="rel-link__name">Site-uri pe domenii <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/creare-site-prezentare-iasi/" class="rel-link"><span class="rel-link__name">Creare site Iași <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/portofoliu/" class="rel-link"><span class="rel-link__name">Portofoliu <span class="arr" aria-hidden="true">↗</span></span></a>
       </div>
     </div>
   </div>
 </section>
 </main>
-1a:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$24"}}]
-1b:["$","$L25",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
-1e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#FFFFFF","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#111114","media":"(prefers-color-scheme: dark)"}]]
-27:I[27201,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"IconMark"]
-21:[["$","title","0",{"children":"Creare Site de Prezentare în București — Visience"}],["$","meta","1",{"name":"description","content":"Creare site de prezentare pentru firme din București: calitate de agenție mare, la preț corect, colaborare 100% online. Design responsive, SEO tehnic. Ofertă în 24h."}],["$","link","2",{"rel":"canonical","href":"https://visience.ro/creare-site-prezentare-bucuresti/"}],["$","meta","3",{"property":"og:title","content":"Creare Site de Prezentare în București — Visience"}],["$","meta","4",{"property":"og:description","content":"Site-uri de prezentare profesionale pentru firmele din București. Fără taxă de Capitală, cu preț afișat și colaborare online."}],["$","meta","5",{"property":"og:url","content":"https://visience.ro/creare-site-prezentare-bucuresti/"}],["$","meta","6",{"property":"og:locale","content":"ro_RO"}],["$","meta","7",{"property":"og:image","content":"https://visience.ro/media/creare-site-de-prezentare-bucuresti-restaurant.avif"}],["$","meta","8",{"property":"og:image:alt","content":"Creare site de prezentare pentru firme din București — proiect Visience"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"Agenție Marketing Digital & Web Design Iași | Visience"}],["$","meta","12",{"name":"twitter:description","content":"Branding, website-uri, magazine online, Google & Meta Ads, SEO. Prețuri publice, fără costuri ascunse."}],["$","meta","13",{"name":"twitter:image","content":"https://visience.ro/media/og-visience-v2.jpg"}],["$","link","14",{"rel":"icon","href":"/favicon.ico?favicon.04nd99rd6ooix.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","15",{"rel":"icon","href":"/icon.png?icon.3v2r-pcu8x6vx.png","sizes":"192x192","type":"image/png"}],["$","link","16",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.2y52blaubq-q-.png","sizes":"180x180","type":"image/png"}],["$","$L27","17",{}]]
-26:null
+1a:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$25"}}]
+1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ax81x8v0hmw7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+1c:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+1f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#FFFFFF","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#111114","media":"(prefers-color-scheme: dark)"}]]
+28:I[27201,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"IconMark"]
+22:[["$","title","0",{"children":"Creare site București | Site de prezentare de la 750€ | Visience"}],["$","meta","1",{"name":"description","content":"Site de prezentare pentru firme din București și Ilfov, de la 750€. Vezi ce intră în fiecare variantă, cât plătești pe an și site-uri făcute de noi."}],["$","link","2",{"rel":"canonical","href":"https://visience.ro/creare-site-prezentare-bucuresti/"}],["$","meta","3",{"property":"og:title","content":"Creare site în București, de la 750€ | Visience"}],["$","meta","4",{"property":"og:description","content":"Prețurile fiecărei variante, costul pe an și site-uri făcute pentru firme din București și Ilfov."}],["$","meta","5",{"property":"og:url","content":"https://visience.ro/creare-site-prezentare-bucuresti/"}],["$","meta","6",{"property":"og:locale","content":"ro_RO"}],["$","meta","7",{"property":"og:image","content":"https://visience.ro/media/og-visience-v2.jpg"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Agenție Marketing Digital & Web Design Iași | Visience"}],["$","meta","11",{"name":"twitter:description","content":"Branding, website-uri, magazine online, Google & Meta Ads, SEO. Prețuri publice, fără costuri ascunse."}],["$","meta","12",{"name":"twitter:image","content":"https://visience.ro/media/og-visience-v2.jpg"}],["$","link","13",{"rel":"icon","href":"/favicon.ico?favicon.04nd99rd6ooix.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","14",{"rel":"icon","href":"/icon.png?icon.3v2r-pcu8x6vx.png","sizes":"192x192","type":"image/png"}],["$","link","15",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.2y52blaubq-q-.png","sizes":"180x180","type":"image/png"}],["$","$L28","16",{}]]
+27:null

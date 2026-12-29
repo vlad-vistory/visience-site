@@ -33,7 +33,7 @@
   if(p)apply(!!p.a,!!p.m);
   gtag('js',new Date());gtag('config','GT-MJWWD7S8');
   var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=GT-MJWWD7S8';var f=document.getElementsByTagName('script')[0];f.parentNode.insertBefore(s,f);
-})();0:{"P":null,"c":["","marketing-dezvoltatori-imobiliari",""],"q":"","i":false,"f":[[["",{"children":["marketing-dezvoltatori-imobiliari",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1fkw942u-_dr5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/24ag4weogx3og.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"poppins_4a4fd412-module__BJHxKW__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","as":"style","href":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css';document.head.appendChild(l);})();"}}],["$","noscript",null,{"children":"$2"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{},null,false,null]},null,false,"$@7"]},null,false,null],"$L8",false]],"m":"$undefined","G":["$9",["$La"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"HwwfSI3j_Dd4xc6zbdrCS"}
+})();0:{"P":null,"c":["","marketing-dezvoltatori-imobiliari",""],"q":"","i":false,"f":[[["",{"children":["marketing-dezvoltatori-imobiliari",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1fkw942u-_dr5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/24ag4weogx3og.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"poppins_4a4fd412-module__BJHxKW__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","as":"style","href":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css';document.head.appendChild(l);})();"}}],["$","noscript",null,{"children":"$2"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{},null,false,null]},null,false,"$@7"]},null,false,null],"$L8",false]],"m":"$undefined","G":["$9",["$La"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"suN1kaTyzXdDx1FUEvKZ3"}
 c:I[36621,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 17:I[39756,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 18:I[37457,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
@@ -122,7 +122,7 @@ b:T698,{"@context":"https://schema.org","@graph":[{"@type":["Organization","Loca
     </div>
   </div>
 </nav>
-e:T2272,<footer class="footer" role="contentinfo">
+e:T2256,<footer class="footer" role="contentinfo">
   <div class="wrap">
 
     <div class="footer__grid">
@@ -204,8 +204,8 @@ e:T2272,<footer class="footer" role="contentinfo">
         <ul class="footer__links">
           <li><a href="/creare-site-prezentare/">Creare site de prezentare</a></li>
           <li><a href="/creare-site-prezentare-iasi/">Creare site Iași</a></li>
-          <li><a href="/creare-site-prezentare-bacau/">Creare site de prezentare Bacău</a></li>
-          <li><a href="/creare-site-prezentare-bucuresti/">Creare site de prezentare București</a></li>
+          <li><a href="/creare-site-prezentare-bacau/">Creare site Bacău</a></li>
+          <li><a href="/creare-site-prezentare-bucuresti/">Creare site București</a></li>
           <li><a href="/creare-magazin-online/">Creare magazin online</a></li>
           <li><a href="/site-fonduri-europene/">Site pentru fonduri europene</a></li>
           <li><a href="/branding-identitate-vizuala/">Branding &amp; identitate</a></li>
@@ -690,7 +690,7 @@ f:Tf55,<header class="nav" id="nav" role="banner">
 </footer>
 4:["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$b"}}],["$","$Lc",null,{"headerRo":"$d","footerRo":"$e","headerEn":"$f","footerEn":"$10","headerFr":"$11","footerFr":"$12","headerReclama":"<header class=\"nav nav--lp\" id=\"nav\" role=\"banner\">\r\n  <div class=\"wrap nav__in\">\r\n    <span class=\"nav__logo\">\r\n      <img class=\"nav__logo-img nav__logo-img--light\" src=\"/media/sigla-mark-visience-new-colors.avif\"\r\n           alt=\"Visience\" width=\"160\" height=\"30\" fetchpriority=\"high\">\r\n      <img class=\"nav__logo-img nav__logo-img--dark\" src=\"/media/sigla-visience-dark.avif\"\r\n           alt=\"\" aria-hidden=\"true\" width=\"160\" height=\"30\">\r\n    </span>\r\n\r\n    <div class=\"nlp\">\r\n      <a href=\"tel:+40771486499\" class=\"nlp__tel\" aria-label=\"Sună la 0771 486 499\">\r\n        <i class=\"fas fa-phone\" aria-hidden=\"true\"></i><span>0771 486 499</span>\r\n      </a>\r\n      <a href=\"https://wa.me/40771486499\" target=\"_blank\" rel=\"noopener\" class=\"nlp__wa\" aria-label=\"Scrie pe WhatsApp\">\r\n        <i class=\"fab fa-whatsapp\" aria-hidden=\"true\"></i><span>WhatsApp</span>\r\n      </a>\r\n    </div>\r\n  </div>\r\n</header>\r\n","footerReclama":"$13","children":"$L14"}],"$L15","$L16"]}]
 5:["$","$1","c",{"children":[null,["$","$L17",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L18",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-19:T20e4,{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://visience.ro/marketing-dezvoltatori-imobiliari/#service","name":"Marketing imobiliar pentru dezvoltatori","serviceType":"Marketing imobiliar și branding pentru ansambluri rezidențiale","description":"Strategie, branding de ansamblu, website cu pagini de apartamente, campanii Google și Meta Ads, remarketing, email și CRM pentru dezvoltatori imobiliari. La cerere, și vânzarea apartamentelor, cu agenți care duc discuția până la antecontract.","provider":{"@type":"Organization","name":"Visience Creative Experience","url":"https://visience.ro/"},"areaServed":{"@type":"Country","name":"România"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Servicii de marketing imobiliar","itemListElement":[{"@type":"Offer","name":"Tur virtual 3D și randări","price":"500","priceCurrency":"EUR","description":"De la 500€ pe apartament: construit 3D după plan, mobilat în stilul ales, randări pentru fiecare cameră și tur pe telefon."},{"@type":"Offer","name":"Analiză de zonă","price":"800","priceCurrency":"EUR","description":"Ansamblurile concurente, cererea online și profilul cumpărătorului, într-un document scris."},{"@type":"Offer","name":"Raport de validare comercială","price":"2500","priceCurrency":"EUR","description":"De la 2.500€: ce merită construit pe teren, câte unități, la ce preț și dacă merită pornit."},{"@type":"Offer","name":"Branding Standard","price":"1200","priceCurrency":"EUR","description":"3 variante de logo, paletă, identitate completă."},{"@type":"Offer","name":"Website Standard","price":"1200","priceCurrency":"EUR","description":"Până la 10 pagini, cu pagini de apartamente, CRM și grila de apartamente incluse."},{"@type":"Offer","name":"Management campanii Google Ads","price":"200","priceCurrency":"EUR","description":"Pe lună, oricâte campanii pe Google, cu optimizare săptămânală și raport lunar."},{"@type":"Offer","name":"Management campanii Meta Ads","price":"200","priceCurrency":"EUR","description":"Pe lună, oricâte campanii pe Facebook și Instagram, cu optimizare săptămânală și raport lunar."},{"@type":"Offer","name":"Strategie și plan de campanii","price":"500","priceCurrency":"EUR","description":"Pentru un ansamblu; fiecare ansamblu sau fază în plus, 250€."},{"@type":"Offer","name":"Vânzarea apartamentelor, la cerere","description":"Agenții sună fiecare cerere, programează vizionările și duc discuția până la antecontract. Onorariu lunar și comision la vânzare, stabilite pe proiect."}]}},{"@type":"FAQPage","@id":"https://visience.ro/marketing-dezvoltatori-imobiliari/#faq","mainEntity":[{"@type":"Question","name":"În cât timp pot lansa site-ul ansamblului meu?","acceptedAnswer":{"@type":"Answer","text":"Depinde de câte tipologii de apartament intră pe site și de cât de repede primim planurile și randările. Termenul îl fixăm în ofertă și îl ținem."}},{"@type":"Question","name":"Cât cheltui lunar pe Google și Meta Ads?","acceptedAnswer":{"@type":"Answer","text":"Bugetul de Ads NU este inclus în prețurile noastre — îl plătești direct la Google și Meta. Recomandăm minim 1.000€/lună pe Google + 800€/lună pe Meta pentru un cartier mediu. Orientativ, împărțim 60% Google (căutări cu intenție) și 40% Meta, apoi mutăm lunar bugetul spre canalul cu cel mai mic cost per lead."}},{"@type":"Question","name":"Aveți experiență cu vânzări pe credit ipotecar?","acceptedAnswer":{"@type":"Answer","text":"Da. Toate site-urile noastre includ pagini despre opțiunile de plată, simulator credit, parteneri bancari. Lucrăm cu agenți de creditare pentru a integra calculator interactiv pe site."}},{"@type":"Question","name":"Puteți colabora cu agenția de PR sau agentul imobiliar al meu?","acceptedAnswer":{"@type":"Answer","text":"Da, lucrăm frecvent în echipe extinse. Coordonăm cu agentul imobiliar pentru lead handover, cu PR-ul pentru consistență mesaj, cu fotografi/3D pentru asset-uri vizuale."}},{"@type":"Question","name":"Ce se întâmplă după ce se vinde ultima unitate? Mai am nevoie de site?","acceptedAnswer":{"@type":"Answer","text":"Păstrăm site-ul live pentru încrederea de brand (cumpărătorii vor să-l verifice). Reducem bugetul de Ads la minimum. Dacă lansezi următoarea fază sau proiect, începem ușor — fundamentul de brand și CRM există deja."}},{"@type":"Question","name":"Lucrați și cu dezvoltatori din afara Iașiului?","acceptedAnswer":{"@type":"Answer","text":"Da. Lucrăm online, cu întâlniri video, iar campaniile le facem pe orice oraș. Proiectele imobiliare din portofoliu sunt în Iași, Botoșani (Alfa Park) și Bușteni (Bucegii la Fereastră). Avem pagini separate pentru București și Ilfov, Cluj-Napoca, Timișoara, Brașov și Constanța."}},{"@type":"Question","name":"Am doar terenul. Cu ce începem?","acceptedAnswer":{"@type":"Answer","text":"Cu cifrele, nu cu reclamele. Analiza de zonă, 800€, arată ansamblurile concurente, cererea și prețurile din jur. Dacă trebuie să decizi ce construiești, raportul de validare comercială, de la 2.500€, spune ce tipologii, câte apartamente și la ce preț se vând acolo."}},{"@type":"Question","name":"Vă ocupați și de vânzarea apartamentelor?","acceptedAnswer":{"@type":"Answer","text":"Da, dacă vrei. Agenții noștri sună fiecare cerere, programează vizionările și duc discuția până la antecontract. Se plătește cu onorariu lunar și comision la vânzare, stabilite pe proiect. Dacă ai deja echipă de vânzări, îi dăm CRM-ul și lucrăm cu ea."}},{"@type":"Question","name":"Ce primesc în raportul lunar?","acceptedAnswer":{"@type":"Answer","text":"Cereri pe fiecare canal, cost pe cerere, cereri calificate, vizionări și antecontracte, plus ce schimbăm luna următoare. La un ansamblu din Iași, în iulie–octombrie 2026, din 978 de cereri unice cam 9% au ajuns la vizionare și 9 la antecontract. Îți trimitem la cerere un raport-exemplu anonimizat."}},{"@type":"Question","name":"Ce rămâne al meu dacă ne oprim?","acceptedAnswer":{"@type":"Answer","text":"Tot: conturile de reclame, pixelul, CRM-ul cu toate cererile, site-ul, domeniul, fișierele de brand, randările și rapoartele. Totul e pe firma ta de la început."}},{"@type":"Question","name":"Cât costă marketingul pentru un ansamblu rezidențial?","acceptedAnswer":{"@type":"Answer","text":"Plătești fiecare serviciu separat, după ce îți trebuie. Brandul pornește de la 500€ pentru logo și ajunge la 2.500€ cu brand book complet, site-ul costă între 750€ și 2.500€, iar campaniile 200€ pe lună pe Google și 200€ pe lună pe Meta, oricâte campanii pe fiecare platformă. Toate prețurile sunt publice, pe această pagină — bugetul de Ads se plătește separat, direct la Google și Meta."}},{"@type":"Question","name":"Faceți și randări 3D și tur virtual?","acceptedAnswer":{"@type":"Answer","text":"Da. Construim apartamentul în 3D după planul arhitectului, îl mobilăm în stilul ales și facem randări pentru fiecare cameră, plus un tur virtual care se deschide pe telefon. Pornește de la 500€ pe apartament. Dacă arhitectul are deja randări de fațadă, le folosim și pe acelea."}},{"@type":"Question","name":"Cum vindem apartamente înainte de finalizarea construcției?","acceptedAnswer":{"@type":"Answer","text":"Vânzarea off-plan cere încredere: website cu planuri clare și stadiul lucrărilor actualizat lunar, listă de așteptare cu ofertă de lansare, campanii de notorietate în zonă și e-mailuri automate care țin lead-urile calde până la precontract. E modelul după care lucrăm pe fiecare proiect rezidențial."}},{"@type":"Question","name":"Colaborați cu agențiile imobiliare și portalurile de anunțuri?","acceptedAnswer":{"@type":"Answer","text":"Da. Coordonăm listările pe portaluri precum Imobiliare.ro și Storia, cu tracking separat pe fiecare canal, și predăm lead-urile către agenții tăi sau agenția parteneră prin CRM. Vezi exact de unde vine fiecare cumpărător și ce canal merită buget."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Marketing dezvoltatori imobiliari","item":"https://visience.ro/marketing-dezvoltatori-imobiliari/"}]}]}6:["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$19"}}],"$L1a"],null,"$L1b"]}]
+19:T223a,{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://visience.ro/marketing-dezvoltatori-imobiliari/#service","name":"Marketing pentru proiecte rezidențiale și dezvoltatori imobiliari","serviceType":"Marketing imobiliar și branding pentru ansambluri rezidențiale","description":"Strategie, branding de ansamblu, website cu pagini de apartamente, campanii Google și Meta Ads, remarketing, email și CRM pentru dezvoltatori imobiliari. La cerere, și vânzarea apartamentelor, cu agenți care duc discuția până la antecontract.","provider":{"@id":"https://visience.ro/#organization"},"areaServed":{"@type":"Country","name":"România"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Servicii de marketing imobiliar","itemListElement":[{"@type":"Offer","name":"Tur virtual 3D și randări","price":"500","priceCurrency":"EUR","description":"De la 500€ pe apartament: construit 3D după plan, mobilat în stilul ales, randări pentru fiecare cameră și tur pe telefon."},{"@type":"Offer","name":"Analiză de zonă","price":"800","priceCurrency":"EUR","description":"Ansamblurile concurente, cererea online și profilul cumpărătorului, într-un document scris."},{"@type":"Offer","name":"Raport de validare comercială","price":"2500","priceCurrency":"EUR","description":"De la 2.500€: ce merită construit pe teren, câte unități, la ce preț și dacă merită pornit."},{"@type":"Offer","name":"Branding Standard","price":"1200","priceCurrency":"EUR","description":"3 variante de logo, paletă, identitate completă."},{"@type":"Offer","name":"Website Standard","price":"1200","priceCurrency":"EUR","description":"Până la 10 pagini, cu pagini de apartamente, CRM și grila de apartamente incluse."},{"@type":"Offer","name":"Management campanii Google Ads","price":"200","priceCurrency":"EUR","description":"Pe lună, oricâte campanii pe Google, cu optimizare săptămânală și raport lunar."},{"@type":"Offer","name":"Management campanii Meta Ads","price":"200","priceCurrency":"EUR","description":"Pe lună, oricâte campanii pe Facebook și Instagram, cu optimizare săptămânală și raport lunar."},{"@type":"Offer","name":"Strategie și plan de campanii","price":"500","priceCurrency":"EUR","description":"Pentru un ansamblu; fiecare ansamblu sau fază în plus, 250€."},{"@type":"Offer","name":"Vânzarea apartamentelor, la cerere","description":"Agenții sună fiecare cerere, programează vizionările și duc discuția până la antecontract. Onorariu lunar și comision la vânzare, stabilite pe proiect."}]}},{"@type":"FAQPage","@id":"https://visience.ro/marketing-dezvoltatori-imobiliari/#faq","mainEntity":[{"@type":"Question","name":"Când începem marketingul unui proiect rezidențial?","acceptedAnswer":{"@type":"Answer","text":"Numele, site-ul și turul 3D le pregătim cât aștepți autorizația de construire. Promovarea începe, cel mai bine, după autorizație, cu 3–6 luni înainte de șantier. Până la lansare strângem lista de oameni interesați, ca să ai cui trimite prețurile."}},{"@type":"Question","name":"În cât timp pot lansa site-ul ansamblului meu?","acceptedAnswer":{"@type":"Answer","text":"De regulă, varianta Basic este gata în 2–4 săptămâni, Standard în 3–6 săptămâni și Premium în 4–8 săptămâni. Contează câte tipologii de apartament intră pe site și cât de repede primim planurile și randările. Termenul exact îl scriem în ofertă și îl respectăm."}},{"@type":"Question","name":"Cât cheltui lunar pe Google și Meta Ads?","acceptedAnswer":{"@type":"Answer","text":"Pentru un ansamblu mediu recomandăm 1.500–2.500€ pe lună, bani pe care îi plătești direct către Google și Meta. Orientativ, 60% merge pe Google, unde oamenii caută deja o locuință, și 40% pe Meta. În fiecare lună mutăm bugetul spre canalul cu cel mai mic cost pe cerere."}},{"@type":"Question","name":"Puteți pune pe site un calculator de credit?","acceptedAnswer":{"@type":"Answer","text":"Da. Putem adăuga o pagină despre opțiunile de plată și un calculator de credit, cu datele primite de la banca sau de la agentul de credite cu care lucrezi."}},{"@type":"Question","name":"Puteți colabora cu agenția de PR sau agentul imobiliar al meu?","acceptedAnswer":{"@type":"Answer","text":"Da. Agentul imobiliar primește cererile din CRM, iar cu agenția de PR și cu fotografii stabilim din timp mesajul și materialele."}},{"@type":"Question","name":"Ce se întâmplă după ce se vinde ultima unitate? Mai am nevoie de site?","acceptedAnswer":{"@type":"Answer","text":"Site-ul rămâne online, pentru că următorii cumpărători vor să vadă ce ai construit deja. Bugetul de reclame scade la minimum. La faza următoare folosim același brand și același CRM."}},{"@type":"Question","name":"Lucrați și cu dezvoltatori din afara Iașiului?","acceptedAnswer":{"@type":"Answer","text":"Da. Lucrăm online, cu întâlniri video, iar campaniile le facem pe orice oraș. Proiectele imobiliare din portofoliu sunt în Iași, Botoșani (Alfa Park) și Bușteni (Bucegii la Fereastră). Avem pagini separate pentru București și Ilfov, Cluj-Napoca, Timișoara, Brașov și Constanța."}},{"@type":"Question","name":"Am doar terenul. Cu ce începem?","acceptedAnswer":{"@type":"Answer","text":"Începem cu analiza de zonă, care costă 800€ și arată ansamblurile concurente, cererea și prețurile din jur. Dacă trebuie să decizi ce construiești, raportul de validare comercială pornește de la 2.500€."}},{"@type":"Question","name":"Vă ocupați și de vânzarea apartamentelor?","acceptedAnswer":{"@type":"Answer","text":"Da, dacă vrei. Agenții noștri sună fiecare cerere, programează vizionările și duc discuția până la antecontract. Se plătește cu onorariu lunar și comision la vânzare, stabilite pe proiect. Dacă ai deja echipă de vânzări, îi dăm CRM-ul și lucrăm cu ea."}},{"@type":"Question","name":"Ce primesc în raportul lunar?","acceptedAnswer":{"@type":"Answer","text":"Cereri pe fiecare canal, cost pe cerere, cereri calificate, vizionări și antecontracte, plus ce schimbăm luna următoare. La un ansamblu din Iași, în iulie–octombrie 2026, din 978 de cereri unice cam 9% au ajuns la vizionare și 9 la antecontract. Îți trimitem la cerere un raport-exemplu anonimizat."}},{"@type":"Question","name":"Ce rămâne al meu dacă ne oprim?","acceptedAnswer":{"@type":"Answer","text":"Tot: conturile de reclame, pixelul, CRM-ul cu toate cererile, site-ul, domeniul, fișierele de brand, randările și rapoartele. Totul e pe firma ta de la început."}},{"@type":"Question","name":"Cât costă marketingul pentru un proiect rezidențial?","acceptedAnswer":{"@type":"Answer","text":"Brandul costă între 500€ și 2.500€, site-ul între 750€ și 2.500€, iar administrarea campaniilor 200€ pe lună pentru Google și 200€ pe lună pentru Meta. Brandul și site-ul Standard, planul de campanii, configurarea și șase luni pe ambele platforme costă împreună 5.500€, fără bugetul de reclame. Analiza de zonă costă 800€, sumă care se scade din costul brandului și al site-ului dacă lansăm împreună."}},{"@type":"Question","name":"Faceți și randări 3D și tur virtual?","acceptedAnswer":{"@type":"Answer","text":"Da. Construim apartamentul în 3D după planul arhitectului, îl mobilăm în stilul ales și facem randări pentru fiecare cameră, plus un tur virtual care se deschide pe telefon. Pornește de la 500€ pe apartament. Dacă arhitectul are deja randări de fațadă, le folosim și pe acelea. Vezi turul virtual 3D."}},{"@type":"Question","name":"Cum vindem apartamente înainte de finalizarea construcției?","acceptedAnswer":{"@type":"Answer","text":"Cumpărătorul are nevoie de planuri clare, de prețuri și de stadiul lucrărilor, actualizat în fiecare lună. Înainte de lansare strângem o listă de oameni interesați, iar până la antecontract le trimitem e-mailuri automate. Am descris pașii în articolul cum vinzi apartamente înainte de finalizarea construcției."}},{"@type":"Question","name":"Colaborați cu agențiile imobiliare și portalurile de anunțuri?","acceptedAnswer":{"@type":"Answer","text":"Da. Coordonăm listările pe portaluri precum Imobiliare.ro și Storia, cu tracking separat pe fiecare canal, și predăm lead-urile către agenții tăi sau agenția parteneră prin CRM. Vezi exact de unde vine fiecare cumpărător și ce canal merită buget."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Marketing dezvoltatori imobiliari","item":"https://visience.ro/marketing-dezvoltatori-imobiliari/"}]}]}6:["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$19"}}],"$L1a"],null,"$L1b"]}]
 1c:[]
 7:"$W1c"
 8:["$","$1","h",{"children":[null,["$","$L1d",null,{"children":"$L1e"}],["$","div",null,{"hidden":true,"children":["$","$L1f",null,{"children":["$","$20",null,{"name":"Next.Metadata","children":"$L21"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
@@ -701,7 +701,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
 14:["$","$L17",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L18",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]
 15:["$","$L22",null,{}]
 16:["$","$L23",null,{}]
-24:T13852,<style>
+24:T13dcc,<style>
 .dev-page { background: var(--cream); }
 
 .dev-section__head {
@@ -1646,6 +1646,10 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
 /* pe cardurile de rezultate punem sigla clientului, curata, fara imagine sub ea */
 .br-rez__lg { display: block; margin-bottom: 22px; }
 .br-rez__lg img { display: block; width: auto; height: 34px; max-width: 180px; }
+
+/* linkuri in text */
+.dev-faq-item p a, .br-list__i p a, .br-nota a { color: var(--acc-deep); text-decoration: underline; text-underline-offset: 3px; }
+.br-list + .br-tar__h { margin-top: 48px; }
 </style>
 <main class="dev-page">
 
@@ -1663,15 +1667,14 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
 
     <div class="wrap dev-hero__in">
       <h1 class="dd dd-xl" id="dev-hero-h">Marketing imobiliar pentru dezvoltatori</h1>
-      <p class="dev-hero__sub">de la prima postare la ultimul apartament vândut</p>
+      <p class="dev-hero__sub">Promovăm proiecte rezidențiale de la teren la ultimul apartament vândut</p>
       <p class="body-lg">
-        Lucrăm cu dezvoltatori imobiliari care vând apartamente noi: brand de ansamblu,
-        website cu pagini de apartamente, campanii Google și Meta și un singur loc în care
-        intră toate lead-urile. Tu construiești, noi ducem proiectul în fața oamenilor
-        care chiar cumpără. La cerere, ne ocupăm și de vânzarea apartamentelor.
+        Facem brandul, site-ul cu grila de apartamente și campaniile Google și Meta, iar la
+        cerere ne ocupăm și de vânzare. Analiza de zonă costă 800€, site-ul pornește de la 750€,
+        iar campaniile costă 200€ pe lună pentru fiecare platformă.
       </p>
       <div class="dev-hero__acts">
-        <a href="/contact/" class="btn btn-solid">Cere o propunere pentru ansamblul tău <span aria-hidden="true">→</span></a>
+        <a href="/contact/" class="btn btn-solid">Cere o propunere <span aria-hidden="true">→</span></a>
         <a href="/analiza-de-zona/" class="btn btn-ghost">Începe cu analiza de zonă</a>
       </div>
       <div class="dev-hero__stats">
@@ -1719,15 +1722,25 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
   <section class="br-sec" id="etape">
     <div class="wrap">
       <div class="br-h rv">
-        <h2>De unde pornim, după stadiul proiectului</h2>
-        <p>Ce îți trebuie depinde de unde ești. Cu terenul abia cumpărat ai nevoie de cifre, nu de reclame. Cu autorizația în mână ai nevoie de nume, de site și de primele cereri. Lucrăm pe fiecare etapă și îți spunem ce merită făcut acum și ce poate aștepta.</p>
+        <h2>Marketing pentru un proiect rezidențial, etapă cu etapă</h2>
+        <p>Ce îți trebuie depinde de stadiul proiectului. Plătești fiecare serviciu separat, când ajungi la el.</p>
       </div>
       <div class="br-list rv rv-d2">
-        <div class="br-list__i"><span class="br-list__n">01</span><div><h3>Ai terenul și decizi ce construiești</h3><p>Analiza de zonă, 800€, îți arată ansamblurile concurente, cererea online și prețurile din jur. Pentru decizii mai mari, raportul de validare comercială, de la 2.500€, spune ce tipologii, câte apartamente și la ce preț se vând acolo.</p></div></div>
-        <div class="br-list__i"><span class="br-list__n">02</span><div><h3>Proiectezi sau aștepți autorizația</h3><p>Numele ansamblului, brandul, site-ul cu grila de apartamente, randările și turul virtual 3D. Strângem din timp lista de interesați, ca la lansare să ai deja cui vinde.</p></div></div>
-        <div class="br-list__i"><span class="br-list__n">03</span><div><h3>Construiești și vinzi din șantier</h3><p>Campanii Google și Meta, pagini de ofertă, CRM pentru toate cererile, vizionări și zile ale porților deschise, cu raport în fiecare lună.</p></div></div>
-        <div class="br-list__i"><span class="br-list__n">04</span><div><h3>Vinzi ultimele apartamente</h3><p>Reclame către cei care au văzut deja ansamblul, oferte pe apartamentele rămase și faza următoare pornită cu același brand.</p></div></div>
+        <div class="br-list__i"><span class="br-list__n">01</span><div><h3>Ai terenul și decizi ce construiești</h3><p>Analiza de zonă costă 800€ și îți arată ansamblurile concurente, cererea online și prețurile din jur. Raportul de validare comercială pornește de la 2.500€ și spune ce tipologii se cer acolo, câte apartamente să construiești și la ce preț să le vinzi.</p></div></div>
+        <div class="br-list__i"><span class="br-list__n">02</span><div><h3>Proiectezi sau aștepți autorizația</h3><p>Lucrăm la brand, la site-ul cu grila de apartamente, la randări și la turul 3D. Brandul și site-ul costă împreună 2.400€ în variantele Standard, iar turul 3D pornește de la 500€ pe apartament. Până la lansare strângem lista de oameni interesați.</p></div></div>
+        <div class="br-list__i"><span class="br-list__n">03</span><div><h3>Construiești și vinzi din șantier</h3><p>Pornim campaniile Google și Meta, iar cererile ajung în CRM. Planul de campanii costă 500€, configurarea 200€, iar administrarea 400€ pe lună pentru ambele platforme. În fiecare lună primești un raport.</p></div></div>
+        <div class="br-list__i"><span class="br-list__n">04</span><div><h3>Vinzi ultimele apartamente</h3><p>Arătăm reclame celor care au văzut deja ansamblul. Remarketingul costă 200€, iar o secvență de e-mailuri automate 300€. Pentru faza următoare rămâne același brand, iar planul de campanii costă 250€.</p></div></div>
       </div>
+      <h3 class="br-tar__h">Cât costă brandul, site-ul și primele șase luni de campanii</h3>
+      <div class="br-tar rv">
+        <div class="br-tar__i"><span class="br-tar__n">Branding Standard</span><span class="br-tar__p">1.200€</span></div>
+        <div class="br-tar__i"><span class="br-tar__n">Website Standard, cu CRM și grila de apartamente</span><span class="br-tar__p">1.200€</span></div>
+        <div class="br-tar__i"><span class="br-tar__n">Strategie și plan de campanii</span><span class="br-tar__p">500€</span></div>
+        <div class="br-tar__i"><span class="br-tar__n">Configurarea campaniilor și măsurarea conversiilor</span><span class="br-tar__p">200€</span></div>
+        <div class="br-tar__i"><span class="br-tar__n">Administrarea campaniilor Google și Meta, șase luni</span><span class="br-tar__p">2.400€</span></div>
+        <div class="br-tar__i"><span class="br-tar__n"><b>Total</b></span><span class="br-tar__p">5.500€</span></div>
+      </div>
+      <p class="br-nota">Domeniul și găzduirea costă încă 100€ pe an. Bugetul de reclame se plătește direct către Google și Meta, iar pentru un ansamblu mediu recomandăm 1.500–2.500€ pe lună. Pe blog explicăm <a href="/blog/cand-incepi-marketingul-unui-proiect-imobiliar/">când începe marketingul unui proiect imobiliar</a> și <a href="/blog/cat-costa-promovarea-unui-ansamblu-rezidential/">cât costă promovarea unui ansamblu rezidențial</a>.</p>
     </div>
   </section>
 
@@ -1738,10 +1751,10 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
         <p>Suntem o agenție de marketing imobiliar din Iași, cu clienți în toată țara. Ne ocupăm de promovarea unui ansamblu rezidențial de la primul semn de pe gard până la ultimul apartament vândut, cu aceeași echipă de la un capăt la altul.</p>
       </div>
       <div class="br-list rv rv-d2">
-        <div class="br-list__i"><span class="br-list__n">01</span><div><h3>Un singur partener</h3><p>Brand, website, campanii, conținut și lead-uri sub același acoperiș. Un singur om de contact, nu cinci firme care dau vina una pe alta.</p></div></div>
-        <div class="br-list__i"><span class="br-list__n">02</span><div><h3>Raportare clară</h3><p>Vezi ce funcționează și de unde vine fiecare cumpărător. Decizii pe date, nu pe presupuneri.</p></div></div>
-        <div class="br-list__i"><span class="br-list__n">03</span><div><h3>Fără prețuri ascunse</h3><p>Toate prețurile sunt publice, pe această pagină, serviciu cu serviciu. Fără surprize în factură.</p></div></div>
-        <div class="br-list__i"><span class="br-list__n">04</span><div><h3>Răspuns personal</h3><p>Rămânem implicați direct în proiect. Nu te pasăm unui junior după semnare.</p></div></div>
+        <div class="br-list__i"><span class="br-list__n">01</span><div><h3>Un singur partener</h3><p>Brandul, site-ul, campaniile și conținutul sunt făcute de aceeași echipă, iar tu vorbești cu un singur om de contact.</p></div></div>
+        <div class="br-list__i"><span class="br-list__n">02</span><div><h3>Raportare clară</h3><p>În fiecare lună vezi din ce canal vin cererile și cât a costat o cerere.</p></div></div>
+        <div class="br-list__i"><span class="br-list__n">03</span><div><h3>Prețuri publice</h3><p>Prețurile sunt scrise pe această pagină, serviciu cu serviciu.</p></div></div>
+        <div class="br-list__i"><span class="br-list__n">04</span><div><h3>Același om de la început</h3><p>Omul cu care discuți oferta se ocupă de proiect și după semnare.</p></div></div>
       </div>
     </div>
   </section>
@@ -1749,8 +1762,8 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
   <section class="br-sec" id="servicii">
     <div class="wrap">
       <div class="br-h rv">
-        <h2>Tot ce îi trebuie unui ansamblu ca să se vândă, într-un singur loc</h2>
-        <p>Promovarea unui ansamblu rezidențial nu înseamnă doar reclame. Nu trebuie să lucrezi cu o firmă pentru design, cu alta pentru site, cu alta pentru campanii și cu încă una pentru social media. Ne ocupăm de tot lanțul, iar la final îți dăm și un CRM în care ai toate lead-urile și le gestionezi cu echipa ta de vânzări.</p>
+        <h2>Servicii de marketing pentru ansambluri rezidențiale</h2>
+        <p>Ne ocupăm de brand, de site, de campanii și de social media. Echipa ta de vânzări lucrează cu toate cererile într-un singur CRM.</p>
       </div>
       <div class="br-lant rv">
         <div class="br-lant__c"><p class="br-lant__n">Prezență</p><p class="br-lant__p">Brand, website și social media</p></div>
@@ -1760,11 +1773,11 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
         <div class="br-lant__c"><p class="br-lant__n">Vânzare</p><p class="br-lant__p">Rapoarte și, dacă vrei, agenți</p></div>
       </div>
       <div class="br-list rv rv-d2">
-        <div class="br-list__i"><span class="br-list__n">01</span><div><h3>Branding de ansamblu rezidențial</h3><p>Un brand de proiect imobiliar începe cu un nume de companie bine ales, apoi un nume de complex pe măsură. Lumea te ține minte, așa că la următorul proiect pornești cu notorietate, nu de la zero. Logo, paletă, brand book, totul consecvent.</p></div></div>
-        <div class="br-list__i"><span class="br-list__n">02</span><div><h3>Website și pagini de apartamente</h3><p>Site rapid pe mobil, cu o pagină dedicată pentru fiecare tip de apartament: planuri, randări, dotări, preț și formular propriu.</p></div></div>
-        <div class="br-list__i"><span class="br-list__n">03</span><div><h3>Campanii Google și Meta</h3><p>Generare de lead-uri prin Search, Display, YouTube, Facebook și Instagram, cu direcționare pe zonă și pe intenția reală de cumpărare.</p></div></div>
+        <div class="br-list__i"><span class="br-list__n">01</span><div><h3>Branding de ansamblu rezidențial</h3><p>Un <a href="/branding-imobiliar/">brand de proiect imobiliar</a> începe cu numele companiei și cu numele ansamblului. Facem logo-ul, paleta de culori și brand book-ul, iar la următorul proiect pornești cu un nume deja cunoscut.</p></div></div>
+        <div class="br-list__i"><span class="br-list__n">02</span><div><h3>Website și pagini de apartamente</h3><p>Site-ul se deschide repede pe telefon și are câte o pagină pentru fiecare tip de apartament, cu planuri, randări, dotări, preț și formular.</p></div></div>
+        <div class="br-list__i"><span class="br-list__n">03</span><div><h3>Campanii Google și Meta</h3><p>Reclamele apar în căutările Google, pe YouTube, pe Facebook și pe Instagram. Pe blog explicăm <a href="/blog/google-ads-ansamblu-rezidential/">cum funcționează Google Ads pentru un ansamblu rezidențial</a>.</p></div></div>
         <div class="br-list__i"><span class="br-list__n">04</span><div><h3>SEO și Google Maps</h3><p>Site-ul prinde căutările organice pentru zona ta, iar profilul Google Business aduce telefoane direct de pe hartă.</p></div></div>
-        <div class="br-list__i"><span class="br-list__n">05</span><div><h3>Producție vizuală</h3><p>Facem randări 3D pentru fiecare cameră și <a href="/tur-virtual-3d-apartamente/">tur virtual 3D</a> al apartamentelor, iar foto de șantier și video cu drona le coordonăm. Conținut care vinde stilul de viață, nu doar blocul.</p></div></div>
+        <div class="br-list__i"><span class="br-list__n">05</span><div><h3>Producție vizuală</h3><p>Facem randări 3D pentru fiecare cameră și <a href="/tur-virtual-3d-apartamente/">tur virtual 3D</a> al apartamentelor, iar fotografiile de pe șantier și filmările cu drona le coordonăm noi.</p></div></div>
         <div class="br-list__i"><span class="br-list__n">06</span><div><h3>CRM și grila de apartamente</h3><p>Toate lead-urile într-un singur loc, cu status pe fiecare cumpărător și cont pentru fiecare agent. Plus grila apartamentelor pe site, unde clientul vede în timp real ce e liber, ce e rezervat și ce s-a vândut.</p></div></div>
         <div class="br-list__i"><span class="br-list__n">07</span><div><h3>Vânzarea apartamentelor, la cerere</h3><p>Dacă nu vrei să-ți faci echipă de vânzări, ne ocupăm noi: agenții sună fiecare cerere, programează vizionările și duc discuția până la antecontract. Se plătește cu onorariu lunar și comision la vânzare, stabilite pe proiect.</p></div></div>
       </div>
@@ -1779,7 +1792,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
       </div>
       <div class="br-list rv rv-d2">
         <div class="br-list__i"><span class="br-list__n">01</span><div><h3>Grila de apartamente, live pe site</h3><p>Fiecare apartament e marcat ca disponibil, rezervat sau vândut, iar grila se actualizează în timp real. Cumpărătorul vede pe loc ce mai e liber, iar tu nu mai răspunzi de zece ori la aceeași întrebare.</p></div></div>
-        <div class="br-list__i"><span class="br-list__n">02</span><div><h3>Vezi de unde vine fiecare cumpărător</h3><p>Vezi ce canal de reclamă îți aduce vânzări reale, nu doar formulare completate. Fiecare lead vine cu pagina de intrare, butonul apăsat și sursa vizitei.</p></div></div>
+        <div class="br-list__i"><span class="br-list__n">02</span><div><h3>Vezi de unde vine fiecare cumpărător</h3><p>Vezi ce canal de reclamă îți aduce antecontracte. Fiecare lead vine cu pagina de intrare, butonul apăsat și sursa vizitei.</p></div></div>
         <div class="br-list__i"><span class="br-list__n">03</span><div><h3>Se leagă de echipa ta de vânzări</h3><p>Cont separat pentru fiecare agent, status pe fiecare cumpărător și raport lunar. Se poate lega și de agenția parteneră, cu predarea lead-urilor și măsurare separată pe fiecare canal.</p></div></div>
       </div>
     </div>
@@ -1788,12 +1801,12 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
   <section class="br-sec" id="proiecte">
     <div class="wrap">
       <div class="br-h rv">
-        <h2>Experiență reală în domeniul imobiliar</h2>
-        <p>Nu învățăm meserie pe proiectul tău. Am dus deja ansambluri rezidențiale și cartiere de case de la lansare la vânzare, cu brand, website, campanii și conținut care aduc cumpărători. Apasă pe oricare ca să vezi ce am făcut acolo.</p>
+        <h2>Proiecte imobiliare la care am lucrat</h2>
+        <p>Am dus ansambluri rezidențiale și cartiere de case de la lansare la vânzare, cu brand, site, campanii și conținut. Apasă pe un proiect ca să vezi ce am făcut acolo.</p>
       </div>
       <div class="br-proj rv rv-d2">
         <a class="br-proj__c" href="/proiecte/house-vision/">
-          <span class="br-proj__img"><img src="/media/tiles/v3/house-vision.avif" alt="House Vision — proiect Visience" width="720" height="900" loading="lazy"></span>
+          <span class="br-proj__img"><img src="/media/tiles/v3/house-vision.avif" alt="House Vision, proiect Visience" width="720" height="900" loading="lazy"></span>
           <span class="br-proj__b">
             <span class="br-proj__n">House Vision</span>
             <span class="br-proj__p">Case P+E în Miroslava. Site nou cu casele în 3D, CRM, social media și campanii.</span>
@@ -1801,7 +1814,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
           </span>
         </a>
         <a class="br-proj__c" href="https://www.bucegii-la-fereastra.ro/" target="_blank" rel="noopener">
-          <span class="br-proj__img"><img src="/media/tiles/v2/bucegii-la-fereastra.avif" alt="Bucegii la Fereastră — proiect Visience" width="720" height="900" loading="lazy"></span>
+          <span class="br-proj__img"><img src="/media/tiles/v2/bucegii-la-fereastra.avif" alt="Bucegii la Fereastră, proiect Visience" width="720" height="900" loading="lazy"></span>
           <span class="br-proj__b">
             <span class="br-proj__n">Bucegii la Fereastră</span>
             <span class="br-proj__p">Bloc de 26 de apartamente în Bușteni. Website cu disponibilitatea luată din CRM, la zi.</span>
@@ -1809,7 +1822,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
           </span>
         </a>
         <a class="br-proj__c" href="/proiecte/cameo-residence/">
-          <span class="br-proj__img"><img src="/media/tiles/v2/cameo-residence.avif" alt="Cameo Residence — proiect Visience" width="720" height="900" loading="lazy"></span>
+          <span class="br-proj__img"><img src="/media/tiles/v2/cameo-residence.avif" alt="Cameo Residence, proiect Visience" width="720" height="900" loading="lazy"></span>
           <span class="br-proj__b">
             <span class="br-proj__n">Cameo Residence</span>
             <span class="br-proj__p">Logo, website cu pagini per apartament, social media și campanii Meta.</span>
@@ -1817,7 +1830,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
           </span>
         </a>
         <a class="br-proj__c" href="/proiecte/vlaicu87/">
-          <span class="br-proj__img"><img src="/media/tiles/v2/vlaicu87.avif" alt="Vlaicu87 — proiect Visience" width="720" height="900" loading="lazy"></span>
+          <span class="br-proj__img"><img src="/media/tiles/v2/vlaicu87.avif" alt="Vlaicu87, proiect Visience" width="720" height="900" loading="lazy"></span>
           <span class="br-proj__b">
             <span class="br-proj__n">Vlaicu87</span>
             <span class="br-proj__p">Cartier de case cu parc propriu. Branding de ansamblu și website.</span>
@@ -1825,7 +1838,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
           </span>
         </a>
         <a class="br-proj__c" href="/proiecte/grand-beetle/">
-          <span class="br-proj__img"><img src="/media/tiles/v3/grand-beetle.avif" alt="Grand Beetle — proiect Visience" width="720" height="900" loading="lazy"></span>
+          <span class="br-proj__img"><img src="/media/tiles/v3/grand-beetle.avif" alt="Grand Beetle, proiect Visience" width="720" height="900" loading="lazy"></span>
           <span class="br-proj__b">
             <span class="br-proj__n">Grand Beetle</span>
             <span class="br-proj__p">Identitate și website pentru un ansamblu nou din Iași.</span>
@@ -1833,7 +1846,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
           </span>
         </a>
         <a class="br-proj__c" href="/proiecte/alfa-park-residence/">
-          <span class="br-proj__img"><img src="/media/tiles/v2/alfa-park-residence.avif" alt="Alfa Park Residence — proiect Visience" width="720" height="900" loading="lazy"></span>
+          <span class="br-proj__img"><img src="/media/tiles/v2/alfa-park-residence.avif" alt="Alfa Park Residence, proiect Visience" width="720" height="900" loading="lazy"></span>
           <span class="br-proj__b">
             <span class="br-proj__n">Alfa Park Residence</span>
             <span class="br-proj__p">Website pentru vânzarea unităților, la Botoșani.</span>
@@ -1841,7 +1854,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
           </span>
         </a>
         <a class="br-proj__c" href="/proiecte/picolina/">
-          <span class="br-proj__img"><img src="/media/tiles/v3/picolina-b.avif" alt="Picolina Bucium — proiect Visience" width="720" height="900" loading="lazy"></span>
+          <span class="br-proj__img"><img src="/media/tiles/v3/picolina-b.avif" alt="Picolina Bucium, proiect Visience" width="720" height="900" loading="lazy"></span>
           <span class="br-proj__b">
             <span class="br-proj__n">Picolina Bucium</span>
             <span class="br-proj__p">Case și blocuri: brand, site, campanii și materiale de vânzare.</span>
@@ -1849,7 +1862,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
           </span>
         </a>
         <a class="br-proj__c" href="/proiecte/armur-design/">
-          <span class="br-proj__img"><img src="/media/tiles/v3/armur-design.avif" alt="Armur Design — proiect Visience" width="720" height="900" loading="lazy"></span>
+          <span class="br-proj__img"><img src="/media/tiles/v3/armur-design.avif" alt="Armur Design, proiect Visience" width="720" height="900" loading="lazy"></span>
           <span class="br-proj__b">
             <span class="br-proj__n">Armur Design</span>
             <span class="br-proj__p">Amenajări și construcții, cu ansamblul rezidențial Galata.</span>
@@ -1857,7 +1870,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
           </span>
         </a>
         <a class="br-proj__c" href="https://4biz.properties/" target="_blank" rel="noopener">
-          <span class="br-proj__img"><img src="/media/tiles/v2/4biz-properties.avif" alt="4Biz Properties — proiect Visience" width="720" height="900" loading="lazy"></span>
+          <span class="br-proj__img"><img src="/media/tiles/v2/4biz-properties.avif" alt="4Biz Properties, proiect Visience" width="720" height="900" loading="lazy"></span>
           <span class="br-proj__b">
             <span class="br-proj__n">4Biz Properties</span>
             <span class="br-proj__p">Consultanță imobiliară comercială: site, identitate și campanii.</span>
@@ -1871,7 +1884,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
   <section class="br-sec br-sec--ink" id="rezultate">
     <div class="wrap">
       <div class="br-h rv">
-        <h2>Rezultate, nu promisiuni</h2>
+        <h2>Câte cereri au adus campaniile</h2>
         <p>Cifrele sunt de la dezvoltatori imobiliari cu care lucrăm și vin din campanii duse cap-coadă: pagină de ofertă, campanii Google și Meta, lead-uri adunate într-un singur tabel și predate echipei de vânzări.</p>
       </div>
       <div class="br-rez rv rv-d2">
@@ -1901,7 +1914,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
       </div>
       <div class="br-list rv rv-d2">
         <div class="br-list__i"><span class="br-list__n">01</span><div><h3>Raport lunar pe fiecare etapă</h3><p>Cereri pe fiecare canal, cost pe cerere, cereri calificate, vizionări și antecontracte. Etapele de după primul telefon vin din CRM, unde echipa de vânzări marchează fiecare cumpărător.</p></div></div>
-        <div class="br-list__i"><span class="br-list__n">02</span><div><h3>Exemplu real, un ansamblu din Iași</h3><p>Între iulie și octombrie 2026: aproape 4.900€ buget pe Meta, 978 de cereri unice în CRM, cam 11% calificate, cam 9% ajunse la vizionare și 9 antecontracte. Așa arată o pâlnie reală, nu doar numărul de formulare.</p></div></div>
+        <div class="br-list__i"><span class="br-list__n">02</span><div><h3>Exemplu real, un ansamblu din Iași</h3><p>Între iulie și octombrie 2026: aproape 4.900€ buget pe Meta, 978 de cereri unice în CRM, cam 11% calificate, cam 9% ajunse la vizionare și 9 antecontracte. </p></div></div>
         <div class="br-list__i"><span class="br-list__n">03</span><div><h3>Raport-exemplu, la cerere</h3><p>Îți trimitem un raport lunar anonimizat, ca să vezi exact ce primești în fiecare lună, cu cifrele și deciziile luate pe ele.</p></div></div>
         <div class="br-list__i"><span class="br-list__n">04</span><div><h3>Conturile și datele sunt ale tale</h3><p>Conturile de reclame, pixelul, CRM-ul cu toate cererile, site-ul și materialele sunt pe firma ta. Bugetul de reclame îl plătești direct către Google și Meta.</p></div></div>
         <div class="br-list__i"><span class="br-list__n">05</span><div><h3>Dacă ne oprim, predăm tot</h3><p>Accesele, exportul cererilor din CRM, fișierele de brand, randările și rapoartele rămân la tine.</p></div></div>
@@ -1983,7 +1996,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
           </figure>
         </div>
         <div class="br-anat__rest">
-          <div><b>Locație pe hartă</b><p>Distanțe reale față de școli, magazine și centru, nu doar o adresă scrisă.</p></div>
+          <div><b>Locație pe hartă</b><p>Distanțele până la școli, magazine și centru.</p></div>
           <div><b>Formular de contact</b><p>Pe aceeași pagină, scurt, cu datele care ajung direct în CRM.</p></div>
           <div><b>Vrei lista completă?</b><p><a href="/anatomia-paginii-care-vinde/">Macheta desfăcută în 19 piese</a>, cu ce trebuie să conțină fiecare și ce o strică.</p></div>
         </div>
@@ -2077,7 +2090,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
         <div class="br-tar__i"><span class="br-tar__n">Mentenanță lunară<small>Actualizări, backup, mici modificări.</small></span><span class="br-tar__p">de la 100€/lună</span></div>
         <div class="br-tar__i"><span class="br-tar__n">Vânzare cu echipă de agenți<small>Agenții sună fiecare cerere, programează vizionările și duc discuția până la antecontract. Onorariu lunar și comision la vânzare.</small></span><span class="br-tar__p">la cerere</span></div>
       </div>
-      <p class="br-nota">Costuri în plus: domeniu 15€ și găzduire 85€ pe an. Bugetul de reclame nu este inclus: se pune direct în conturile tale Google Ads și Meta și merge integral la ele. Pentru un ansamblu mediu recomandăm de la 1.500-2.500€ pe lună.</p>
+      <p class="br-nota">Costuri în plus: domeniu 15€ și găzduire 85€ pe an. Bugetul de reclame nu este inclus: se pune direct în conturile tale Google Ads și Meta și merge integral la ele. Pentru un ansamblu mediu recomandăm 1.500–2.500€ pe lună.</p>
       <p class="br-tar__cta"><a href="/contact/" class="btn btn-solid">Cere ofertă pentru ansamblul tău <span aria-hidden="true">→</span></a></p>
     </div>
   </section>
@@ -2085,34 +2098,39 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
 <section class="dev-faq">
     <div class="wrap">
       <div class="dev-section__head rv">
-        <h2 class="dd dd-lg">Ce ne întreabă cel mai des dezvoltatorii imobiliari</h2>
+        <h2 class="dd dd-lg">Întrebări despre marketingul unui proiect rezidențial</h2>
       </div>
 
       <div class="dev-faq__list rv rv-d2">
 
         <details class="dev-faq-item">
+          <summary>Când începem marketingul unui proiect rezidențial?</summary>
+          <p>Numele, site-ul și turul 3D le pregătim cât aștepți autorizația de construire. Promovarea începe, cel mai bine, după autorizație, cu 3–6 luni înainte de șantier. Până la lansare strângem lista de oameni interesați, ca să ai cui trimite prețurile.</p>
+        </details>
+
+        <details class="dev-faq-item">
           <summary>În cât timp pot lansa site-ul ansamblului meu?</summary>
-          <p>Depinde de câte tipologii de apartament intră pe site și de cât de repede primim planurile și randările. Termenul îl fixăm în ofertă și îl ținem.</p>
+          <p>De regulă, varianta Basic este gata în 2–4 săptămâni, Standard în 3–6 săptămâni și Premium în 4–8 săptămâni. Contează câte tipologii de apartament intră pe site și cât de repede primim planurile și randările. Termenul exact îl scriem în ofertă și îl respectăm.</p>
         </details>
 
         <details class="dev-faq-item">
           <summary>Cât cheltui lunar pe Google și Meta Ads?</summary>
-          <p>Bugetul de Ads NU este inclus în prețurile noastre — îl plătești direct la Google și Meta. Recomandăm minim 1.000€/lună pe Google + 800€/lună pe Meta pentru un cartier mediu. Orientativ, împărțim 60% Google (căutări cu intenție) și 40% Meta, apoi mutăm lunar bugetul spre canalul cu cel mai mic cost per lead.</p>
+          <p>Pentru un ansamblu mediu recomandăm 1.500–2.500€ pe lună, bani pe care îi plătești direct către Google și Meta. Orientativ, 60% merge pe Google, unde oamenii caută deja o locuință, și 40% pe Meta. În fiecare lună mutăm bugetul spre canalul cu cel mai mic cost pe cerere.</p>
         </details>
 
         <details class="dev-faq-item">
-          <summary>Aveți experiență cu vânzări pe credit ipotecar?</summary>
-          <p>Da. Toate site-urile noastre includ pagini despre opțiunile de plată, simulator credit, parteneri bancari. Lucrăm cu agenți de creditare pentru a integra calculator interactiv pe site.</p>
+          <summary>Puteți pune pe site un calculator de credit?</summary>
+          <p>Da. Putem adăuga o pagină despre opțiunile de plată și un calculator de credit, cu datele primite de la banca sau de la agentul de credite cu care lucrezi.</p>
         </details>
 
         <details class="dev-faq-item">
           <summary>Puteți colabora cu agenția de PR sau agentul imobiliar al meu?</summary>
-          <p>Da, lucrăm frecvent în echipe extinse. Coordonăm cu agentul imobiliar pentru lead handover, cu PR-ul pentru consistență mesaj, cu fotografi/3D pentru asset-uri vizuale.</p>
+          <p>Da. Agentul imobiliar primește cererile din CRM, iar cu agenția de PR și cu fotografii stabilim din timp mesajul și materialele.</p>
         </details>
 
         <details class="dev-faq-item">
           <summary>Ce se întâmplă după ce se vinde ultima unitate? Mai am nevoie de site?</summary>
-          <p>Păstrăm site-ul live pentru încrederea de brand (cumpărătorii vor să-l verifice). Reducem bugetul de Ads la minimum. Dacă lansezi următoarea fază sau proiect, începem ușor — fundamentul de brand și CRM există deja.</p>
+          <p>Site-ul rămâne online, pentru că următorii cumpărători vor să vadă ce ai construit deja. Bugetul de reclame scade la minimum. La faza următoare folosim același brand și același CRM.</p>
         </details>
 
         <details class="dev-faq-item">
@@ -2121,7 +2139,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
         </details>
         <details class="dev-faq-item">
           <summary>Am doar terenul. Cu ce începem?</summary>
-          <p>Cu cifrele, nu cu reclamele. Analiza de zonă, 800€, arată ansamblurile concurente, cererea și prețurile din jur. Dacă trebuie să decizi ce construiești, raportul de validare comercială, de la 2.500€, spune ce tipologii, câte apartamente și la ce preț se vând acolo.</p>
+          <p>Începem cu <a href="/analiza-de-zona/">analiza de zonă</a>, care costă 800€ și arată ansamblurile concurente, cererea și prețurile din jur. Dacă trebuie să decizi ce construiești, raportul de validare comercială pornește de la 2.500€.</p>
         </details>
         <details class="dev-faq-item">
           <summary>Vă ocupați și de vânzarea apartamentelor?</summary>
@@ -2137,8 +2155,8 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
         </details>
 
         <details class="dev-faq-item">
-          <summary>Cât costă marketingul pentru un ansamblu rezidențial?</summary>
-          <p>Plătești fiecare serviciu separat, după ce îți trebuie. Brandul pornește de la 500€ pentru logo și ajunge la 2.500€ cu brand book complet, site-ul costă între 750€ și 2.500€, iar campaniile 200€ pe lună pe Google și 200€ pe lună pe Meta, oricâte campanii pe fiecare platformă. Toate prețurile sunt publice, pe această pagină. Bugetul de Ads se plătește separat, direct la Google și Meta, iar analiza de zonă costă 800€ și se scade din costul brandului și al site-ului dacă mergem mai departe.</p>
+          <summary>Cât costă marketingul pentru un proiect rezidențial?</summary>
+          <p>Brandul costă între 500€ și 2.500€, site-ul între 750€ și 2.500€, iar administrarea campaniilor 200€ pe lună pentru Google și 200€ pe lună pentru Meta. Brandul și site-ul Standard, planul de campanii, configurarea și șase luni pe ambele platforme costă împreună 5.500€, fără bugetul de reclame. Analiza de zonă costă 800€, sumă care se scade din costul brandului și al site-ului dacă lansăm împreună.</p>
         </details>
 
         <details class="dev-faq-item">
@@ -2148,7 +2166,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
 
         <details class="dev-faq-item">
           <summary>Cum vindem apartamente înainte de finalizarea construcției?</summary>
-          <p>Vânzarea off-plan cere încredere: website cu planuri clare și stadiul lucrărilor actualizat lunar, listă de așteptare cu ofertă de lansare, campanii de notorietate în zonă și e-mailuri automate care țin lead-urile calde până la precontract. E modelul după care lucrăm pe fiecare proiect rezidențial.</p>
+          <p>Cumpărătorul are nevoie de planuri clare, de prețuri și de stadiul lucrărilor, actualizat în fiecare lună. Înainte de lansare strângem o listă de oameni interesați, iar până la antecontract le trimitem e-mailuri automate. Am descris pașii în articolul <a href="/blog/cum-vinzi-apartamente-inainte-de-finalizarea-constructiei/">cum vinzi apartamente înainte de finalizarea construcției</a>.</p>
         </details>
 
         <details class="dev-faq-item">
@@ -2165,18 +2183,16 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
     <div class="wrap">
       <div class="rv">
         <h2 class="dd dd-lg dev-cta__h">
-          Următorul cartier<br>
-          <span class="hi">poate fi al tău.</span>
+          Spune-ne<br>
+        <span class="hi">despre proiect</span>
         </h2>
         <p class="dev-cta__p">
-          Spune-ne despre proiect. În 24 de ore îți răspundem cu o propunere de
-          promovare pentru ansamblul tău și programăm o discuție de 30 de minute.
-          Lucrăm la fel și cu un dezvoltator imobiliar la primul bloc, și cu unul
-          care e la al patrulea ansamblu.
+          Scrie-ne unde se află, câte locuințe are și în ce stadiu este. În 24 de ore îți trimitem
+        o propunere de promovare și stabilim o discuție de 30 de minute.
         </p>
         <div class="dev-cta__acts">
-          <a href="mailto:contact@visience.ro" class="btn btn-solid">
-            Solicită propunere <span style="margin-left:4px">→</span>
+          <a href="/contact/" class="btn btn-solid">
+          Cere o propunere <span style="margin-left:4px">→</span>
           </a>
           <a href="https://wa.me/40771486499" class="btn btn-dark">WhatsApp →</a>
           <!-- Google Calendar Appointment Scheduling begin -->
@@ -2207,7 +2223,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
     <div class="rel-trans">
       <span class="rel-trans__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Fără prețuri ascunse</span>
       <h2>Vezi exact cât plătești.</h2>
-      <p>Nu lucrăm cu tarife ascunse sau surprize în factură. Toate prețurile noastre sunt publice, serviciu cu serviciu. Alegi în cunoștință de cauză, fără presiune.</p>
+      <p>Toate prețurile noastre sunt publice, serviciu cu serviciu. Alegi în cunoștință de cauză, fără presiune.</p>
       <a href="/preturi/" class="rel-trans__link">Vezi toate prețurile <span aria-hidden="true">→</span></a>
     </div>
     <div class="rel-links">
@@ -2226,5 +2242,5 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic
 1b:["$","$L25",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
 1e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#FFFFFF","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#111114","media":"(prefers-color-scheme: dark)"}]]
 27:I[27201,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"IconMark"]
-21:[["$","title","0",{"children":"Marketing pentru Dezvoltatori Imobiliari — de la Lead la Vânzare | Visience"}],["$","meta","1",{"name":"description","content":"Marketing pentru dezvoltatori imobiliari: branding de ansamblu, site cu pagini de apartamente, campanii Google & Meta și, la cerere, vânzarea apartamentelor cu echipă de agenți. Prețuri publice."}],["$","link","2",{"rel":"canonical","href":"https://visience.ro/marketing-dezvoltatori-imobiliari/"}],["$","link","3",{"rel":"alternate","hrefLang":"ro-RO","href":"https://visience.ro/marketing-dezvoltatori-imobiliari/"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://visience.ro/en/real-estate-marketing/"}],["$","link","5",{"rel":"alternate","hrefLang":"fr","href":"https://visience.ro/fr/marketing-immobilier/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://visience.ro/marketing-dezvoltatori-imobiliari/"}],["$","meta","7",{"property":"og:title","content":"Marketing Imobiliar pentru Dezvoltatori — Visience"}],["$","meta","8",{"property":"og:description","content":"Strategie, branding de ansamblu, website cu pagini de apartamente și campanii care aduc cumpărători, nu doar trafic. Prețuri publice."}],["$","meta","9",{"property":"og:url","content":"https://visience.ro/marketing-dezvoltatori-imobiliari/"}],["$","meta","10",{"property":"og:locale","content":"ro_RO"}],["$","meta","11",{"property":"og:image","content":"https://visience.ro/media/og-visience-v2.jpg"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Agenție Marketing Digital & Web Design Iași | Visience"}],["$","meta","15",{"name":"twitter:description","content":"Branding, website-uri, magazine online, Google & Meta Ads, SEO. Prețuri publice, fără costuri ascunse."}],["$","meta","16",{"name":"twitter:image","content":"https://visience.ro/media/og-visience-v2.jpg"}],["$","link","17",{"rel":"icon","href":"/favicon.ico?favicon.04nd99rd6ooix.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","18",{"rel":"icon","href":"/icon.png?icon.3v2r-pcu8x6vx.png","sizes":"192x192","type":"image/png"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.2y52blaubq-q-.png","sizes":"180x180","type":"image/png"}],["$","$L27","20",{}]]
+21:[["$","title","0",{"children":"Marketing pentru dezvoltatori imobiliari și proiecte rezidențiale"}],["$","meta","1",{"name":"description","content":"Marketing pentru proiecte rezidențiale: analiză de zonă 800€, site de ansamblu de la 750€, campanii Google și Meta de la 200€ pe lună. Vezi costul pe etape."}],["$","link","2",{"rel":"canonical","href":"https://visience.ro/marketing-dezvoltatori-imobiliari/"}],["$","link","3",{"rel":"alternate","hrefLang":"ro-RO","href":"https://visience.ro/marketing-dezvoltatori-imobiliari/"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://visience.ro/en/real-estate-marketing/"}],["$","link","5",{"rel":"alternate","hrefLang":"fr","href":"https://visience.ro/fr/marketing-immobilier/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://visience.ro/marketing-dezvoltatori-imobiliari/"}],["$","meta","7",{"property":"og:title","content":"Marketing pentru proiecte rezidențiale | Visience"}],["$","meta","8",{"property":"og:description","content":"Costul pe fiecare etapă, de la teren la ultimul apartament vândut, și proiectele imobiliare la care am lucrat."}],["$","meta","9",{"property":"og:url","content":"https://visience.ro/marketing-dezvoltatori-imobiliari/"}],["$","meta","10",{"property":"og:locale","content":"ro_RO"}],["$","meta","11",{"property":"og:image","content":"https://visience.ro/media/og-visience-v2.jpg"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Agenție Marketing Digital & Web Design Iași | Visience"}],["$","meta","15",{"name":"twitter:description","content":"Branding, website-uri, magazine online, Google & Meta Ads, SEO. Prețuri publice, fără costuri ascunse."}],["$","meta","16",{"name":"twitter:image","content":"https://visience.ro/media/og-visience-v2.jpg"}],["$","link","17",{"rel":"icon","href":"/favicon.ico?favicon.04nd99rd6ooix.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","18",{"rel":"icon","href":"/icon.png?icon.3v2r-pcu8x6vx.png","sizes":"192x192","type":"image/png"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.2y52blaubq-q-.png","sizes":"180x180","type":"image/png"}],["$","$L27","20",{}]]
 26:null
