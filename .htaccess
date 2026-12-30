@@ -12,6 +12,12 @@ RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^(.*)$ https://visience.ro/$1 [R=301,L]
 
+# ruleaza doar fisierele PHP ale site-ului; orice alt .php (inclusiv in wp-content/uploads) e refuzat
+RewriteCond %{REQUEST_URI} \.(php\d?|phtml|phar)(/|$) [NC]
+RewriteCond %{REQUEST_URI} !^/(contact|track)\.php$
+RewriteCond %{REQUEST_URI} !^/crm/index\.php$
+RewriteRule ^ - [F,L]
+
 # fisierele existente (inclusiv wp-content/uploads) se servesc direct
 RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d
@@ -152,6 +158,12 @@ ExpiresByType font/woff2 "access plus 1 year"
 </IfModule>
 
 <IfModule mod_headers.c>
+Header setifempty X-Content-Type-Options "nosniff"
+Header setifempty X-Frame-Options "SAMEORIGIN"
+Header setifempty Referrer-Policy "strict-origin-when-cross-origin"
+Header setifempty Permissions-Policy "camera=(), microphone=(), geolocation=()"
+Header setifempty Content-Security-Policy "frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+Header unset X-Powered-By
 <FilesMatch "\.(avif|webp|png|jpe?g|svg|webm|woff2|css|js)$">
 Header set Cache-Control "public, max-age=31536000, immutable"
 </FilesMatch>
