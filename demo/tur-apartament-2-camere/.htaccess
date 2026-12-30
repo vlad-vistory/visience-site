@@ -1,0 +1,9 @@
+# Turul 3D al apartamentului cu 2 camere. Decodorul modelului are nevoie de WebAssembly și de un worker din blob:.
+# Singurul script scris în pagină este harta de importuri, permisă prin amprenta ei.
+<IfModule mod_headers.c>
+Header set Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob: 'sha256-/U/C5Wd7X8TTR/Lh98yKDrR2l33yBWau39sTuZq02ag='; worker-src 'self' blob:; connect-src 'self' blob:; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'self'"
+Header set X-Robots-Tag "noindex"
+<FilesMatch "\.(glb|hdr|wasm)$">
+Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+</IfModule>

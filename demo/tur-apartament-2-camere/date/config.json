@@ -1,0 +1,15 @@
+{
+  "expunere": 0.5,
+  "cer_rotatie": 0,
+  "castig_rgb": [
+    1.08,
+    1.0,
+    0.8
+  ],
+  "look": {
+    "contrast": 0.55,
+    "sat": 1.0
+  },
+  "priveliste": 1.0,
+  "versiune": 4
+}

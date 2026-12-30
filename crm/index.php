@@ -5,6 +5,8 @@ require __DIR__ . '/lib.php';
 header('X-Robots-Tag: noindex, nofollow, noarchive');
 header('Referrer-Policy: same-origin');
 header('X-Frame-Options: DENY');
+header('X-Content-Type-Options: nosniff');
+header('Cache-Control: no-store');
 
 try { db(); } catch (Throwable $e) {
   http_response_code(500);
@@ -28,7 +30,7 @@ if (!are_parola()) {
     if (mb_strlen($p1) < 10)      $eroare = 'Parola trebuie să aibă cel puțin 10 caractere.';
     elseif ($p1 !== $p2)          $eroare = 'Cele două parole nu coincid.';
     else {
-      setare('parola', password_hash($p1, PASSWORD_DEFAULT));
+      setare('parola', hash_parola($p1));
       setare('creat', date('Y-m-d H:i:s'));
       reseteaza_esecuri();
       $_SESSION['crm_ok'] = true;
@@ -45,7 +47,7 @@ if (!autentificat()) {
   $eroare = '';
   if (($_POST['actiune'] ?? '') === 'intrare') {
     verifica_jeton();
-    if (blocat_pana() > time()) {
+    if (!incearca_parola()) {
       $eroare = 'Prea multe încercări. Mai așteaptă ' . ceil((blocat_pana() - time()) / 60) . ' minute.';
     } elseif (verifica_parola((string)($_POST['parola'] ?? ''))) {
       reseteaza_esecuri();
@@ -54,9 +56,8 @@ if (!autentificat()) {
       header('Location: /crm/');
       exit;
     } else {
-      inregistreaza_esec();
       $eroare = 'Parolă greșită.';
-      usleep(600000);
+      pauza_dupa_greseala();
     }
   }
   ecran_intrare('Intră în CRM', 'intrare', $eroare, false);
@@ -123,7 +124,7 @@ if ($actiune !== '') {
   elseif ($actiune === 'parola-noua') {
     $p1 = (string)($_POST['parola'] ?? '');
     if (verifica_parola((string)($_POST['veche'] ?? '')) && mb_strlen($p1) >= 10 && $p1 === ($_POST['parola2'] ?? '')) {
-      setare('parola', password_hash($p1, PASSWORD_DEFAULT));
+      setare('parola', hash_parola($p1));
       $_SESSION['mesaj'] = 'Parola a fost schimbată.';
     } else {
       $_SESSION['mesaj'] = 'Nu am putut schimba parola (verifică parola veche și lungimea de minim 10 caractere).';
@@ -153,10 +154,10 @@ if ($v === 'export') {
   fputcsv($o, ['ID','Data','Stare','Nume','Telefon','Email','Oraș','Detalii','Când','Pagina formular',
                'Pagina de intrare','Locul butonului','Sursă','Mediu','Campanie','Referință','Dispozitiv','Valoare']);
   foreach (db()->query('SELECT * FROM leaduri WHERE sters IS NULL ORDER BY creat DESC') as $l) {
-    fputcsv($o, [$l['id'], $l['creat'], STARI[$l['stare']] ?? $l['stare'], $l['nume'], $l['telefon'],
+    fputcsv($o, array_map('celula_csv', [$l['id'], $l['creat'], STARI[$l['stare']] ?? $l['stare'], $l['nume'], $l['telefon'],
                  $l['email'], $l['oras'], $l['detalii'], $l['cand'], $l['pagina'], $l['intrare'],
                  $l['buton'], $l['sursa'], $l['mediu'], $l['campanie'], $l['referinta'],
-                 $l['dispozitiv'], $l['valoare']]);
+                 $l['dispozitiv'], $l['valoare']]));
   }
   exit;
 }
@@ -243,7 +244,7 @@ function vedere_trafic(): void {
   echo '</section>';
 
   echo '<section class="cutie"><h2>De unde vine traficul</h2>
-        <p class="explic">Sursa vizitei, nu doar a lead-urilor. Aici se vede ce aduce oameni.</p>';
+        <p class="explic">„Direct” înseamnă că nu se știe de unde a venit vizita. Până la 29.12.2026, aici intrau și vizitele din Google și roboții care citesc site-ul.</p>';
   echo '<table class="tg"><thead><tr><th>Sursă</th><th>Vizitatori</th><th>Cereri</th><th>Rată</th></tr></thead><tbody>';
   $surse = db()->query("SELECT COALESCE(NULLIF(sursa,''),'direct') k, COUNT(DISTINCT vizitator) n
                         FROM vizite $undeV GROUP BY k ORDER BY n DESC LIMIT 12")->fetchAll();
@@ -750,6 +751,10 @@ function vedere_setari(): void {
         deci nu se pierde la publicarea unei versiuni noi.</p>
         <p class="cale">' . h(dir_date()) . '</p>
         <a class="b" href="/crm/?v=export">Descarcă o copie CSV</a></section>';
+
+  echo '<section class="cutie" style="max-width:460px;margin-top:20px"><h2>Adresa ta de internet</h2>
+        <p class="explic">Așa te vede CRM-ul acum. După 5 parole greșite se blochează 15 minute doar adresa de pe care s-a încercat.</p>
+        <p class="cale">' . h(ip_vizitator() ?: 'necunoscută') . '</p></section>';
 }
 
 /* ================= bucati reutilizabile ================= */

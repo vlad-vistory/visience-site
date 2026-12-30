@@ -1,6 +1,8 @@
 <?php
 // CRM visience.ro — baza de date, autentificare, ajutoare.
 
+header_remove('X-Powered-By');
+
 const STARI = [
   'fals'      => 'Număr fals / bot',
   'nou'       => 'Nou',
@@ -131,6 +133,14 @@ function db(): PDO {
     if (!isset($are[$col])) $pdo->exec("ALTER TABLE leaduri ADD COLUMN $col TEXT DEFAULT $imp");
   }
 
+  // incercari pe adresa IP (ca hash): intrarea in CRM si trimiterile catre track.php
+  $pdo->exec("CREATE TABLE IF NOT EXISTS incercari (
+    cheie TEXT PRIMARY KEY,
+    n INTEGER NOT NULL DEFAULT 0,
+    de_la INTEGER NOT NULL,
+    blocat_pana INTEGER NOT NULL DEFAULT 0
+  )");
+
   $pdo->exec("CREATE INDEX IF NOT EXISTS idx_stare ON leaduri(stare)");
   $pdo->exec("CREATE INDEX IF NOT EXISTS idx_creat ON leaduri(creat)");
   $pdo->exec("CREATE INDEX IF NOT EXISTS idx_sters ON leaduri(sters)");
@@ -207,13 +217,82 @@ function salveaza_lead(array $d): int {
   return $id;
 }
 
+/* ---------- adresa vizitatorului, roboti, limite ---------- */
+
+/** Adresa e a unui server Cloudflare? */
+function e_cloudflare(string $ip): bool {
+  $n = ip2long($ip);
+  if ($n === false) return false;
+  foreach (['173.245.48.0/20', '103.21.244.0/22', '103.22.200.0/22', '103.31.4.0/22',
+            '141.101.64.0/18', '108.162.192.0/18', '190.93.240.0/20', '188.114.96.0/20',
+            '197.234.240.0/22', '198.41.128.0/17', '162.158.0.0/15', '104.16.0.0/13',
+            '104.24.0.0/14', '172.64.0.0/13', '131.0.72.0/22'] as $r) {
+    [$baza, $biti] = explode('/', $r);
+    $masca = -1 << (32 - (int)$biti);
+    if ((ip2long($baza) & $masca) === ($n & $masca)) return true;
+  }
+  return false;
+}
+
+/**
+ * IP-ul real al vizitatorului. Antetul CF-Connecting-IP se crede doar cand cererea
+ * vine de la Cloudflare sau de la proxy-ul local; altfel oricine l-ar putea inventa
+ * ca sa treaca de limite. Gol daca nu se poate afla.
+ */
+function ip_vizitator(): string {
+  $direct = (string)($_SERVER['REMOTE_ADDR'] ?? '');
+  $cf = trim((string)($_SERVER['HTTP_CF_CONNECTING_IP'] ?? ''));
+  if (filter_var($cf, FILTER_VALIDATE_IP) === false) $cf = '';
+  // unele servere trec cererea prin ele insele: atunci adresa directa e chiar a serverului
+  if ($direct === (string)($_SERVER['SERVER_ADDR'] ?? '')) return $cf;
+  $public = filter_var($direct, FILTER_VALIDATE_IP, FILTER_FLAG_NO_PRIV_RANGE | FILTER_FLAG_NO_RES_RANGE) !== false;
+  return (!$public || e_cloudflare($direct)) ? $cf : $direct;
+}
+
+/** IPv6 se numara pe /64: un singur abonat are la dispozitie toata reteaua. */
+function cheie_ip(string $scop): string {
+  $ip = ip_vizitator();
+  $b = $ip !== '' ? @inet_pton($ip) : false;
+  if ($b !== false && strlen($b) === 16) $ip = bin2hex(substr($b, 0, 8));
+  return $scop . '|' . substr(hash('sha256', $scop . '|' . $ip), 0, 32);
+}
+
+/** Roboti care se prezinta singuri: motoare de cautare, roboti AI, unelte. */
+function e_robot(): bool {
+  $ua = (string)($_SERVER['HTTP_USER_AGENT'] ?? '');
+  if (strlen($ua) < 20) return true;
+  return (bool)preg_match(
+    '/(?<!cu)bot\b|crawl|spider|slurp|headless|phantomjs|lighthouse|pagespeed|gtmetrix|pingdom|uptime'
+    . '|facebookexternalhit|facebookcatalog|meta-external|meta-webindexer|googleother|google-inspection'
+    . '|google-read-aloud|mediapartners|bingpreview|chatgpt-user|claude-user|perplexity-user|mistralai'
+    . '|python|curl\/|wget|go-http|okhttp|axios|node-fetch|puppeteer|playwright|selenium|scrapy|httpx|java\//i',
+    $ua);
+}
+
+/** Numara o cerere si spune daca s-a trecut de $max in fereastra de $secunde. */
+function peste_limita(string $scop, int $max, int $secunde): bool {
+  $acum = time();
+  $s = db()->prepare('INSERT INTO incercari (cheie, n, de_la) VALUES (:c, 1, :t)
+    ON CONFLICT(cheie) DO UPDATE SET
+      n     = CASE WHEN de_la <= :v THEN 1 ELSE n + 1 END,
+      de_la = CASE WHEN de_la <= :v THEN :t ELSE de_la END');
+  $cheie = cheie_ip($scop);
+  $s->execute([':c' => $cheie, ':t' => $acum, ':v' => $acum - $secunde]);
+  if (random_int(1, 200) === 1) {
+    db()->prepare('DELETE FROM incercari WHERE de_la < ? AND blocat_pana < ?')->execute([$acum - 86400, $acum]);
+  }
+  $q = db()->prepare('SELECT n FROM incercari WHERE cheie = ?');
+  $q->execute([$cheie]);
+  return (int)$q->fetchColumn() > $max;
+}
+
 /**
  * Amprenta anonima a vizitatorului: IP + browser + o sare care se schimba zilnic.
  * Nu se poate intoarce la persoana si nu lasa cookie, deci nu cere consimtamant.
  * Se schimba la miezul noptii — un vizitator revenit maine se numara din nou.
  */
 function amprenta_vizitator(): string {
-  $ip = (string)($_SERVER['HTTP_CF_CONNECTING_IP'] ?? $_SERVER['REMOTE_ADDR'] ?? '');
+  $ip = ip_vizitator() ?: (string)($_SERVER['REMOTE_ADDR'] ?? '');
   $ua = (string)($_SERVER['HTTP_USER_AGENT'] ?? '');
   $sare = setare('sare_vizitatori');
   if ($sare === null) $sare = setare('sare_vizitatori', bin2hex(random_bytes(16)));
@@ -258,23 +337,57 @@ function porneste_sesiune(): void {
 function are_parola(): bool { return setare('parola') !== null; }
 function autentificat(): bool { return !empty($_SESSION['crm_ok']); }
 
-function verifica_parola(string $parola): bool {
-  $hash = setare('parola');
-  return $hash !== null && password_verify($parola, $hash);
+function hash_parola(string $parola): string {
+  return password_hash($parola, PASSWORD_BCRYPT, ['cost' => 12]);
 }
 
-/** Intarziere progresiva dupa incercari gresite, ca sa nu se poata ghici parola. */
-function blocat_pana(): int { return (int)(setare('blocat_pana') ?? 0); }
+function verifica_parola(string $parola): bool {
+  $hash = setare('parola');
+  if ($hash === null || !password_verify($parola, $hash)) return false;
+  // hash-urile vechi, mai slabe, se refac la prima intrare reusita
+  if (password_needs_rehash($hash, PASSWORD_BCRYPT, ['cost' => 12])) setare('parola', hash_parola($parola));
+  return true;
+}
 
-function inregistreaza_esec(): void {
-  $n = (int)(setare('esecuri') ?? 0) + 1;
-  setare('esecuri', (string)$n);
-  if ($n >= 5) setare('blocat_pana', (string)(time() + min(900, 30 * (2 ** ($n - 5)))));
+/**
+ * Incercarile la parola se numara pe adresa, nu la gramada: cine incearca sa ghiceasca
+ * se blocheaza doar pe el. 5 incercari, apoi 15 minute de pauza.
+ */
+const INCERCARI_PAROLA = 5;
+const PAUZA_PAROLA = 900;
+
+function blocat_pana(): int {
+  $s = db()->prepare('SELECT blocat_pana FROM incercari WHERE cheie = ?');
+  $s->execute([cheie_ip('parola')]);
+  return (int)$s->fetchColumn();
+}
+
+/** Se cheama INAINTE de verificarea parolei, ca nici cererile simultane sa nu treaca de limita. */
+function incearca_parola(): bool {
+  if (blocat_pana() > time()) return false;
+  if (!peste_limita('parola', INCERCARI_PAROLA, PAUZA_PAROLA)) return true;
+  db()->prepare('UPDATE incercari SET blocat_pana = ?, n = 0, de_la = ? WHERE cheie = ?')
+      ->execute([time() + PAUZA_PAROLA, time(), cheie_ip('parola')]);
+  return false;
+}
+
+/** 0,6 s dupa prima greseala, apoi 1, 2, 4, 8 secunde. */
+function pauza_dupa_greseala(): void {
+  $s = db()->prepare('SELECT n FROM incercari WHERE cheie = ?');
+  $s->execute([cheie_ip('parola')]);
+  $n = (int)$s->fetchColumn();
+  usleep($n <= 1 ? 600000 : min(8, 2 ** ($n - 2)) * 1000000);
 }
 
 function reseteaza_esecuri(): void {
-  setare('esecuri', '0');
-  setare('blocat_pana', '0');
+  db()->prepare('DELETE FROM incercari WHERE cheie = ?')->execute([cheie_ip('parola')]);
+}
+
+/** Pentru CSV: un text care incepe cu = + - @ ar fi rulat de Excel ca formula. */
+function celula_csv($v): string {
+  $v = (string)$v;
+  if ($v === '' || is_numeric($v) || preg_match('/^\+?[\d\s().\/-]+$/', $v)) return $v;
+  return preg_match('/^[=+\-@\t\r]/', $v) ? "'" . $v : $v;
 }
 
 function jeton(): string {

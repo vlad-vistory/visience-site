@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Casa de 140 mp, tur 3D | House Vision</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; connect-src 'self' blob:; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="img/house-vision-semn.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/hv-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="tur.css">
+</head>
+<body data-mod="casa" data-nivel="ext">
+<canvas id="scena" aria-label="Casa de 140 mp în 3D. Plimbarea pornește singură, de la poartă. Tragi ca să te uiți în jur, iar după ce o oprești apeși pe podea ca să mergi."></canvas>
+<div id="etichete"></div>
+<div id="val"></div>
+
+<header class="sus">
+  <p class="nota">Mobilierul și finisajele sunt orientative.</p>
+  <div class="dreapta">
+    <div class="comutator" role="group" aria-label="Lumina">
+      <button type="button" data-lumina="0" aria-pressed="true">Zi</button>
+      <button type="button" data-lumina="1" aria-pressed="false">Seară</button>
+    </div>
+    <button type="button" id="ecran" class="patrat" aria-label="Pe tot ecranul" title="Pe tot ecranul"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5V3h4.5M12.5 3H17v4.5M17 12.5V17h-4.5M7.5 17H3v-4.5"/></svg></button>
+    <button type="button" id="inchide" class="patrat" aria-label="Închide turul" title="Închide turul" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
+  </div>
+</header>
+
+<section class="jos-casa" aria-label="Casa văzută din afară">
+  <div class="titlu">
+    <h1>Casa de 140 mp</h1>
+    <p>5 camere, două niveluri și terasă acoperită</p>
+    <p class="mic">Mobilierul și finisajele sunt orientative.</p>
+  </div>
+  <div class="actiuni">
+    <div class="comutator mare" role="group" aria-label="Ce vezi">
+      <button type="button" data-nivel="ext" aria-pressed="true">Exterior</button>
+      <button type="button" data-nivel="parter" aria-pressed="false">Parter</button>
+      <button type="button" data-nivel="etaj" aria-pressed="false">Etaj</button>
+    </div>
+    <button type="button" id="intra" class="principal">Continuă turul</button>
+  </div>
+</section>
+
+<section class="jos-mers" aria-label="Plimbarea prin casă">
+  <div class="comutator mare" role="group" aria-label="Vezi casa de sus">
+    <button type="button" data-nivel="ext" aria-pressed="false">Exterior</button>
+    <button type="button" data-nivel="parter" aria-pressed="false">Parter</button>
+    <button type="button" data-nivel="etaj" aria-pressed="false">Etaj</button>
+  </div>
+  <button type="button" id="opreste" class="principal" data-stare="merge"><svg class="i-pauza" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4.500v11M13 4.500v11"/></svg><svg class="i-porneste" viewBox="0 0 20 20" aria-hidden="true"><path d="M6.500 4.300v11.400L15.500 10z"/></svg><span id="opreste-text">Oprește</span></button>
+  <button type="button" id="deschide-plan" class="unde" aria-expanded="false" aria-controls="plan">
+    <span class="unde-text"><b id="camera-nume">Living și dining</b><span id="camera-mp">28,55 mp</span></span>
+    <span class="unde-buton">Planul casei</span>
+  </button>
+</section>
+
+<aside id="plan" data-et="0" aria-label="Planul casei">
+  <div class="plan-cap">
+    <div class="comutator" role="group" aria-label="Nivelul">
+      <button type="button" data-et="0" aria-pressed="true">Parter</button>
+      <button type="button" data-et="1" aria-pressed="false">Etaj</button>
+    </div>
+    <button type="button" id="inchide-plan" class="patrat" aria-label="Închide planul"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
+  </div>
+  <div class="foaie" id="foaie-0"><img src="img/plan-0.webp" alt="Parterul văzut de sus" width="700" height="939"><span id="eu"></span></div>
+  <div class="foaie" id="foaie-1"><img src="img/plan-1.webp" alt="Etajul văzut de sus" width="700" height="715"></div>
+  <p class="plan-text">Alege camera în care vrei să ajungi.</p>
+</aside>
+
+<div id="maneta" aria-hidden="true"><span id="buton-maneta"></span></div>
+<p id="indicatie" class="ascuns"><span class="mouse">Trage cu mouse-ul ca să te uiți în jur și apasă pe podea ca să mergi.</span><span class="deget">Trage cu degetul ca să te uiți în jur și atinge podeaua ca să mergi.</span></p>
+<div id="incarcare" role="status">
+  <img src="img/house-vision-logo.svg" alt="House Vision" width="220" height="62">
+  <p class="inc-titlu">Casa de 140 mp</p>
+  <span class="linie"><span id="bara"></span></span>
+  <p><span id="procent">0 %</span></p>
+</div>
+<div id="mesaj" role="alert" hidden><p id="mesaj-text">Turul s-a oprit, pentru că placa video a fost ocupată de alt program. Reîncarcă pagina ca să continui.</p></div>
+<noscript><p style="position:fixed;inset:0;background:#fff;padding:20vh 24px;text-align:center;z-index:99">Turul 3D are nevoie de JavaScript.</p></noscript>
+<script src="porneste.js"></script>
+<script type="module" src="tur.js"></script>
+</body>
+</html>

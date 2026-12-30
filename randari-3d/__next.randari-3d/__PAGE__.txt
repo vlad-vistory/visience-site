@@ -1,0 +1,245 @@
+1:"$Sreact.fragment"
+a:I[61185,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js","/_next/static/chunks/3xf8d5ljaprlc.js"],"default"]
+b:I[97367,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
+c:"$Sreact.suspense"
+:HL["/_next/static/chunks/2ax81x8v0hmw7.css","style"]
+:HL["/_next/static/chunks/2vozityxk0j9_.css","style"]
+2:Tcf7,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://visience.ro/randari-3d/#webpage","url":"https://visience.ro/randari-3d/","name":"Randări 3D pentru case și apartamente","description":"Casa sau apartamentul construit în 3D după planurile arhitectului, cu randări pentru fiecare cameră, ziua și seara. Exemplu complet: casa de 140 mp House Vision.","inLanguage":"ro-RO","dateModified":"2026-12-29","isPartOf":{"@id":"https://visience.ro/#website"},"about":{"@id":"https://visience.ro/randari-3d/#service"}},{"@type":"Service","@id":"https://visience.ro/randari-3d/#service","name":"Randări 3D pentru case și apartamente","serviceType":"Randări 3D de interior și exterior","description":"Casa sau apartamentul construit în 3D după planurile arhitectului, cu randări pentru fiecare cameră, ziua și seara. Exemplu complet: casa de 140 mp House Vision.","url":"https://visience.ro/randari-3d/","provider":{"@id":"https://visience.ro/#organization"},"areaServed":{"@type":"Country","name":"România"},"offers":{"@type":"Offer","price":"500","priceCurrency":"EUR","description":"De la 500€ pe apartament: apartamentul construit 3D după plan, mobilat în stilul ales, randări pentru fiecare cameră și tur virtual pe telefon.","priceSpecification":{"@type":"PriceSpecification","minPrice":"500","priceCurrency":"EUR"}}},{"@type":"FAQPage","@id":"https://visience.ro/randari-3d/#faq","mainEntity":[{"@type":"Question","name":"Cât costă randările 3D?","acceptedAnswer":{"@type":"Answer","text":"Prețul publicat este de la 500€ pe apartament și cuprinde randările pentru fiecare cameră și turul virtual. Pentru case și pentru alte cereri îți trimitem prețul după ce vedem planurile."}},{"@type":"Question","name":"Ce vă trebuie ca să începeți?","acceptedAnswer":{"@type":"Answer","text":"Planurile cu cote, finisajele (parchet, gresie, uși, ferestre) și stilul de mobilier. Dacă ai fațadele de la arhitect sau poze din zonă, le folosim pentru exterior și pentru ce se vede pe geam."}},{"@type":"Question","name":"Se pot face înainte să existe casa sau blocul?","acceptedAnswer":{"@type":"Answer","text":"Da. Randările se fac după planuri, deci pot fi gata înainte să înceapă construcția."}},{"@type":"Question","name":"Pot avea aceeași cameră ziua și seara?","acceptedAnswer":{"@type":"Answer","text":"Da. În exemplul de pe această pagină, fațada, livingul, bucătăria, terasa și un dormitor au și varianta de seară."}},{"@type":"Question","name":"Care e diferența față de un tur virtual?","acceptedAnswer":{"@type":"Answer","text":"Randarea este o imagine fixă, dintr-un unghi ales. În turul virtual omul se plimbă singur prin camere. Amândouă se fac din același model 3D."}},{"@type":"Question","name":"Unde pot folosi randările?","acceptedAnswer":{"@type":"Answer","text":"Pe site, pe pagina fiecărei locuințe, în postări, în reclame și în broșură."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Marketing pentru dezvoltatori","item":"https://visience.ro/marketing-dezvoltatori-imobiliari/"},{"@type":"ListItem","position":3,"name":"Randări 3D","item":"https://visience.ro/randari-3d/"}]}]}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4"],["$L5","$L6","$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"JTiDTzS8NSEPpkmKWoji0"}
+9:T3341,<main id="main">
+
+<section class="csi-hero" aria-labelledby="csi-h1">
+  <div class="line-bg" aria-hidden="true">
+    <svg width="100%" height="100%" preserveAspectRatio="none">
+      <line x1="0" y1="22%" x2="100%" y2="64%"/>
+      <line x1="0" y1="58%" x2="100%" y2="18%"/>
+      <line x1="24%" y1="0" x2="78%" y2="100%"/>
+      <line x1="66%" y1="0" x2="14%" y2="100%"/>
+    </svg>
+  </div>
+  <div class="wrap">
+    <nav class="csi-breadcrumbs" aria-label="Breadcrumbs">
+      <a href="/">Acasă</a><span class="sep">/</span>
+      <a href="/marketing-dezvoltatori-imobiliari/">Marketing pentru dezvoltatori</a><span class="sep">/</span>
+      <span>Randări 3D</span>
+    </nav>
+
+    <h1 class="csi-hero__h1" id="csi-h1">
+      Randări 3D<br>
+      <span class="acc">pentru case și apartamente</span>
+    </h1>
+
+    <p class="csi-hero__lead">Dintr-un plan cu cote, cumpărătorul nu vede cât de mare e livingul și pe unde intră lumina. Construim casa sau apartamentul în 3D după planurile arhitectului, așezăm mobila și facem randări pentru fiecare cameră, ziua și seara. Mai jos sunt randările casei de 140 mp din ansamblul House Vision, din Miroslava, lângă Iași.</p>
+
+    <div class="csi-hero__acts">
+      <a href="/contact/" class="btn btn-solid">Cere ofertă</a>
+      <a href="#randari" class="btn btn-ghost" style="border-color:rgba(255,255,255,.25);color:#fff">Vezi randările</a>
+    </div>
+
+    <div class="csi-hero__stats">
+      <div class="csi-hero__stat"><span class="n">500€</span><span class="l">de la, pe apartament, cu tur virtual</span></div>
+      <div class="csi-hero__stat"><span class="n">18</span><span class="l">randări în exemplul de mai jos</span></div>
+      <div class="csi-hero__stat"><span class="n">Zi și seară</span><span class="l">aceeași cameră, două lumini</span></div>
+      <div class="csi-hero__stat"><span class="n">3D</span><span class="l">construit după plan</span></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="randari">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Casa de 140 mp, <span class="acc">cameră cu cameră</span></h2>
+      <p class="body-lg" style="margin-top:14px">Apasă pe o ușă din imagine ca să treci în camera vecină sau alege camera din lista de sub imagine. Fațada, livingul, bucătăria, terasa și un dormitor au și varianta de seară.</p>
+    </div>
+    <div class="d3-vz rv rv-d1" data-d3-vz>
+      <div class="d3-vz__e">
+        <div class="d3-vz__s" tabindex="0" role="group" aria-label="Randările casei. Cu săgețile de pe tastatură treci la camera următoare.">
+          <div class="d3-vz__in">
+            <div class="d3-st"><img src="/demo/casa-140-mp/randari/01-fatada-strada-1600.webp" srcset="/demo/casa-140-mp/randari/01-fatada-strada-900.webp 900w,/demo/casa-140-mp/randari/01-fatada-strada-1600.webp 1600w,/demo/casa-140-mp/randari/01-fatada-strada-2560.webp 2560w" sizes="(max-width: 1360px) 100vw, 1248px" alt="House Vision, casa de 140 mp, fațada" width="1600" height="1067" decoding="async"></div>
+          </div>
+        </div>
+        <button class="d3-sq d3-sg ant" type="button" aria-label="Camera dinainte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="d3-sq d3-sg urm" type="button" aria-label="Camera următoare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        <div class="d3-seg d3-lum" role="group" aria-label="Lumina"><button type="button" aria-pressed="true">Ziua</button><button type="button" aria-pressed="false">Seara</button></div>
+        <div class="d3-eticheta" aria-live="polite"><span class="n">Casa de 140 mp</span><span class="mp">5 camere, cu un dormitor cu baie la parter</span></div>
+      </div>
+      <nav class="d3-cam" aria-label="Camerele casei"></nav>
+      <p class="d3-nota">Mobilierul și finisajele sunt orientative. Randările sunt făcute pentru <a href="https://housevision.ro/" target="_blank" rel="noopener">House Vision</a>.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Ce primești <span class="acc">pentru fiecare locuință</span></h2>
+      <p class="body-lg" style="margin-top:14px">Casa sau apartamentul se construiește o singură dată în 3D. Din același model ies randările, turul virtual și casa care se rotește.</p>
+    </div>
+    <div class="csi-grid csi-grid--3 rv rv-d1">
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-images"></i></div>
+        <h3>Câte o randare pentru fiecare cameră</h3>
+        <p>Living, bucătărie, dormitoare, băi, holuri și terasă. Unghiul îl alegem ca să se vadă cât de mare e camera și pe unde intră lumina.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-moon"></i></div>
+        <h3>Ziua și seara</h3>
+        <p>Aceeași cameră, cu lumina de la geam și cu lămpile aprinse. Pe site se pun una peste alta, cu un comutator, ca în exemplul de mai sus.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-house"></i></div>
+        <h3>Fațada și curtea</h3>
+        <p>Casa văzută din stradă și din curte, cu terasa, aleile și gazonul, înainte să fie gata.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-ruler-combined"></i></div>
+        <h3>Mobilă așezată pe măsuri</h3>
+        <p>Înainte de randare măsurăm locurile de trecere, ca mobila din imagine să încapă și în camera reală.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-bullhorn"></i></div>
+        <h3>Imagini pentru site și reclame</h3>
+        <p>Le primești pregătite pentru site, pentru postări și pentru reclame, fără text pus pe ele.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-cube"></i></div>
+        <h3>Același model și în tur</h3>
+        <p>Din modelul randărilor facem și <a href="/tur-virtual-3d-apartamente/" style="color:var(--acc-deep);border-bottom:1px solid var(--acc)">turul virtual 3D</a>, în care cumpărătorul se plimbă singur prin camere.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Cum lucrăm, <span class="acc">de la plan la randare</span></h2>
+    </div>
+    <div class="csi-steps rv rv-d1">
+      <div class="csi-step">
+        <div class="csi-step__n">01</div>
+        <h3>Ne trimiți planurile</h3>
+        <p>Planurile cu cote, fațadele dacă există și finisajele pe care le vrei.</p>
+      </div>
+      <div class="csi-step">
+        <div class="csi-step__n">02</div>
+        <h3>Stabilim stilul</h3>
+        <p>Alegem împreună stilul și mobila, cameră cu cameră.</p>
+      </div>
+      <div class="csi-step">
+        <div class="csi-step__n">03</div>
+        <h3>Construim și mobilăm</h3>
+        <p>Facem locuința în 3D, așezăm mobila și îți trimitem primele randări.</p>
+      </div>
+      <div class="csi-step">
+        <div class="csi-step__n">04</div>
+        <h3>Primești imaginile</h3>
+        <p>Randările finale, pentru fiecare cameră, gata de pus pe site și în reclame.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream" id="preturi">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Cât costă <span class="acc">randările 3D</span></h2>
+      <p class="body-lg" style="margin-top:14px">Prețul publicat este pentru un apartament și cuprinde randările și turul virtual, făcute din același model.</p>
+    </div>
+    <div class="csi-tbl rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Serviciu</th><th>Preț</th><th>Ce conține</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Tur virtual 3D și randări, un apartament</td><td>de la 500€</td><td>Apartamentul construit după plan, mobilat în stilul ales, randări pentru fiecare cameră și turul virtual pe telefon.</td></tr>
+          <tr><td>Randări pentru o casă sau o vilă</td><td>după planuri</td><td>Prețul depinde de suprafață, de numărul de camere și de câte variante de lumină vrei. Îl primești după ce vedem planurile.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Site-ul, reclamele și celelalte servicii pentru un ansamblu au prețul lor, publicat. <a href="/marketing-dezvoltatori-imobiliari/#preturi">Vezi toate prețurile pentru dezvoltatori</a>.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white">
+  <div class="wrap">
+    <div class="csi-head center rv">
+      <h2 class="dd dd-lg">Întrebări <span class="acc">frecvente</span></h2>
+    </div>
+    <div class="csi-faq rv">
+      <details>
+        <summary>Cât costă randările 3D?</summary>
+        <p>Prețul publicat este de la 500€ pe apartament și cuprinde randările pentru fiecare cameră și turul virtual. Pentru case și pentru alte cereri îți trimitem prețul după ce vedem planurile.</p>
+      </details>
+      <details>
+        <summary>Ce vă trebuie ca să începeți?</summary>
+        <p>Planurile cu cote, finisajele (parchet, gresie, uși, ferestre) și stilul de mobilier. Dacă ai fațadele de la arhitect sau poze din zonă, le folosim pentru exterior și pentru ce se vede pe geam.</p>
+      </details>
+      <details>
+        <summary>Se pot face înainte să existe casa sau blocul?</summary>
+        <p>Da. Randările se fac după planuri, deci pot fi gata înainte să înceapă construcția.</p>
+      </details>
+      <details>
+        <summary>Pot avea aceeași cameră ziua și seara?</summary>
+        <p>Da. În exemplul de pe această pagină, fațada, livingul, bucătăria, terasa și un dormitor au și varianta de seară.</p>
+      </details>
+      <details>
+        <summary>Care e diferența față de un tur virtual?</summary>
+        <p>Randarea este o imagine fixă, dintr-un unghi ales. În turul virtual omul se plimbă singur prin camere. Amândouă se fac din același model 3D.</p>
+      </details>
+      <details>
+        <summary>Unde pot folosi randările?</summary>
+        <p>Pe site, pe pagina fiecărei locuințe, în postări, în reclame și în broșură.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-cta" aria-labelledby="csi-cta-h">
+  <div class="wrap">
+    <div class="rv">
+      <h2 class="dd dd-lg csi-cta__h" id="csi-cta-h">Ai planurile?<br><span class="acc">Cere oferta pentru randări.</span></h2>
+      <p class="csi-cta__p">Trimite-ne planurile și stilul pe care îl vrei. Îți spunem prețul și ce primești, în 24 de ore.</p>
+      <div class="csi-cta__acts">
+        <a href="/contact/" class="btn btn-solid">Cere ofertă</a>
+        <a href="tel:+40771486499" class="btn btn-dark">+40 771 486 499</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="rel-strip" aria-label="Pagini înrudite">
+  <div class="wrap rel-strip__in">
+    <div class="rel-trans">
+      <span class="rel-trans__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Fără prețuri ascunse</span>
+      <h2>Vezi exact cât plătești.</h2>
+      <p>Toate prețurile noastre sunt publice, serviciu cu serviciu. Sunt aceleași cifre pe care le trecem în ofertă.</p>
+      <a href="/preturi/" class="rel-trans__link">Vezi toate prețurile <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="rel-links">
+      <div class="rel-links__title">Mai departe</div>
+      <div class="rel-links__grid">
+        <a href="/tur-virtual-3d-apartamente/" class="rel-link"><span class="rel-link__name">Tur virtual 3D <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/marketing-dezvoltatori-imobiliari/" class="rel-link"><span class="rel-link__name">Marketing pentru dezvoltatori <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/branding-imobiliar/" class="rel-link"><span class="rel-link__name">Branding imobiliar <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/creare-site-agentie-imobiliara/" class="rel-link"><span class="rel-link__name">Site pentru agenție imobiliară <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/creare-site-arhitectura/" class="rel-link"><span class="rel-link__name">Site pentru arhitectură <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/creare-site-mobila-la-comanda/" class="rel-link"><span class="rel-link__name">Site pentru mobilă la comandă <span class="arr" aria-hidden="true">↗</span></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+3:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$9"}}]
+4:["$","$La",null,{}]
+5:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ax81x8v0hmw7.css","precedence":"next"}]
+6:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2vozityxk0j9_.css","precedence":"next"}]
+7:["$","script","script-0",{"src":"/_next/static/chunks/3xf8d5ljaprlc.js","async":true}]
+8:["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]
+d:null

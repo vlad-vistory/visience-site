@@ -10,19 +10,37 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
   exit('{"ok":false}');
 }
 
-$brut = file_get_contents('php://input');
+// doar paginile noastre trimit aici
+$origine = parse_url((string)($_SERVER['HTTP_ORIGIN'] ?? ''), PHP_URL_HOST);
+if ($origine && $origine !== parse_url('//' . ($_SERVER['HTTP_HOST'] ?? ''), PHP_URL_HOST)) {
+  http_response_code(403);
+  exit('{"ok":false}');
+}
+
+$brut = file_get_contents('php://input', false, null, 0, 4097);
+if (strlen((string)$brut) > 4096) { http_response_code(413); exit('{"ok":false}'); }
 $d = json_decode($brut ?: '[]', true);
 if (!is_array($d)) { http_response_code(400); exit('{"ok":false}'); }
 
 $taie = function ($cheie, $max, $model = '/[^\p{L}\p{N} _\.\-\/·„”]/u') use ($d) {
-  $v = trim((string)($d[$cheie] ?? ''));
+  $v = is_scalar($d[$cheie] ?? null) ? trim((string)$d[$cheie]) : '';
   $v = preg_replace($model, '', $v);
   return mb_substr((string)$v, 0, $max);
 };
 
 try {
   require_once __DIR__ . '/crm/lib.php';
-  $tip = (string)($d['tip'] ?? '');
+
+  // robotii ruleaza pagina ca un browser, dar nu sunt vizitatori: nu se numara
+  if (e_robot()) exit('{"ok":true}');
+
+  if (peste_limita('track', 60, 60)) {
+    http_response_code(429);
+    header('Retry-After: 60');
+    exit('{"ok":false}');
+  }
+
+  $tip = is_string($d['tip'] ?? null) ? $d['tip'] : '';
 
   if ($tip === 'formular') {
     $sesiune = preg_replace('/[^a-z0-9]/', '', strtolower((string)($d['sesiune'] ?? '')));

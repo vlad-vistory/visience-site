@@ -1,9 +1,11 @@
 1:"$Sreact.fragment"
-7:I[97367,["/_next/static/chunks/1fkw942u-_dr5.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
-8:"$Sreact.suspense"
+a:I[61185,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js","/_next/static/chunks/3xf8d5ljaprlc.js"],"default"]
+b:I[97367,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
+c:"$Sreact.suspense"
 :HL["/_next/static/chunks/2ax81x8v0hmw7.css","style"]
-2:Td80,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://visience.ro/tur-virtual-3d-apartamente/#webpage","url":"https://visience.ro/tur-virtual-3d-apartamente/","name":"Tur virtual 3D și randări pentru fiecare apartament","description":"Apartamentul construit în 3D după planul arhitectului, mobilat în stilul ales: randări pentru fiecare cameră și tur virtual pe telefon. De la 500€ pe apartament.","inLanguage":"ro-RO","dateModified":"2026-10-23","isPartOf":{"@id":"https://visience.ro/#website"},"about":{"@id":"https://visience.ro/tur-virtual-3d-apartamente/#service"}},{"@type":"Service","@id":"https://visience.ro/tur-virtual-3d-apartamente/#service","name":"Tur virtual 3D și randări pentru apartamente","serviceType":"Tur virtual 3D și randări 3D de interior","description":"Apartamentul construit în 3D după planul arhitectului, mobilat în stilul ales: randări pentru fiecare cameră și tur virtual pe telefon. De la 500€ pe apartament.","url":"https://visience.ro/tur-virtual-3d-apartamente/","provider":{"@id":"https://visience.ro/#organization"},"areaServed":{"@type":"Country","name":"România"},"offers":{"@type":"Offer","price":"500","priceCurrency":"EUR","description":"De la 500€ pe apartament: apartamentul construit 3D după plan, mobilat în stilul ales, randări pentru fiecare cameră și tur virtual pe telefon.","priceSpecification":{"@type":"PriceSpecification","minPrice":"500","priceCurrency":"EUR"}}},{"@type":"FAQPage","@id":"https://visience.ro/tur-virtual-3d-apartamente/#faq","mainEntity":[{"@type":"Question","name":"Cât costă un tur virtual 3D pentru un apartament?","acceptedAnswer":{"@type":"Answer","text":"De la 500€ pe apartament, cu randări pentru fiecare cameră. Prețul final depinde de suprafață, de numărul de camere și de câte variante de stil vrei."}},{"@type":"Question","name":"Ce vă trebuie ca să începeți?","acceptedAnswer":{"@type":"Answer","text":"Planul apartamentului cu cote, finisajele (parchet, gresie, uși, ferestre) și stilul de mobilier. Dacă ai randări de fațadă sau poze din zonă, le folosim pentru ce se vede pe geam."}},{"@type":"Question","name":"Se poate face înainte să existe blocul?","acceptedAnswer":{"@type":"Answer","text":"Da, e făcut tocmai pentru vânzarea din faza de proiect. Cumpărătorul vede apartamentul mobilat înainte să înceapă construcția."}},{"@type":"Question","name":"Turul merge pe telefon?","acceptedAnswer":{"@type":"Answer","text":"Da. Se deschide dintr-un link, în browser, pe telefon sau pe calculator. Nu trebuie instalată nicio aplicație."}},{"@type":"Question","name":"Pot alege mobila?","acceptedAnswer":{"@type":"Answer","text":"Da, stilul și piesele, cameră cu cameră. Putem folosi mobilă care se găsește în magazine, iar lista pieselor, cu prețuri, o primești."}},{"@type":"Question","name":"Unde pun turul?","acceptedAnswer":{"@type":"Answer","text":"Pe site, pe pagina fiecărui apartament, în postări și în reclame. Linkul se trimite și pe WhatsApp, direct cumpărătorului."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Marketing pentru dezvoltatori","item":"https://visience.ro/marketing-dezvoltatori-imobiliari/"},{"@type":"ListItem","position":3,"name":"Tur virtual 3D","item":"https://visience.ro/tur-virtual-3d-apartamente/"}]}]}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4"],"$L5"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ctL1nwb6fIXj6VFPITlA-"}
-6:T31a6,<main id="main">
+:HL["/_next/static/chunks/2vozityxk0j9_.css","style"]
+2:Tea3,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://visience.ro/tur-virtual-3d-apartamente/#webpage","url":"https://visience.ro/tur-virtual-3d-apartamente/","name":"Tur virtual 3D și randări pentru fiecare apartament","description":"Apartamentul construit în 3D după planul arhitectului, mobilat în stilul ales: randări pentru fiecare cameră și tur virtual pe telefon. De la 500€ pe apartament.","inLanguage":"ro-RO","dateModified":"2026-12-29","isPartOf":{"@id":"https://visience.ro/#website"},"about":{"@id":"https://visience.ro/tur-virtual-3d-apartamente/#service"}},{"@type":"Service","@id":"https://visience.ro/tur-virtual-3d-apartamente/#service","name":"Tur virtual 3D și randări pentru apartamente","serviceType":"Tur virtual 3D și randări 3D de interior","description":"Apartamentul construit în 3D după planul arhitectului, mobilat în stilul ales: randări pentru fiecare cameră și tur virtual pe telefon. De la 500€ pe apartament.","url":"https://visience.ro/tur-virtual-3d-apartamente/","provider":{"@id":"https://visience.ro/#organization"},"areaServed":{"@type":"Country","name":"România"},"offers":{"@type":"Offer","price":"500","priceCurrency":"EUR","description":"De la 500€ pe apartament: apartamentul construit 3D după plan, mobilat în stilul ales, randări pentru fiecare cameră și tur virtual pe telefon.","priceSpecification":{"@type":"PriceSpecification","minPrice":"500","priceCurrency":"EUR"}}},{"@type":"FAQPage","@id":"https://visience.ro/tur-virtual-3d-apartamente/#faq","mainEntity":[{"@type":"Question","name":"Cât costă un tur virtual 3D pentru un apartament?","acceptedAnswer":{"@type":"Answer","text":"De la 500€ pe apartament, cu randări pentru fiecare cameră. Prețul final depinde de suprafață, de numărul de camere și de câte variante de stil vrei."}},{"@type":"Question","name":"Ce vă trebuie ca să începeți?","acceptedAnswer":{"@type":"Answer","text":"Planul apartamentului cu cote, finisajele (parchet, gresie, uși, ferestre) și stilul de mobilier. Dacă ai randări de fațadă sau poze din zonă, le folosim pentru ce se vede pe geam."}},{"@type":"Question","name":"Se poate face înainte să existe blocul?","acceptedAnswer":{"@type":"Answer","text":"Da, e făcut tocmai pentru vânzarea din faza de proiect. Cumpărătorul vede apartamentul mobilat înainte să înceapă construcția."}},{"@type":"Question","name":"Turul merge pe telefon?","acceptedAnswer":{"@type":"Answer","text":"Da. Se deschide dintr-un link, în browser, pe telefon sau pe calculator. Nu trebuie instalată nicio aplicație."}},{"@type":"Question","name":"Faceți tururi și pentru case?","acceptedAnswer":{"@type":"Answer","text":"Da. Unul dintre exemplele de pe această pagină este casa de 140 mp din ansamblul House Vision, cu parter, etaj și terasă acoperită. Prețul îl stabilim după ce vedem planurile."}},{"@type":"Question","name":"Pot alege mobila?","acceptedAnswer":{"@type":"Answer","text":"Da, stilul și piesele, cameră cu cameră. Putem folosi mobilă care se găsește în magazine, iar lista pieselor, cu prețuri, o primești."}},{"@type":"Question","name":"Unde pun turul?","acceptedAnswer":{"@type":"Answer","text":"Pe site, pe pagina fiecărui apartament, în postări și în reclame. Linkul se trimite și pe WhatsApp, direct cumpărătorului."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Marketing pentru dezvoltatori","item":"https://visience.ro/marketing-dezvoltatori-imobiliari/"},{"@type":"ListItem","position":3,"name":"Tur virtual 3D","item":"https://visience.ro/tur-virtual-3d-apartamente/"}]}]}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4"],["$L5","$L6","$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"JTiDTzS8NSEPpkmKWoji0"}
+9:T4b6d,<main id="main">
 
 <section class="csi-hero" aria-labelledby="csi-h1">
   <div class="line-bg" aria-hidden="true">
@@ -30,7 +32,7 @@
 
     <div class="csi-hero__acts">
       <a href="/contact/" class="btn btn-solid">Cere ofertă</a>
-      <a href="https://tur-virtual.vercel.app/?apt=1.3" class="btn btn-ghost" target="_blank" rel="noopener" style="border-color:rgba(255,255,255,.25);color:#fff">Încearcă turul demo</a>
+      <a href="#exemplu" class="btn btn-ghost" style="border-color:rgba(255,255,255,.25);color:#fff">Încearcă turul</a>
     </div>
 
     <div class="csi-hero__stats">
@@ -41,6 +43,61 @@
     </div>
   </div>
 </section>
+
+<section class="csi-sec bg-white" id="exemplu">
+  <div class="wrap">
+    <div class="csi-head center rv">
+      <h2 class="dd dd-lg">Două tururi pe care le poți <span class="acc">încerca acum</span></h2>
+      <p class="body-lg" style="margin-top:14px">Primul este casa de 140 mp din ansamblul House Vision, din Miroslava, lângă Iași. Al doilea este un apartament cu 2 camere din Bucegii la Fereastră, în Bușteni. Amândouă sunt construite după planurile arhitectului și merg în browser, pe telefon sau pe calculator.</p>
+    </div>
+    <div class="d3-tur rv rv-d1" data-d3-tur>
+      <div class="d3-tur__sus">
+        <div class="d3-seg" role="group" aria-label="Alege turul">
+          <button type="button" aria-pressed="true" data-cheie="casa" data-src="/demo/tur-casa-140-mp/index.html" data-inchide="tur" data-poza="/demo/casa-140-mp/randari/07-dining-si-living-1600.webp" data-pozaset="/demo/casa-140-mp/randari/07-dining-si-living-900.webp 900w,/demo/casa-140-mp/randari/07-dining-si-living-1600.webp 1600w,/demo/casa-140-mp/randari/07-dining-si-living-2560.webp 2560w" data-alt="House Vision, casa de 140 mp: masa și livingul" data-titlu="Casa de 140 mp, House Vision" data-text="Pornești de la poartă, mergi prin camere, urci la etaj și vezi casa ziua sau seara.">Casă de 140 mp</button>
+          <button type="button" aria-pressed="false" data-cheie="apartament" data-src="/demo/tur-apartament-2-camere/index.html" data-inchide="pagina" data-poza="/demo/tur-apartament-2-camere/poster.webp" data-pozaset="" data-alt="Bucegii la Fereastră, apartament cu 2 camere: livingul cu bucătărie" data-titlu="Apartament cu 2 camere, Bucegii la Fereastră" data-text="Te plimbi prin living, bucătărie, dormitor și baie, iar planul din colț te duce direct în orice cameră.">Apartament cu 2 camere</button>
+        </div>
+      </div>
+      <div class="d3-scena">
+        <img src="/demo/casa-140-mp/randari/07-dining-si-living-1600.webp" srcset="/demo/casa-140-mp/randari/07-dining-si-living-900.webp 900w,/demo/casa-140-mp/randari/07-dining-si-living-1600.webp 1600w,/demo/casa-140-mp/randari/07-dining-si-living-2560.webp 2560w" sizes="(max-width: 1360px) 100vw, 1248px" alt="House Vision, casa de 140 mp: masa și livingul" width="1600" height="1067" loading="lazy" decoding="async">
+        <div class="d3-colt">
+          <h3>Casa de 140 mp, House Vision</h3>
+          <p>Pornești de la poartă, mergi prin camere, urci la etaj și vezi casa ziua sau seara.</p>
+          <button class="btn btn-solid d3-go" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Pornește turul 3D</button>
+        </div>
+        <button class="d3-x" type="button" hidden><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg>Închide turul</button>
+      </div>
+      <p class="d3-nota">Mobilierul și finisajele sunt orientative. Turul casei este și pe <a href="https://housevision.ro/" target="_blank" rel="noopener">housevision.ro</a>.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="casa-3d">
+  <div class="wrap">
+    <div class="csi-head center rv">
+      <h2 class="dd dd-lg">Casa în 3D, <span class="acc">văzută din orice parte</span></h2>
+      <p class="body-lg" style="margin-top:14px">Pentru case și vile facem și varianta în care cumpărătorul rotește casa cu degetul și vede parterul și etajul de sus, mobilate. Se încarcă repede, deci se poate pune pe prima pagină a site-ului.</p>
+    </div>
+    <div class="d3-casa rv rv-d1" data-d3-casa>
+      <div class="d3-casa__r" data-stare="casa">
+        <div class="d3-casa__s" tabindex="0" role="group" aria-label="Casa în 3D. Trage ca să o rotești sau folosește săgețile de pe tastatură. Cu plus și minus mărești și micșorezi imaginea.">
+          <picture><source media="(max-width:700px)" srcset="/demo/casa-140-mp/rotire/casa/00-m.webp" width="820" height="732"><img src="/demo/casa-140-mp/rotire/casa/00.webp" alt="Casa de 140 mp, cu terasa și curtea" width="1500" height="1000" loading="lazy" decoding="async" draggable="false"></picture>
+          <canvas hidden aria-hidden="true"></canvas>
+          <button class="d3-roteste" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 12c0 2.2-3.8 4-8.5 4s-8.5-1.8-8.5-4 3.8-4 8.5-4c2.4 0 4.6.5 6.1 1.2"/><path d="M18.8 5.8v3.7h-3.7"/></svg><span>Rotește casa</span></button>
+          <span class="d3-bara" aria-hidden="true"><span></span></span>
+          <div class="d3-zoom" role="group" aria-label="Mărimea imaginii"><button class="d3-sq" type="button" data-zoom="1" aria-label="Mărește"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><button class="d3-sq" type="button" data-zoom="-1" aria-label="Micșorează" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14"/></svg></button></div>
+        </div>
+        <div class="d3-casa__c">
+          <button class="d3-sq" type="button" data-rot="-1" aria-label="Rotește spre stânga"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="d3-seg" role="group" aria-label="Ce vezi"><button type="button" data-stare="casa" aria-pressed="true">Exterior</button><button type="button" data-stare="parter" aria-pressed="false">Parter</button><button type="button" data-stare="etaj" aria-pressed="false">Etaj</button></div>
+          <button class="d3-sq" type="button" data-rot="1" aria-label="Rotește spre dreapta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+      <p class="d3-nota" style="text-align:center">Mobilierul și finisajele sunt orientative. Randările aceleiași case sunt pe pagina <a href="/randari-3d/">Randări 3D</a>.</p>
+    </div>
+  </div>
+</section>
+
 
 
 <section class="csi-sec bg-white">
@@ -82,7 +139,7 @@
       </div>
     </div>
     <div class="rv rv-d2" style="text-align:center;margin-top:34px">
-      <a href="https://tur-virtual.vercel.app/?apt=1.3" class="btn btn-ghost" target="_blank" rel="noopener">Încearcă turul demo →</a>
+      <a href="#exemplu" class="btn btn-ghost">Încearcă turul →</a>
     </div>
   </div>
 </section>
@@ -205,6 +262,10 @@
         <p>Da. Se deschide dintr-un link, în browser, pe telefon sau pe calculator. Nu trebuie instalată nicio aplicație.</p>
       </details>
       <details>
+        <summary>Faceți tururi și pentru case?</summary>
+        <p>Da. Unul dintre exemplele de pe această pagină este casa de 140 mp din ansamblul House Vision, cu parter, etaj și terasă acoperită. Prețul îl stabilim după ce vedem planurile.</p>
+      </details>
+      <details>
         <summary>Pot alege mobila?</summary>
         <p>Da, stilul și piesele, cameră cu cameră. Putem folosi mobilă care se găsește în magazine, iar lista pieselor, cu prețuri, o primești.</p>
       </details>
@@ -242,6 +303,7 @@
     <div class="rel-links">
       <div class="rel-links__title">Mai departe</div>
       <div class="rel-links__grid">
+        <a href="/randari-3d/" class="rel-link"><span class="rel-link__name">Randări 3D <span class="arr" aria-hidden="true">↗</span></span></a>
         <a href="/marketing-dezvoltatori-imobiliari/" class="rel-link"><span class="rel-link__name">Marketing pentru dezvoltatori <span class="arr" aria-hidden="true">↗</span></span></a>
         <a href="/analiza-de-zona/" class="rel-link"><span class="rel-link__name">Analiză de zonă <span class="arr" aria-hidden="true">↗</span></span></a>
         <a href="/creare-site-agentie-imobiliara/" class="rel-link"><span class="rel-link__name">Site pentru agenție imobiliară <span class="arr" aria-hidden="true">↗</span></span></a>
@@ -253,7 +315,10 @@
   </div>
 </section>
 </main>
-3:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$6"}}]
-4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ax81x8v0hmw7.css","precedence":"next"}]
-5:["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]
-9:null
+3:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$9"}}]
+4:["$","$La",null,{}]
+5:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ax81x8v0hmw7.css","precedence":"next"}]
+6:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2vozityxk0j9_.css","precedence":"next"}]
+7:["$","script","script-0",{"src":"/_next/static/chunks/3xf8d5ljaprlc.js","async":true}]
+8:["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]
+d:null

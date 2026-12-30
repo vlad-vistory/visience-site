@@ -1,0 +1,92 @@
+:root {
+  --fond: #ffffff;
+  --text: #1d1c1a;
+  --estompat: #6b665e;
+  --linie: #d9d3c8;
+  --accent: #b5643c;
+  --panou: rgba(24, 23, 21, 0.78);
+  --panou-text: #f4f1ec;
+  --font: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #111; color: var(--text); font-family: var(--font); }
+canvas#scena { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; filter: contrast(1.08) saturate(1.06); }
+canvas#scena.trage { cursor: grabbing; }
+[hidden] { display: none !important; }
+
+#incarcare {
+  position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; padding: 16px;
+  background: var(--fond); transition: opacity .6s ease;
+}
+#incarcare.gata { opacity: 0; pointer-events: none; }
+.fisa { max-width: 420px; width: 100%; }
+.supratitlu { margin: 0 0 6px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+h1 { margin: 0; font-size: clamp(30px, 7vw, 40px); font-weight: 650; letter-spacing: -.01em; }
+.detalii { margin: 6px 0 22px; color: var(--estompat); }
+.suprafete { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 24px; margin: 0 0 26px; padding: 18px 0; border-top: 1px solid var(--linie); border-bottom: 1px solid var(--linie); }
+.suprafete dt { font-size: 12px; color: var(--estompat); }
+.suprafete dd { margin: 2px 0 0; font-size: 19px; font-weight: 600; }
+.bara { height: 3px; background: var(--linie); border-radius: 2px; overflow: hidden; }
+.bara span { display: block; height: 100%; width: 0; background: var(--accent); transition: width .2s; }
+#stare { margin: 10px 0 0; font-size: 14px; color: var(--estompat); }
+.nota { margin: 22px 0 0; font-size: 12px; color: var(--estompat); }
+
+#eticheta {
+  position: fixed; top: max(12px, env(safe-area-inset-top)); left: 12px; z-index: 5;
+  padding: 9px 14px; border-radius: 10px; background: var(--panou); color: var(--panou-text);
+  display: flex; flex-direction: column; line-height: 1.25; pointer-events: none;
+}
+#eticheta strong { font-size: 15px; font-weight: 600; }
+#eticheta span { font-size: 12px; opacity: .75; }
+
+#butoane {
+  position: fixed; top: max(12px, env(safe-area-inset-top)); right: 12px; z-index: 5;
+  display: flex; gap: 4px; padding: 4px; border-radius: 10px; background: var(--panou);
+}
+#butoane button, #ajutor button {
+  font: inherit; font-size: 14px; color: var(--panou-text); background: transparent; border: 0;
+  min-width: 40px; height: 36px; padding: 0 12px; border-radius: 7px; cursor: pointer;
+}
+#butoane button:hover { background: rgba(255,255,255,.1); }
+#butoane button[aria-pressed="true"] { background: var(--panou-text); color: var(--text); }
+
+#plan {
+  position: fixed; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); z-index: 5;
+  width: min(270px, 48vw); padding: 6px; border-radius: 12px; background: rgba(255,255,255,.94);
+}
+#plan svg { display: block; width: 100%; height: auto; }
+#plan .camera { fill: rgba(244,241,236,.10); stroke: rgba(244,241,236,.55); stroke-width: .03; cursor: pointer; transition: fill .15s; }
+#plan .camera:hover, #plan .camera.aici { fill: rgba(181,100,60,.45); }
+#plan .zid { fill: #f4f1ec; }
+#plan svg.randat .camera { fill: transparent; stroke: transparent; }
+#plan svg.randat .camera:hover, #plan svg.randat .camera.aici { fill: rgba(181,100,60,.22); stroke: rgba(181,100,60,.9); stroke-width: .05; }
+#plan svg.randat text { fill: #1d1c1a; font-weight: 600; paint-order: stroke; stroke: rgba(244,241,236,.85); stroke-width: .08px; }
+#plan text { fill: var(--panou-text); font-size: .32px; text-anchor: middle; pointer-events: none; font-family: var(--font); }
+#plan .eu { fill: var(--accent); stroke: #fff; stroke-width: .04; }
+#plan .con { fill: rgba(181,100,60,.35); }
+
+#ajutor { position: fixed; inset: 0; z-index: 15; display: grid; place-items: center; padding: 16px; background: rgba(10,10,10,.35); }
+#ajutor .fisa { background: var(--panou); color: var(--panou-text); padding: 22px 22px 18px; border-radius: 14px; }
+#ajutor h2 { margin: 0 0 10px; font-size: 18px; }
+#ajutor ul { margin: 0 0 16px; padding-left: 18px; line-height: 1.6; font-size: 14px; }
+#ajutor button { background: var(--panou-text); color: var(--text); font-weight: 600; }
+.pe-desktop { display: none; }
+@media (hover: hover) and (pointer: fine) { .pe-desktop { display: block; } .pe-ecran-tactil { display: none; } }
+
+.tinta { pointer-events: none; }
+
+@media (max-width: 520px) {
+  #plan { width: 44vw; }
+  #eticheta strong { font-size: 14px; }
+}
+
+/* joystick pentru telefon și tabletă */
+#joystick { position: fixed; left: 24px; bottom: calc(24px + env(safe-area-inset-bottom)); width: 112px; height: 112px;
+  border-radius: 50%; background: rgba(20,20,20,.28); border: 1.5px solid rgba(255,255,255,.55);
+  touch-action: none; z-index: 5; display: grid; place-items: center; backdrop-filter: blur(2px); }
+#joystick span { width: 46px; height: 46px; border-radius: 50%; background: rgba(255,255,255,.92);
+  box-shadow: 0 2px 8px rgba(0,0,0,.25); pointer-events: none; transition: transform .12s ease-out; }
+#joystick.activ span { transition: none; }
+@media (hover: hover) and (pointer: fine) { #joystick { display: none; } }
+#joystick[hidden] { display: none; }

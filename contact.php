@@ -35,9 +35,10 @@ if ($durata !== '' && ctype_digit($durata) && (int)$durata < 2000) {
 }
 
 // cel mult 3 trimiteri pe ora de pe acelasi IP. In spatele Cloudflare IP-ul
-// real vine in CF-Connecting-IP. Daca antetul lipseste si cererea vine de la
-// un server Cloudflare, nu limitam: altfel toti vizitatorii de pe acel server
-// ar imparti aceeasi limita. La fel pentru adresele private (proxy local).
+// real vine in CF-Connecting-IP; antetul se crede doar daca cererea vine chiar de
+// la Cloudflare sau de la proxy-ul local, altfel s-ar putea inventa ca sa treaca de
+// limita. Daca lipseste, nu limitam: toti vizitatorii de pe acel server ar imparti
+// aceeasi limita.
 $eCloudflare = function (string $ip): bool {
   $n = ip2long($ip);
   if ($n === false) return false;
@@ -54,7 +55,9 @@ $eCloudflare = function (string $ip): bool {
 };
 $ipCf = trim((string)($_SERVER['HTTP_CF_CONNECTING_IP'] ?? ''));
 $ipDirect = (string)($_SERVER['REMOTE_ADDR'] ?? '');
-$ip = $ipCf !== '' ? $ipCf : ($eCloudflare($ipDirect) ? '' : $ipDirect);
+$directPublic = filter_var($ipDirect, FILTER_VALIDATE_IP, FILTER_FLAG_NO_PRIV_RANGE | FILTER_FLAG_NO_RES_RANGE) !== false;
+$prinServer = $ipDirect === (string)($_SERVER['SERVER_ADDR'] ?? '');
+$ip = (!$directPublic || $prinServer || $eCloudflare($ipDirect)) ? $ipCf : $ipDirect;
 $ipPublic = $ip !== '' && filter_var($ip, FILTER_VALIDATE_IP, FILTER_FLAG_NO_PRIV_RANGE | FILTER_FLAG_NO_RES_RANGE) !== false;
 if ($ipPublic && is_file(__DIR__ . '/crm/lib.php')) {
   try {

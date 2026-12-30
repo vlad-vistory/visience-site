@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tur virtual · Apartament 13 · Bucegii la Fereastră</title>
+<meta name="description" content="Plimbă-te prin apartamentul 13 (2 camere, etajul 1) din Bucegii la Fereastră Residence, Bușteni.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="tur.css?v=10">
+<script type="importmap">{"imports": {"three": "./lib/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="scena" aria-label="Turul 3D al apartamentului"></canvas>
+
+<div id="incarcare">
+  <div class="fisa">
+    <p class="supratitlu">Tur virtual · Bucegii la Fereastră</p>
+    <h1>Apartament 13</h1>
+    <p class="detalii">2 camere · Etajul 1 · vedere spre munte</p>
+    <dl class="suprafete">
+      <div><dt>Suprafață utilă</dt><dd>48,50 mp</dd></div>
+      <div><dt>Balcon</dt><dd>6,92 mp</dd></div>
+      <div><dt>Living cu bucătărie</dt><dd>27,83 mp</dd></div>
+      <div><dt>Dormitor</dt><dd>12,34 mp</dd></div>
+    </dl>
+    <div class="bara"><span id="progres"></span></div>
+    <p id="stare">Se încarcă apartamentul… 0 %</p>
+    <p class="nota">Realizat după planurile arhitectului. Mobilierul și finisajele sunt orientative.</p>
+  </div>
+</div>
+
+<div id="eticheta" hidden><strong id="camera-nume">Hol</strong><span id="camera-mp"></span></div>
+
+<div id="butoane" hidden>
+  <button id="b-plan" type="button" aria-pressed="true" title="Planul apartamentului">Plan</button>
+  <button id="b-ajutor" type="button" title="Cum te plimbi">?</button>
+  <button id="b-ecran" type="button" title="Ecran complet">⤢</button>
+</div>
+
+<nav id="plan" hidden aria-label="Mergi în cameră">
+  <svg id="plan-svg" viewBox="-0.9 0.3 9.5 9.9" role="img" aria-label="Planul apartamentului 13"></svg>
+</nav>
+
+<div id="ajutor" hidden role="dialog" aria-labelledby="ajutor-titlu">
+  <div class="fisa">
+    <h2 id="ajutor-titlu">Cum te plimbi</h2>
+    <ul class="pe-ecran-tactil">
+      <li><b>Joystick-ul</b> din stânga jos te duce înainte, înapoi sau în lateral.</li>
+      <li><b>Trage cu degetul</b> ca să te uiți în jur.</li>
+      <li><b>Atinge podeaua</b> unde vrei să ajungi.</li>
+      <li><b>Planul</b> din colț te duce direct în orice cameră.</li>
+    </ul>
+    <ul class="pe-desktop">
+      <li><b>Trage cu mouse-ul</b> ca să te uiți în jur.</li>
+      <li><b>W A S D</b> sau săgețile: mergi. <b>Shift</b>: mai repede.</li>
+      <li><b>Clic pe podea</b> te duce acolo. Rotița: apropie imaginea.</li>
+      <li><b>Planul</b> din colț te duce direct în orice cameră.</li>
+    </ul>
+    <button id="b-am-inteles" type="button">Am înțeles</button>
+  </div>
+</div>
+
+<div id="joystick" hidden aria-hidden="true"><span></span></div>
+
+<script type="module" src="tur.js?v=10"></script>
+</body>
+</html>
