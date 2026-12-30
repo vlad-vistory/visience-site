@@ -3,6 +3,12 @@
 
 header_remove('X-Powered-By');
 
+// se foloseste doar din celelalte fisiere, nu se deschide direct
+if (realpath((string)($_SERVER['SCRIPT_FILENAME'] ?? '')) === __FILE__) {
+  http_response_code(404);
+  exit;
+}
+
 const STARI = [
   'fals'      => 'Număr fals / bot',
   'nou'       => 'Nou',

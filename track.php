@@ -2,6 +2,7 @@
 // Primeste pasii prin formular si parerile despre pagini.
 // Public, dar fara date personale: doar un id anonim de sesiune si numarul pasului.
 
+header_remove('X-Powered-By');
 header('Content-Type: application/json; charset=UTF-8');
 header('Cache-Control: no-store');
 

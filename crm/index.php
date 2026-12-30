@@ -5,6 +5,7 @@ require __DIR__ . '/lib.php';
 header('X-Robots-Tag: noindex, nofollow, noarchive');
 header('Referrer-Policy: same-origin');
 header('X-Frame-Options: DENY');
+header("Content-Security-Policy: frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'");
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
 

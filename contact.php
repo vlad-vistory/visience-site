@@ -1,6 +1,7 @@
 <?php
 // Formular contact visience.ro — trimite mesajul pe email si duce vizitatorul la /multumire/
 
+header_remove('X-Powered-By');
 $destinatar = 'contact@visience.ro';
 
 if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
