@@ -1,0 +1,211 @@
+1:"$Sreact.fragment"
+8:I[97367,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+:HL["/_next/static/chunks/2ax81x8v0hmw7.css","style"]
+:HL["/_next/static/chunks/1_olv7kjqlise.css","style"]
+2:T1132,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://visience.ro/digitalizare-imm-bucuresti-ilfov/#webpage","url":"https://visience.ro/digitalizare-imm-bucuresti-ilfov/","name":"Aplicații web pentru firmă prin apelul din București-Ilfov","description":"Apelul 1.7 pentru transformarea digitală a IMM-urilor din București și Ilfov, estimat pentru mai–iunie 2027. Oferta pentru aplicații web și legătura cu clienții și furnizorii.","inLanguage":"ro-RO","dateModified":"2026-12-30","isPartOf":{"@id":"https://visience.ro/#website"},"about":{"@id":"https://visience.ro/digitalizare-imm-bucuresti-ilfov/#service"}},{"@type":"Service","@id":"https://visience.ro/digitalizare-imm-bucuresti-ilfov/#service","name":"Aplicații web pentru firmă prin apelul din București-Ilfov","serviceType":"Site, magazin online și software pentru proiecte cu finanțare","description":"Apelul 1.7 pentru transformarea digitală a IMM-urilor din București și Ilfov, estimat pentru mai–iunie 2027. Oferta pentru aplicații web și legătura cu clienții și furnizorii.","url":"https://visience.ro/digitalizare-imm-bucuresti-ilfov/","provider":{"@id":"https://visience.ro/#organization"},"areaServed":"București, Ilfov","hasOfferCatalog":{"@type":"OfferCatalog","name":"Prețuri: Digitalizare IMM București-Ilfov","itemListElement":[{"@type":"Offer","name":"CRM făcut pentru firma ta","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"CRM făcut pentru firma ta"},"priceSpecification":{"@type":"UnitPriceSpecification","price":"60","priceCurrency":"EUR","unitCode":"HUR"}},{"@type":"Offer","name":"Portal pentru clienți sau furnizori","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Portal pentru clienți sau furnizori"},"priceSpecification":{"@type":"UnitPriceSpecification","price":"60","priceCurrency":"EUR","unitCode":"HUR"}},{"@type":"Offer","name":"Comenzi și programări online","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Comenzi și programări online"},"priceSpecification":{"@type":"UnitPriceSpecification","price":"60","priceCurrency":"EUR","unitCode":"HUR"}},{"@type":"Offer","name":"Legături între programe","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Legături între programe"},"priceSpecification":{"@type":"UnitPriceSpecification","price":"60","priceCurrency":"EUR","unitCode":"HUR"}}]}},{"@type":"FAQPage","@id":"https://visience.ro/digitalizare-imm-bucuresti-ilfov/#faq","mainEntity":[{"@type":"Question","name":"Când se deschide apelul 1.7 din București-Ilfov?","acceptedAnswer":{"@type":"Answer","text":"Calendarul ADR București-Ilfov din 7 decembrie 2026 estimează ghidul final în aprilie 2027, deschiderea în mai și închiderea în iunie 2027."}},{"@type":"Question","name":"Va fi eligibil un site de prezentare?","acceptedAnswer":{"@type":"Answer","text":"Nu se știe încă. Agenția numește aplicații web, sisteme TIC și ERP și securitate cibernetică, dar nu numește site-ul de prezentare sau magazinul online. Răspunsul va fi în ghid."}},{"@type":"Question","name":"Cât costă o aplicație la comandă?","acceptedAnswer":{"@type":"Answer","text":"Lucrăm la 60€ pe oră, iar în ofertă fiecare funcție are preț fix. Totalul depinde de lista de funcții pe care o stabilim împreună."}},{"@type":"Question","name":"Pot cere oferta înainte să apară ghidul?","acceptedAnswer":{"@type":"Answer","text":"Da. Lista de funcții și oferta sunt gratuite. Când apare ghidul, le refacem după cerințele lui."}},{"@type":"Question","name":"Prețul include TVA?","acceptedAnswer":{"@type":"Answer","text":"Visience nu e plătitoare de TVA. Totalul din ofertă e suma de pe factură, fără TVA adăugat."}},{"@type":"Question","name":"Scrieți și cererea de finanțare?","acceptedAnswer":{"@type":"Answer","text":"Nu. Proiectul îl scrie consultantul tău, iar noi îi trimitem oferta și specificațiile tehnice. După ce semnezi contractul de finanțare, facem partea digitală."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Fonduri europene","item":"https://visience.ro/site-fonduri-europene/"},{"@type":"ListItem","position":3,"name":"Digitalizare IMM București-Ilfov","item":"https://visience.ro/digitalizare-imm-bucuresti-ilfov/"}]}]}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4","$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"4rICi3dlbMcUyo6Ken6RN"}
+7:T2f1c,<main id="main">
+
+<section class="csi-hero" aria-labelledby="csi-h1">
+  <div class="line-bg" aria-hidden="true">
+    <svg width="100%" height="100%" preserveAspectRatio="none">
+      <line x1="0" y1="22%" x2="100%" y2="64%"/>
+      <line x1="0" y1="58%" x2="100%" y2="18%"/>
+      <line x1="24%" y1="0" x2="78%" y2="100%"/>
+      <line x1="66%" y1="0" x2="14%" y2="100%"/>
+    </svg>
+  </div>
+  <div class="wrap">
+    <nav class="csi-breadcrumbs" aria-label="Breadcrumbs">
+      <a href="/">Acasă</a><span class="sep">/</span>
+      <a href="/site-fonduri-europene/">Fonduri europene</a><span class="sep">/</span>
+      <span>Digitalizare IMM București-Ilfov</span>
+    </nav>
+
+    <h1 class="csi-hero__h1" id="csi-h1">
+      Aplicații web pentru firmă<br>
+      <span class="acc">prin apelul din București-Ilfov</span>
+    </h1>
+
+    <p class="csi-hero__lead">ADR București-Ilfov pregătește un apel pentru transformarea digitală a firmelor mici și mijlocii. Calendarul oficial estimează ghidul final în aprilie 2027, deschiderea în mai și închiderea în iunie. Îți facem gratuit lista de funcții și oferta pentru aplicația de care ai nevoie, ca să ai timp să le discuți cu consultantul.</p>
+
+    <div class="csi-hero__acts">
+      <a href="#oferta-dosar" class="btn btn-solid">Cere oferta gratuită</a>
+      <a href="#conditii" class="btn btn-ghost" style="border-color:rgba(255,255,255,.25);color:#fff">Vezi condițiile</a>
+    </div>
+
+    <div class="csi-hero__stats">
+      <div class="csi-hero__stat"><span class="n">mai 2027</span><span class="l">deschidere estimată</span></div>
+      <div class="csi-hero__stat"><span class="n">25 mil.</span><span class="l">euro, bugetul apelului</span></div>
+      <div class="csi-hero__stat"><span class="n">iunie</span><span class="l">închidere estimată</span></div>
+      <div class="csi-hero__stat"><span class="n">24 h</span><span class="l">oferta pentru dosar</span></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="conditii">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Ce se știe <span class="acc">despre Acțiunea 1.7</span></h2>
+      <p class="body-lg" style="margin-top:14px">Datele de mai jos sunt cele din calendarul ADR București-Ilfov din 7 decembrie 2026.</p>
+      <span class="fe-upd">Verificat la 30 decembrie 2026</span>
+    </div>
+    <div class="csi-tbl csi-tbl--stack csi-tbl--text rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Condiția</th><th>Ce prevede</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Cine va putea depune</td><td>IMM-urile din București și din județul Ilfov. Condițiile exacte vor fi în ghid.</td></tr>
+          <tr><td>Ghidul final</td><td>Estimat în aprilie 2027.</td></tr>
+          <tr><td>Depunerea</td><td>Estimat mai–iunie 2027, fără zi și oră anunțate.</td></tr>
+          <tr><td>Bugetul</td><td>25 de milioane de euro, din care 10 milioane din Fondul European de Dezvoltare Regională.</td></tr>
+          <tr><td>Ce se finanțează</td><td>ADR București-Ilfov numește sisteme TIC și ERP, aplicații web și securitate cibernetică, pentru procesele interne și pentru relația cu furnizorii și clienții.</td></tr>
+          <tr><td>Suma pe proiect</td><td>Nu am găsit-o pe paginile oficiale. O va stabili ghidul.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Surse: <a href="https://regiobucuresti-ilfov.ro/calendar-apeluri" target="_blank" rel="noopener">Calendarul apelurilor, ADR București-Ilfov</a>, <a href="https://regiobucuresti-ilfov.ro/definim-impreuna-actiunea-1-7-pentru-mediul-privat-tu-ne-spui-nevoia-noi-construim-apelul-pentru-transformarea-digitala-avansata-a-imm-urilor-din-regiune" target="_blank" rel="noopener">Consultarea pentru Acțiunea 1.7</a>. Citește varianta în vigoare înainte să depui sau să cumperi.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream2">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Aplicații pe care <span class="acc">le putem face</span></h2>
+    </div>
+    <div class="csi-tbl csi-tbl--stack rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Serviciu</th><th>Preț</th><th>Detalii</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>CRM făcut pentru firma ta</td><td>60€ / oră</td><td>Cereri, oferte, clienți și cine se ocupă de fiecare, în același loc.</td></tr>
+          <tr><td>Portal pentru clienți sau furnizori</td><td>60€ / oră</td><td>Fiecare intră în contul lui și își vede comenzile, documentele și stadiul lucrării.</td></tr>
+          <tr><td>Comenzi și programări online</td><td>60€ / oră</td><td>Clientul comandă sau se programează singur, iar datele ajung direct în aplicația firmei.</td></tr>
+          <tr><td>Legături între programe</td><td>60€ / oră</td><td>Site-ul, facturarea și CRM-ul își trimit datele între ele, unde programele permit.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Oferta are un preț fix pe fiecare funcție, calculat la 60€ pe oră. Site-ul de prezentare și magazinul online nu sunt numite de ADR București-Ilfov, deci așteaptă ghidul înainte să le treci în proiect.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Cum se pregătește <span class="acc">o aplicație pentru dosar</span></h2>
+      <p class="body-lg" style="margin-top:14px">La o aplicație făcută la comandă, evaluatorul trebuie să înțeleagă ce face și de unde vine prețul.</p>
+    </div>
+    <div class="csi-grid csi-grid--3 rv rv-d1">
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-list-check"></i></div>
+        <h3>Lista de funcții</h3>
+        <p>Scriem pe rând ce face aplicația, cine o folosește și ce muncă înlocuiește.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-scale-balanced"></i></div>
+        <h3>Prețul pe fiecare funcție</h3>
+        <p>Fiecare rând are orele și suma lui, ca oferta să poată fi comparată cu altele.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-shield-halved"></i></div>
+        <h3>Securitatea datelor</h3>
+        <p>Trecem în specificații conturile, drepturile de acces, copiile de siguranță și jurnalul modificărilor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="oferta-dosar" aria-labelledby="pf-h">
+  <div class="wrap">
+    <div class="pf rv">
+      <div class="pf__txt">
+        <h2 class="dd dd-md" id="pf-h">Ai o aplicație în minte? <span class="acc">Cere gratuit lista de funcții și oferta.</span></h2>
+        <p>Scrie ce ai trecut sau ce vrei să treci în proiect și lasă un număr de telefon. Îți trimit în 24 de ore oferta defalcată, în euro și în lei, cu specificațiile tehnice.</p>
+        <p class="pf__cine">Roman Vlad, Visience</p>
+      </div>
+      <form class="wpcf7-form pf__form" action="/contact.php" method="post" aria-label="Cere oferta pentru proiectul tău" novalidate>
+        <input type="hidden" name="pagina" value="digitalizare-imm-bucuresti-ilfov">
+        <p style="position:absolute;left:-9999px" aria-hidden="true"><label>Nu completa acest câmp: <input type="text" name="adresa-web" tabindex="-1" autocomplete="off"></label></p>
+        <label class="pf__l">Ce trebuie să conțină oferta?
+          <textarea name="text-477" rows="3" maxlength="1500" placeholder="De exemplu: firmă de service din Ilfov, aplicație pentru programări și fișe de lucru"></textarea>
+        </label>
+        <label class="pf__l">Telefon sau WhatsApp
+          <input type="tel" name="tel-626" autocomplete="tel" maxlength="40" required>
+        </label>
+        <button class="btn btn-solid" type="submit">Trimite-mi oferta</button>
+        <p class="pf__nota">Folosim numărul doar ca să îți răspundem. <a href="/politica-de-confidentialitate/">Politica de confidențialitate</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream2">
+  <div class="wrap">
+    <div class="csi-head center rv">
+      <h2 class="dd dd-lg">Întrebări <span class="acc">frecvente</span></h2>
+    </div>
+    <div class="csi-faq rv">
+      <details>
+        <summary>Când se deschide apelul 1.7 din București-Ilfov?</summary>
+        <p>Calendarul ADR București-Ilfov din 7 decembrie 2026 estimează ghidul final în aprilie 2027, deschiderea în mai și închiderea în iunie 2027.</p>
+      </details>
+      <details>
+        <summary>Va fi eligibil un site de prezentare?</summary>
+        <p>Nu se știe încă. Agenția numește aplicații web, sisteme TIC și ERP și securitate cibernetică, dar nu numește site-ul de prezentare sau magazinul online. Răspunsul va fi în ghid.</p>
+      </details>
+      <details>
+        <summary>Cât costă o aplicație la comandă?</summary>
+        <p>Lucrăm la 60€ pe oră, iar în ofertă fiecare funcție are preț fix. Totalul depinde de lista de funcții pe care o stabilim împreună.</p>
+      </details>
+      <details>
+        <summary>Pot cere oferta înainte să apară ghidul?</summary>
+        <p>Da. Lista de funcții și oferta sunt gratuite. Când apare ghidul, le refacem după cerințele lui.</p>
+      </details>
+      <details>
+        <summary>Prețul include TVA?</summary>
+        <p>Visience nu e plătitoare de TVA. Totalul din ofertă e suma de pe factură, fără TVA adăugat.</p>
+      </details>
+      <details>
+        <summary>Scrieți și cererea de finanțare?</summary>
+        <p>Nu. Proiectul îl scrie consultantul tău, iar noi îi trimitem oferta și specificațiile tehnice. După ce semnezi contractul de finanțare, facem partea digitală.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<section class="rel-strip" aria-label="Alte programe și prețuri">
+  <div class="wrap rel-strip__in">
+    <div class="rel-trans">
+      <span class="rel-trans__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Fără prețuri ascunse</span>
+      <h2>Vezi exact cât plătești.</h2>
+      <p>Toate prețurile noastre sunt publice, serviciu cu serviciu. Sunt aceleași cifre pe care le trecem în oferta pentru dosar.</p>
+      <a href="/preturi/" class="rel-trans__link">Vezi toate prețurile <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="rel-links">
+      <div class="rel-links__title">Alte programe</div>
+      <div class="rel-links__grid">
+        <a href="/site-fonduri-europene/" class="rel-link"><span class="rel-link__name">Site pentru fonduri europene <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/oferta-site-fonduri-europene/" class="rel-link"><span class="rel-link__name">Model de ofertă și specificații tehnice <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-start-up-nation/" class="rel-link"><span class="rel-link__name">Site și magazin pentru Start-Up Nation <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-centru/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Centru <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-sud-est/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Sud-Est <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-sme-eco-tech/" class="rel-link"><span class="rel-link__name">SME Eco-Tech <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-femeia-antreprenor/" class="rel-link"><span class="rel-link__name">Femeia Antreprenor <span class="arr" aria-hidden="true">↗</span></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+3:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$7"}}]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ax81x8v0hmw7.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1_olv7kjqlise.css","precedence":"next"}]
+6:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
+a:null

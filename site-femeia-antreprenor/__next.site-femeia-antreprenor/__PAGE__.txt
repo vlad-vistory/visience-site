@@ -1,0 +1,235 @@
+1:"$Sreact.fragment"
+8:I[97367,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+:HL["/_next/static/chunks/2ax81x8v0hmw7.css","style"]
+:HL["/_next/static/chunks/1_olv7kjqlise.css","style"]
+2:Tfb9,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://visience.ro/site-femeia-antreprenor/#webpage","url":"https://visience.ro/site-femeia-antreprenor/","name":"Site și magazin online prin Femeia Antreprenor","description":"Ce se decontează pentru site, magazin online, domeniu și software la firmele cu acord în Femeia Antreprenor 2024. Cheltuieli până la 15 noiembrie 2027, ofertă în 24 de ore.","inLanguage":"ro-RO","dateModified":"2026-12-30","isPartOf":{"@id":"https://visience.ro/#website"},"about":{"@id":"https://visience.ro/site-femeia-antreprenor/#service"}},{"@type":"Service","@id":"https://visience.ro/site-femeia-antreprenor/#service","name":"Site și magazin online prin Femeia Antreprenor","serviceType":"Site, magazin online și software pentru proiecte cu finanțare","description":"Ce se decontează pentru site, magazin online, domeniu și software la firmele cu acord în Femeia Antreprenor 2024. Cheltuieli până la 15 noiembrie 2027, ofertă în 24 de ore.","url":"https://visience.ro/site-femeia-antreprenor/","provider":{"@id":"https://visience.ro/#organization"},"areaServed":"România","hasOfferCatalog":{"@type":"OfferCatalog","name":"Prețuri: Femeia Antreprenor","itemListElement":[{"@type":"Offer","name":"Site de prezentare","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Site de prezentare"},"priceSpecification":{"@type":"PriceSpecification","minPrice":"750","maxPrice":"2500","priceCurrency":"EUR"}},{"@type":"Offer","name":"Magazin online","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Magazin online"},"priceSpecification":{"@type":"PriceSpecification","minPrice":"1000","maxPrice":"3500","priceCurrency":"EUR"}},{"@type":"Offer","name":"Domeniu","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Domeniu"},"priceSpecification":{"@type":"UnitPriceSpecification","price":"15","priceCurrency":"EUR","unitCode":"ANN"}},{"@type":"Offer","name":"Găzduire","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Găzduire"},"priceSpecification":{"@type":"UnitPriceSpecification","price":"85","priceCurrency":"EUR","unitCode":"ANN"}}]}},{"@type":"FAQPage","@id":"https://visience.ro/site-femeia-antreprenor/#faq","mainEntity":[{"@type":"Question","name":"Este site-ul eligibil în Femeia Antreprenor?","acceptedAnswer":{"@type":"Answer","text":"Da, pentru firmele cu acord semnat. Procedura are în listă site-ul de prezentare, magazinul online și înregistrarea domeniului, fără găzduire."}},{"@type":"Question","name":"Se decontează reclamele pe Google sau Facebook?","acceptedAnswer":{"@type":"Answer","text":"Nu apar în lista de cheltuieli a programului. Le putem face separat, cu 200€ pe lună pe fiecare platformă, plătite din banii firmei."}},{"@type":"Question","name":"Până când pot cumpăra site-ul?","acceptedAnswer":{"@type":"Answer","text":"În cel mult 12 luni de la semnarea acordului și nu mai târziu de 15 noiembrie 2027."}},{"@type":"Question","name":"Se mai pot înscrie firme în 2027?","acceptedAnswer":{"@type":"Answer","text":"La 30 decembrie 2026 nu am găsit o ediție nouă anunțată. Ediția 2024 este închisă pentru înscrieri."}},{"@type":"Question","name":"Prețul include TVA?","acceptedAnswer":{"@type":"Answer","text":"Visience nu e plătitoare de TVA. Totalul din ofertă e suma de pe factură, fără TVA adăugat."}},{"@type":"Question","name":"Scrieți și cererea de finanțare?","acceptedAnswer":{"@type":"Answer","text":"Nu. Proiectul îl scrie consultantul tău, iar noi îi trimitem oferta și specificațiile tehnice. După ce semnezi contractul de finanțare, facem partea digitală."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Fonduri europene","item":"https://visience.ro/site-fonduri-europene/"},{"@type":"ListItem","position":3,"name":"Femeia Antreprenor","item":"https://visience.ro/site-femeia-antreprenor/"}]}]}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4","$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"4rICi3dlbMcUyo6Ken6RN"}
+7:T3120,<main id="main">
+
+<section class="csi-hero" aria-labelledby="csi-h1">
+  <div class="line-bg" aria-hidden="true">
+    <svg width="100%" height="100%" preserveAspectRatio="none">
+      <line x1="0" y1="22%" x2="100%" y2="64%"/>
+      <line x1="0" y1="58%" x2="100%" y2="18%"/>
+      <line x1="24%" y1="0" x2="78%" y2="100%"/>
+      <line x1="66%" y1="0" x2="14%" y2="100%"/>
+    </svg>
+  </div>
+  <div class="wrap">
+    <nav class="csi-breadcrumbs" aria-label="Breadcrumbs">
+      <a href="/">Acasă</a><span class="sep">/</span>
+      <a href="/site-fonduri-europene/">Fonduri europene</a><span class="sep">/</span>
+      <span>Femeia Antreprenor</span>
+    </nav>
+
+    <h1 class="csi-hero__h1" id="csi-h1">
+      Site și magazin online<br>
+      <span class="acc">prin Femeia Antreprenor</span>
+    </h1>
+
+    <p class="csi-hero__lead">Ai semnat acordul de finanțare în Femeia Antreprenor 2024 și ai de cumpărat ce ai trecut în plan. Site-ul de prezentare, magazinul online și domeniul sunt scrise în lista de cheltuieli eligibile. Îți trimitem gratuit oferta defalcată în 24 de ore, apoi facem site-ul și actele pentru decont.</p>
+
+    <div class="csi-hero__acts">
+      <a href="#oferta-dosar" class="btn btn-solid">Cere oferta gratuită</a>
+      <a href="#conditii" class="btn btn-ghost" style="border-color:rgba(255,255,255,.25);color:#fff">Vezi condițiile</a>
+    </div>
+
+    <div class="csi-hero__stats">
+      <div class="csi-hero__stat"><span class="n">15 nov.</span><span class="l">2027, limita pentru cheltuieli</span></div>
+      <div class="csi-hero__stat"><span class="n">200k</span><span class="l">lei, ajutorul maxim</span></div>
+      <div class="csi-hero__stat"><span class="n">90%</span><span class="l">din cheltuielile eligibile</span></div>
+      <div class="csi-hero__stat"><span class="n">24 h</span><span class="l">oferta pentru dosar</span></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="conditii">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Regulile pentru firmele <span class="acc">care au semnat acordul</span></h2>
+      <p class="body-lg" style="margin-top:14px">Înscrierile la ediția 2024 s-au închis. La 30 decembrie 2026 nu am găsit anunțată o ediție nouă, deci pagina e pentru firmele deja selectate.</p>
+      <span class="fe-upd">Verificat la 30 decembrie 2026</span>
+    </div>
+    <div class="csi-tbl csi-tbl--stack csi-tbl--text rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Condiția</th><th>Ce prevede</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Ajutorul</td><td>Cel mult 200.000 de lei și cel mult 90% din cheltuielile eligibile. Firma pune minimum 10%.</td></tr>
+          <tr><td>Termenul</td><td>Cheltuielile se fac în cel mult 12 luni de la acord, dar nu mai târziu de 15 noiembrie 2027.</td></tr>
+          <tr><td>Partea digitală</td><td>Site de prezentare, magazin online, înregistrarea domeniului, programe și licențe necesare activității, semnătură electronică.</td></tr>
+          <tr><td>Găzduirea</td><td>Nu se decontează. O plătește firma, separat.</td></tr>
+          <tr><td>Promovarea online</td><td>Nu apare în listă, spre deosebire de Start-Up Nation. O plătește firma, dacă o vrea.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Sursa: <a href="https://legislatie.just.ro/Public/DetaliiDocument/310415" target="_blank" rel="noopener">Procedura Femeia Antreprenor 2024, Portalul Legislativ</a>. Citește varianta în vigoare înainte să depui sau să cumperi.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream2">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Cât costă <span class="acc">fiecare cheltuială</span></h2>
+    </div>
+    <div class="csi-tbl csi-tbl--stack rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Serviciu</th><th>Preț</th><th>Detalii</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Site de prezentare</td><td>750€ – 2.500€</td><td>Website Basic, Standard sau Premium, după câte servicii are firma.</td></tr>
+          <tr><td>Magazin online</td><td>1.000€ – 3.500€</td><td>Plată cu cardul, transport, paginile cerute de ANPC și panou pentru comenzi.</td></tr>
+          <tr><td>Domeniu</td><td>15€ / an</td><td>Domeniu .ro pe numele firmei tale.</td></tr>
+          <tr><td>Găzduire</td><td>85€ / an</td><td>Pe factură separată, din banii firmei.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Verifică în acordul tău ce ai trecut în plan și în ce sumă, apoi îți facem oferta pe aceleași rânduri.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Cum împarți <span class="acc">ce se decontează și ce nu</span></h2>
+    </div>
+    <div class="csi-grid csi-grid--3 rv rv-d1">
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-file-invoice"></i></div>
+        <h3>Două facturi separate</h3>
+        <p>Pe prima sunt site-ul sau magazinul și domeniul. Găzduirea și reclamele merg pe a doua, ca decontul să rămână curat.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-file-signature"></i></div>
+        <h3>Totul pe numele firmei</h3>
+        <p>Contractul, factura și domeniul sunt pe firma ta, iar drepturile de autor trec la ea prin contract.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-calendar-check"></i></div>
+        <h3>Timp pentru probe</h3>
+        <p>Un site se livrează în 2–4 săptămâni. Comandă-l cu câteva luni înainte de termen, ca să ai timp de acte.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream" id="oferta">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Exemplu de ofertă <span class="acc">rând cu rând</span></h2>
+      <p class="body-lg" style="margin-top:14px">Magazin online mic, cu primul an de domeniu. Găzduirea e pe factură separată. Pe ofertă trecem și sumele în lei, la cursul BNR din ziua ofertei.</p>
+    </div>
+    <div class="csi-tbl csi-tbl--stack rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Serviciu</th><th>Preț</th><th>Ce conține</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Magazin Basic</td><td>1.000€</td><td>Magazin online cu plată cu cardul, transport și paginile legale.</td></tr>
+          <tr><td>Pagina proiectului</td><td>inclusă</td><td>Descrierea investiției și sprijinul primit.</td></tr>
+          <tr><td>Domeniu .ro, un an</td><td>15€</td><td>Înregistrat pe numele firmei tale.</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td>Total</td><td>1.015€</td><td>Visience nu e plătitoare de TVA, deci aceasta e suma de pe factură.</td></tr>
+        </tfoot>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Vezi și <a href="/oferta-site-fonduri-europene/">modelul complet de ofertă și specificațiile tehnice</a>.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="oferta-dosar" aria-labelledby="pf-h">
+  <div class="wrap">
+    <div class="pf rv">
+      <div class="pf__txt">
+        <h2 class="dd dd-md" id="pf-h">Ai acordul semnat? <span class="acc">Cere oferta gratuită pentru site.</span></h2>
+        <p>Scrie ce ai trecut sau ce vrei să treci în proiect și lasă un număr de telefon. Îți trimit în 24 de ore oferta defalcată, în euro și în lei, cu specificațiile tehnice.</p>
+        <p class="pf__cine">Roman Vlad, Visience</p>
+      </div>
+      <form class="wpcf7-form pf__form" action="/contact.php" method="post" aria-label="Cere oferta pentru proiectul tău" novalidate>
+        <input type="hidden" name="pagina" value="site-femeia-antreprenor">
+        <p style="position:absolute;left:-9999px" aria-hidden="true"><label>Nu completa acest câmp: <input type="text" name="adresa-web" tabindex="-1" autocomplete="off"></label></p>
+        <label class="pf__l">Ce trebuie să conțină oferta?
+          <textarea name="text-477" rows="3" maxlength="1500" placeholder="De exemplu: atelier de cofetărie din Iași, magazin online cu 40 de produse"></textarea>
+        </label>
+        <label class="pf__l">Telefon sau WhatsApp
+          <input type="tel" name="tel-626" autocomplete="tel" maxlength="40" required>
+        </label>
+        <button class="btn btn-solid" type="submit">Trimite-mi oferta</button>
+        <p class="pf__nota">Folosim numărul doar ca să îți răspundem. <a href="/politica-de-confidentialitate/">Politica de confidențialitate</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream2">
+  <div class="wrap">
+    <div class="csi-head center rv">
+      <h2 class="dd dd-lg">Întrebări <span class="acc">frecvente</span></h2>
+    </div>
+    <div class="csi-faq rv">
+      <details>
+        <summary>Este site-ul eligibil în Femeia Antreprenor?</summary>
+        <p>Da, pentru firmele cu acord semnat. Procedura are în listă site-ul de prezentare, magazinul online și înregistrarea domeniului, fără găzduire.</p>
+      </details>
+      <details>
+        <summary>Se decontează reclamele pe Google sau Facebook?</summary>
+        <p>Nu apar în lista de cheltuieli a programului. Le putem face separat, cu 200€ pe lună pe fiecare platformă, plătite din banii firmei.</p>
+      </details>
+      <details>
+        <summary>Până când pot cumpăra site-ul?</summary>
+        <p>În cel mult 12 luni de la semnarea acordului și nu mai târziu de 15 noiembrie 2027.</p>
+      </details>
+      <details>
+        <summary>Se mai pot înscrie firme în 2027?</summary>
+        <p>La 30 decembrie 2026 nu am găsit o ediție nouă anunțată. Ediția 2024 este închisă pentru înscrieri.</p>
+      </details>
+      <details>
+        <summary>Prețul include TVA?</summary>
+        <p>Visience nu e plătitoare de TVA. Totalul din ofertă e suma de pe factură, fără TVA adăugat.</p>
+      </details>
+      <details>
+        <summary>Scrieți și cererea de finanțare?</summary>
+        <p>Nu. Proiectul îl scrie consultantul tău, iar noi îi trimitem oferta și specificațiile tehnice. După ce semnezi contractul de finanțare, facem partea digitală.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<section class="rel-strip" aria-label="Alte programe și prețuri">
+  <div class="wrap rel-strip__in">
+    <div class="rel-trans">
+      <span class="rel-trans__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Fără prețuri ascunse</span>
+      <h2>Vezi exact cât plătești.</h2>
+      <p>Toate prețurile noastre sunt publice, serviciu cu serviciu. Sunt aceleași cifre pe care le trecem în oferta pentru dosar.</p>
+      <a href="/preturi/" class="rel-trans__link">Vezi toate prețurile <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="rel-links">
+      <div class="rel-links__title">Alte programe</div>
+      <div class="rel-links__grid">
+        <a href="/site-fonduri-europene/" class="rel-link"><span class="rel-link__name">Site pentru fonduri europene <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/oferta-site-fonduri-europene/" class="rel-link"><span class="rel-link__name">Model de ofertă și specificații tehnice <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-start-up-nation/" class="rel-link"><span class="rel-link__name">Site și magazin pentru Start-Up Nation <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-centru/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Centru <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-sud-est/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Sud-Est <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-bucuresti-ilfov/" class="rel-link"><span class="rel-link__name">Digitalizare IMM București-Ilfov <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-sme-eco-tech/" class="rel-link"><span class="rel-link__name">SME Eco-Tech <span class="arr" aria-hidden="true">↗</span></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+3:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$7"}}]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ax81x8v0hmw7.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1_olv7kjqlise.css","precedence":"next"}]
+6:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
+a:null

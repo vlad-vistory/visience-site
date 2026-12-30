@@ -1,0 +1,239 @@
+1:"$Sreact.fragment"
+8:I[97367,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+:HL["/_next/static/chunks/2ax81x8v0hmw7.css","style"]
+:HL["/_next/static/chunks/1_olv7kjqlise.css","style"]
+2:T117f,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://visience.ro/digitalizare-imm-centru/#webpage","url":"https://visience.ro/digitalizare-imm-centru/","name":"Site, magazin online și CRM prin apelul de digitalizare din Centru","description":"Apelul 2.2 pentru IMM-urile din Alba, Brașov, Covasna, Harghita, Mureș și Sibiu, deschis până la 2 februarie 2027. Oferta pentru site, magazin online și CRM, în 24 de ore.","inLanguage":"ro-RO","dateModified":"2026-12-30","isPartOf":{"@id":"https://visience.ro/#website"},"about":{"@id":"https://visience.ro/digitalizare-imm-centru/#service"}},{"@type":"Service","@id":"https://visience.ro/digitalizare-imm-centru/#service","name":"Site, magazin online și CRM prin apelul de digitalizare din Centru","serviceType":"Site, magazin online și software pentru proiecte cu finanțare","description":"Apelul 2.2 pentru IMM-urile din Alba, Brașov, Covasna, Harghita, Mureș și Sibiu, deschis până la 2 februarie 2027. Oferta pentru site, magazin online și CRM, în 24 de ore.","url":"https://visience.ro/digitalizare-imm-centru/","provider":{"@id":"https://visience.ro/#organization"},"areaServed":"Alba, Brașov, Covasna, Harghita, Mureș, Sibiu","hasOfferCatalog":{"@type":"OfferCatalog","name":"Prețuri: Digitalizare IMM Centru","itemListElement":[{"@type":"Offer","name":"Site de prezentare","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Site de prezentare"},"priceSpecification":{"@type":"PriceSpecification","minPrice":"750","maxPrice":"2500","priceCurrency":"EUR"}},{"@type":"Offer","name":"Magazin online","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Magazin online"},"priceSpecification":{"@type":"PriceSpecification","minPrice":"1000","maxPrice":"3500","priceCurrency":"EUR"}},{"@type":"Offer","name":"CRM sau altă aplicație la comandă","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"CRM sau altă aplicație la comandă"},"priceSpecification":{"@type":"UnitPriceSpecification","price":"60","priceCurrency":"EUR","unitCode":"HUR"}},{"@type":"Offer","name":"Domeniu și găzduire","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Domeniu și găzduire"},"priceSpecification":{"@type":"UnitPriceSpecification","price":"100","priceCurrency":"EUR","unitCode":"ANN"}}]}},{"@type":"FAQPage","@id":"https://visience.ro/digitalizare-imm-centru/#faq","mainEntity":[{"@type":"Question","name":"Este site-ul eligibil la apelul de digitalizare din Regiunea Centru?","acceptedAnswer":{"@type":"Answer","text":"Da. Ghidul Acțiunii 2.2, Apelul 2, numește la active necorporale website-urile de prezentare și promovare, magazinele și soluțiile de e-commerce, alături de CRM, ERP și alte aplicații cumpărate sau făcute la comandă."}},{"@type":"Question","name":"Până când se depun proiectele?","acceptedAnswer":{"@type":"Answer","text":"Până la 2 februarie 2027, ora 12:00, prin MySMIS2021. Verifică pagina apelului înainte să depui, pentru că termenul se poate schimba prin corrigendum."}},{"@type":"Question","name":"Câte oferte de preț îmi trebuie?","acceptedAnswer":{"@type":"Answer","text":"Ghidul spune că documentele care justifică prețurile pot fi trei oferte de preț și prețuri unitare din surse verificabile. Oferta noastră are fiecare serviciu pe rândul lui, ca să poată fi comparată."}},{"@type":"Question","name":"Poate consultantul meu să facă și site-ul?","acceptedAnswer":{"@type":"Answer","text":"Nu, dacă el scrie planul de digitalizare. Ghidul nu îi permite să furnizeze soluția IT și nici auditul de maturitate digitală în același proiect."}},{"@type":"Question","name":"Prețul include TVA?","acceptedAnswer":{"@type":"Answer","text":"Visience nu e plătitoare de TVA. Totalul din ofertă e suma de pe factură, fără TVA adăugat."}},{"@type":"Question","name":"Scrieți și cererea de finanțare?","acceptedAnswer":{"@type":"Answer","text":"Nu. Proiectul îl scrie consultantul tău, iar noi îi trimitem oferta și specificațiile tehnice. După ce semnezi contractul de finanțare, facem partea digitală."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Fonduri europene","item":"https://visience.ro/site-fonduri-europene/"},{"@type":"ListItem","position":3,"name":"Digitalizare IMM Centru","item":"https://visience.ro/digitalizare-imm-centru/"}]}]}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4","$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"4rICi3dlbMcUyo6Ken6RN"}
+7:T374b,<main id="main">
+
+<section class="csi-hero" aria-labelledby="csi-h1">
+  <div class="line-bg" aria-hidden="true">
+    <svg width="100%" height="100%" preserveAspectRatio="none">
+      <line x1="0" y1="22%" x2="100%" y2="64%"/>
+      <line x1="0" y1="58%" x2="100%" y2="18%"/>
+      <line x1="24%" y1="0" x2="78%" y2="100%"/>
+      <line x1="66%" y1="0" x2="14%" y2="100%"/>
+    </svg>
+  </div>
+  <div class="wrap">
+    <nav class="csi-breadcrumbs" aria-label="Breadcrumbs">
+      <a href="/">Acasă</a><span class="sep">/</span>
+      <a href="/site-fonduri-europene/">Fonduri europene</a><span class="sep">/</span>
+      <span>Digitalizare IMM Centru</span>
+    </nav>
+
+    <h1 class="csi-hero__h1" id="csi-h1">
+      Site, magazin online și CRM<br>
+      <span class="acc">prin apelul de digitalizare din Centru</span>
+    </h1>
+
+    <p class="csi-hero__lead">Firmele din Alba, Brașov, Covasna, Harghita, Mureș și Sibiu pot depune proiecte de digitalizare până la 2 februarie 2027, ora 12:00. Ghidul numește site-ul, magazinul online și aplicațiile făcute la comandă printre cheltuielile eligibile. Îți trimitem gratuit, în 24 de ore, oferta defalcată și specificațiile tehnice pentru dosar.</p>
+
+    <div class="csi-hero__acts">
+      <a href="#oferta-dosar" class="btn btn-solid">Cere oferta gratuită</a>
+      <a href="#conditii" class="btn btn-ghost" style="border-color:rgba(255,255,255,.25);color:#fff">Vezi condițiile</a>
+    </div>
+
+    <div class="csi-hero__stats">
+      <div class="csi-hero__stat"><span class="n">2 feb.</span><span class="l">termenul de depunere, ora 12:00</span></div>
+      <div class="csi-hero__stat"><span class="n">200k</span><span class="l">euro, finanțarea maximă</span></div>
+      <div class="csi-hero__stat"><span class="n">90%</span><span class="l">din valoarea eligibilă</span></div>
+      <div class="csi-hero__stat"><span class="n">24 h</span><span class="l">oferta pentru dosar</span></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="conditii">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Condițiile apelului <span class="acc">pe scurt</span></h2>
+      <p class="body-lg" style="margin-top:14px">Apelul se numește „Întreprinderi digitale pentru o economie avansată”, este Acțiunea 2.2, Apelul 2, din Programul Regiunea Centru 2021–2027.</p>
+      <span class="fe-upd">Verificat la 30 decembrie 2026</span>
+    </div>
+    <div class="csi-tbl csi-tbl--stack csi-tbl--text rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Condiția</th><th>Ce prevede</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Cine poate depune</td><td>Societăți comerciale: microîntreprinderi, întreprinderi mici și mijlocii. Codurile CAEN excluse sunt în anexa ghidului.</td></tr>
+          <tr><td>Vechimea firmei</td><td>Pentru un proiect depus în 2027, firma trebuie să fie înființată cel târziu la 5 ianuarie 2026.</td></tr>
+          <tr><td>Profitul</td><td>Firma trebuie să aibă profit net sau profit din exploatare în anul fiscal dinaintea depunerii.</td></tr>
+          <tr><td>Finanțarea</td><td>Între 15.000 și 200.000 de euro, cel mult 90% din valoarea eligibilă. Firma pune minimum 10%.</td></tr>
+          <tr><td>Bugetul apelului</td><td>14.113.032 de euro. Apelul este competitiv, deci proiectele se punctează.</td></tr>
+          <tr><td>Depunerea</td><td>2 decembrie 2026, ora 12:00 – 2 februarie 2027, ora 12:00, prin MySMIS2021.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Sursa: <a href="https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/" target="_blank" rel="noopener">Pagina oficială a apelului, ADR Centru</a>. Citește varianta în vigoare înainte să depui sau să cumperi.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream2">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Ce putem face noi <span class="acc">din lista ghidului</span></h2>
+    </div>
+    <div class="csi-tbl csi-tbl--stack rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Serviciu</th><th>Preț</th><th>Detalii</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Site de prezentare</td><td>750€ – 2.500€</td><td>Ghidul scrie „website-uri de prezentare și promovare”, la software personalizat pentru prezența online.</td></tr>
+          <tr><td>Magazin online</td><td>1.000€ – 3.500€</td><td>Ghidul scrie „magazine, soluții de e-commerce”. Magazinul are plată cu cardul, transport și paginile legale.</td></tr>
+          <tr><td>CRM sau altă aplicație la comandă</td><td>60€ / oră</td><td>Ghidul acceptă software dezvoltat la comandă. Prețul final îl scriem în ofertă, după lista de funcții.</td></tr>
+          <tr><td>Domeniu și găzduire</td><td>100€ / an</td><td>Abonamentele de tip cloud se decontează numai pe perioada implementării. După aceea le plătește firma.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Nu am găsit în ghid campaniile Google și Meta printre cheltuielile eligibile. Dacă le vrei, le trecem într-o ofertă separată, plătită din banii firmei.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Firma trebuie să bifeze <span class="acc">7 din 12 criterii digitale</span></h2>
+      <p class="body-lg" style="margin-top:14px">Ghidul cere ca, cel târziu la un an după finalizarea proiectului, firma să îndeplinească minimum 7 din 12 criterii. Un site singur nu ajunge, dar poate acoperi trei dintre ele.</p>
+    </div>
+    <div class="csi-grid csi-grid--3 rv rv-d1">
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-globe"></i></div>
+        <h3>Trei criterii țin de site</h3>
+        <p>Firma are un site, site-ul descrie serviciile sau are liste de preț și are legături către paginile firmei de pe rețelele sociale.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-cart-shopping"></i></div>
+        <h3>Două criterii țin de vânzarea online</h3>
+        <p>Cel puțin 1% din cifra de afaceri vine din comerț electronic, iar peste 10% din vânzările online merg către persoane fizice. Magazinul le face posibile, vânzările le confirmă.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-laptop"></i></div>
+        <h3>Celelalte țin de firmă</h3>
+        <p>Computere pentru angajați, specialist IT, internet de cel puțin 30 Mb/s, telefoane cu internet, servicii cloud, facturi electronice și publicitate plătită pe internet.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream" id="oferta">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Exemplu de ofertă <span class="acc">rând cu rând</span></h2>
+      <p class="body-lg" style="margin-top:14px">Site de firmă cu legături către rețelele sociale și cu măsurarea vizitelor, pentru un proiect cu implementare de un an. Pe ofertă trecem și sumele în lei, la cursul BNR din ziua ofertei.</p>
+    </div>
+    <div class="csi-tbl csi-tbl--stack rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Serviciu</th><th>Preț</th><th>Ce conține</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Website Standard</td><td>1.200€</td><td>Site de prezentare cu 10 pagini pe orașe, 10 articole și SEO complet.</td></tr>
+          <tr><td>Pagina proiectului</td><td>inclusă</td><td>Descrierea proiectului, sprijinul primit și emblema Uniunii Europene.</td></tr>
+          <tr><td>Domeniu .ro, un an</td><td>15€</td><td>Înregistrat pe numele firmei tale.</td></tr>
+          <tr><td>Găzduire, un an</td><td>85€</td><td>Pe perioada implementării.</td></tr>
+          <tr><td>Google Analytics 4 și Search Console</td><td>100€</td><td>Câți oameni intră pe site și din ce căutări.</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td>Total</td><td>1.400€</td><td>Visience nu e plătitoare de TVA, deci aceasta e suma de pe factură.</td></tr>
+        </tfoot>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Vezi și <a href="/oferta-site-fonduri-europene/">modelul complet de ofertă și specificațiile tehnice</a>.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="oferta-dosar" aria-labelledby="pf-h">
+  <div class="wrap">
+    <div class="pf rv">
+      <div class="pf__txt">
+        <h2 class="dd dd-md" id="pf-h">Depui până la 2 februarie? <span class="acc">Cere oferta gratuită pentru dosar.</span></h2>
+        <p>Scrie ce ai trecut sau ce vrei să treci în proiect și lasă un număr de telefon. Îți trimit în 24 de ore oferta defalcată, în euro și în lei, cu specificațiile tehnice.</p>
+        <p class="pf__cine">Roman Vlad, Visience</p>
+      </div>
+      <form class="wpcf7-form pf__form" action="/contact.php" method="post" aria-label="Cere oferta pentru proiectul tău" novalidate>
+        <input type="hidden" name="pagina" value="digitalizare-imm-centru">
+        <p style="position:absolute;left:-9999px" aria-hidden="true"><label>Nu completa acest câmp: <input type="text" name="adresa-web" tabindex="-1" autocomplete="off"></label></p>
+        <label class="pf__l">Ce trebuie să conțină oferta?
+          <textarea name="text-477" rows="3" maxlength="1500" placeholder="De exemplu: firmă din Brașov, site cu 8 servicii și un CRM pentru 5 oameni"></textarea>
+        </label>
+        <label class="pf__l">Telefon sau WhatsApp
+          <input type="tel" name="tel-626" autocomplete="tel" maxlength="40" required>
+        </label>
+        <button class="btn btn-solid" type="submit">Trimite-mi oferta</button>
+        <p class="pf__nota">Folosim numărul doar ca să îți răspundem. <a href="/politica-de-confidentialitate/">Politica de confidențialitate</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream2">
+  <div class="wrap">
+    <div class="csi-head center rv">
+      <h2 class="dd dd-lg">Întrebări <span class="acc">frecvente</span></h2>
+    </div>
+    <div class="csi-faq rv">
+      <details>
+        <summary>Este site-ul eligibil la apelul de digitalizare din Regiunea Centru?</summary>
+        <p>Da. Ghidul Acțiunii 2.2, Apelul 2, numește la active necorporale website-urile de prezentare și promovare, magazinele și soluțiile de e-commerce, alături de CRM, ERP și alte aplicații cumpărate sau făcute la comandă.</p>
+      </details>
+      <details>
+        <summary>Până când se depun proiectele?</summary>
+        <p>Până la 2 februarie 2027, ora 12:00, prin MySMIS2021. Verifică pagina apelului înainte să depui, pentru că termenul se poate schimba prin corrigendum.</p>
+      </details>
+      <details>
+        <summary>Câte oferte de preț îmi trebuie?</summary>
+        <p>Ghidul spune că documentele care justifică prețurile pot fi trei oferte de preț și prețuri unitare din surse verificabile. Oferta noastră are fiecare serviciu pe rândul lui, ca să poată fi comparată.</p>
+      </details>
+      <details>
+        <summary>Poate consultantul meu să facă și site-ul?</summary>
+        <p>Nu, dacă el scrie planul de digitalizare. Ghidul nu îi permite să furnizeze soluția IT și nici auditul de maturitate digitală în același proiect.</p>
+      </details>
+      <details>
+        <summary>Prețul include TVA?</summary>
+        <p>Visience nu e plătitoare de TVA. Totalul din ofertă e suma de pe factură, fără TVA adăugat.</p>
+      </details>
+      <details>
+        <summary>Scrieți și cererea de finanțare?</summary>
+        <p>Nu. Proiectul îl scrie consultantul tău, iar noi îi trimitem oferta și specificațiile tehnice. După ce semnezi contractul de finanțare, facem partea digitală.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<section class="rel-strip" aria-label="Alte programe și prețuri">
+  <div class="wrap rel-strip__in">
+    <div class="rel-trans">
+      <span class="rel-trans__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Fără prețuri ascunse</span>
+      <h2>Vezi exact cât plătești.</h2>
+      <p>Toate prețurile noastre sunt publice, serviciu cu serviciu. Sunt aceleași cifre pe care le trecem în oferta pentru dosar.</p>
+      <a href="/preturi/" class="rel-trans__link">Vezi toate prețurile <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="rel-links">
+      <div class="rel-links__title">Alte programe</div>
+      <div class="rel-links__grid">
+        <a href="/site-fonduri-europene/" class="rel-link"><span class="rel-link__name">Site pentru fonduri europene <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/oferta-site-fonduri-europene/" class="rel-link"><span class="rel-link__name">Model de ofertă și specificații tehnice <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-start-up-nation/" class="rel-link"><span class="rel-link__name">Site și magazin pentru Start-Up Nation <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-sud-est/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Sud-Est <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-bucuresti-ilfov/" class="rel-link"><span class="rel-link__name">Digitalizare IMM București-Ilfov <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-sme-eco-tech/" class="rel-link"><span class="rel-link__name">SME Eco-Tech <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-femeia-antreprenor/" class="rel-link"><span class="rel-link__name">Femeia Antreprenor <span class="arr" aria-hidden="true">↗</span></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+3:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$7"}}]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ax81x8v0hmw7.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1_olv7kjqlise.css","precedence":"next"}]
+6:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
+a:null

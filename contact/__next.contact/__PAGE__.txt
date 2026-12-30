@@ -1,7 +1,8 @@
 1:"$Sreact.fragment"
-4:I[97367,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
-5:"$Sreact.suspense"
-2:T5bb7,<style>
+5:I[97367,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+:HL["/_next/static/chunks/1_olv7kjqlise.css","style"]
+2:T5acf,<style>
 .ct-head {
   position: relative;
   padding: calc(var(--nav-h) + 42px) 0 30px;
@@ -414,6 +415,14 @@
       <div class="ct-info rv rv-d1">
         <h2 class="ct-info__eyebrow">Ne găsești și direct</h2>
 
+        <div class="om">
+          <img class="om__poza" src="/roman-vlad.webp" alt="Roman Vlad, fondatorul Visience" width="320" height="320" loading="lazy" decoding="async">
+          <div>
+            <div class="om__nume">Roman Vlad</div>
+            <p class="om__txt">Fondatorul Visience. Eu îți răspund la telefon și la mesaje.</p>
+          </div>
+        </div>
+
         <div class="ct-channels">
 
           <a href="https://wa.me/40771486499" target="_blank" rel="noopener" class="ct-channel">
@@ -609,6 +618,7 @@
 </section>
 
 </main>
-0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"ContactPage\",\"name\":\"Contact Visience\",\"url\":\"https://visience.ro/contact\",\"mainEntity\":{\"@type\":\"Organization\",\"name\":\"Visience Creative Experience\",\"telephone\":\"+40771486499\",\"email\":\"contact@visience.ro\",\"url\":\"https://visience.ro/\"}}"}}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]],null,"$L3"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"JTiDTzS8NSEPpkmKWoji0"}
-3:["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]
-6:null
+0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"ContactPage\",\"name\":\"Contact Visience\",\"url\":\"https://visience.ro/contact\",\"mainEntity\":{\"@type\":\"Organization\",\"name\":\"Visience Creative Experience\",\"telephone\":\"+40771486499\",\"email\":\"contact@visience.ro\",\"url\":\"https://visience.ro/\"}}"}}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]],["$L3"],"$L4"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"4rICi3dlbMcUyo6Ken6RN"}
+3:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1_olv7kjqlise.css","precedence":"next"}]
+4:["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]
+7:null
