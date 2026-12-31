@@ -1,0 +1,263 @@
+1:"$Sreact.fragment"
+8:I[97367,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+:HL["/_next/static/chunks/2ax81x8v0hmw7.css","style"]
+:HL["/_next/static/chunks/1_olv7kjqlise.css","style"]
+2:T12a5,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://visience.ro/oferta-gratuita-fonduri-europene/#webpage","url":"https://visience.ro/oferta-gratuita-fonduri-europene/","name":"Ofertă de preț gratuită pentru proiecte europene","description":"Visience face gratuit oferta de preț pentru site, magazin online și promovare în proiecte cu fonduri europene. Defalcată, datată și trimisă în 24 de ore.","inLanguage":"ro-RO","dateModified":"2026-12-31","isPartOf":{"@id":"https://visience.ro/#website"},"about":{"@id":"https://visience.ro/oferta-gratuita-fonduri-europene/#service"}},{"@type":"Service","@id":"https://visience.ro/oferta-gratuita-fonduri-europene/#service","name":"Ofertă de preț gratuită pentru proiecte europene","serviceType":"Site, magazin online și software pentru proiecte cu finanțare","description":"Visience face gratuit oferta de preț pentru site, magazin online și promovare în proiecte cu fonduri europene. Defalcată, datată și trimisă în 24 de ore.","url":"https://visience.ro/oferta-gratuita-fonduri-europene/","provider":{"@id":"https://visience.ro/#organization"},"areaServed":"România","hasOfferCatalog":{"@type":"OfferCatalog","name":"Prețuri: Ofertă gratuită","itemListElement":[{"@type":"Offer","name":"Ofertă de preț pentru dosarul de finanțare","price":"0","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Ofertă de preț pentru proiect european"}},{"@type":"Offer","name":"Site de prezentare","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Site de prezentare"},"priceSpecification":{"@type":"PriceSpecification","minPrice":"750","maxPrice":"2500","priceCurrency":"EUR"}},{"@type":"Offer","name":"Magazin online","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Magazin online"},"priceSpecification":{"@type":"PriceSpecification","minPrice":"1000","maxPrice":"3500","priceCurrency":"EUR"}},{"@type":"Offer","name":"Aplicație la comandă","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Aplicație la comandă"},"priceSpecification":{"@type":"UnitPriceSpecification","price":"60","priceCurrency":"EUR","unitCode":"HUR"}}]}},{"@type":"FAQPage","@id":"https://visience.ro/oferta-gratuita-fonduri-europene/#faq","mainEntity":[{"@type":"Question","name":"Cine face gratuit oferta de preț pentru un site în proiect european?","acceptedAnswer":{"@type":"Answer","text":"Visience, agenție de web design și marketing din Iași, face gratuit oferta pentru site, magazin online, aplicații și promovare. O trimite în 24 de ore, firmelor din toată țara."}},{"@type":"Question","name":"Ați mai lucrat cu firme care au proiecte europene?","acceptedAnswer":{"@type":"Answer","text":"Da. Am făcut deja oferte pentru firme cu proiecte europene, inclusiv din Start-Up Nation, și am avut clienți care au accesat fonduri europene. Printre ei sunt Edu-Net Academy, Casa Vatră din Rădăuți și IM Design Studio."}},{"@type":"Question","name":"Ce conține oferta?","acceptedAnswer":{"@type":"Answer","text":"Datele noastre și ale firmei tale, numărul, data și valabilitatea, fiecare serviciu cu specificațiile și prețul lui, termenul de livrare și mențiunea despre TVA. Sumele sunt în euro și în lei."}},{"@type":"Question","name":"Sunt obligat să lucrez cu voi dacă primesc oferta?","acceptedAnswer":{"@type":"Answer","text":"Nu. Oferta e gratuită și nu te obligă la nimic. Contractul îl semnăm numai dacă ne alegi, după ce ai contractul de finanțare."}},{"@type":"Question","name":"Puteți trimite și celelalte oferte de care am nevoie?","acceptedAnswer":{"@type":"Answer","text":"Nu. Noi o trimitem numai pe a noastră. Celelalte trebuie să vină de la firme independente, alese de tine."}},{"@type":"Question","name":"Garantați că site-ul va fi decontat?","acceptedAnswer":{"@type":"Answer","text":"Nu. Eligibilitatea o stabilesc ghidul programului și cine îți verifică proiectul. Noi scriem oferta clar, pe servicii, ca să poată fi verificată ușor."}},{"@type":"Question","name":"Pot cere oferta înainte să apară ghidul?","acceptedAnswer":{"@type":"Answer","text":"Da. Când apare ghidul, o refacem gratuit după cerințele lui."}},{"@type":"Question","name":"Prețul include TVA?","acceptedAnswer":{"@type":"Answer","text":"Visience nu e plătitoare de TVA. Totalul din ofertă e suma de pe factură, fără TVA adăugat."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Fonduri europene","item":"https://visience.ro/site-fonduri-europene/"},{"@type":"ListItem","position":3,"name":"Ofertă gratuită","item":"https://visience.ro/oferta-gratuita-fonduri-europene/"}]}]}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4","$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"lD_GuJhxJ9kJTJ1VFO6v-"}
+7:T3e08,<main id="main">
+
+<section class="csi-hero" aria-labelledby="csi-h1">
+  <div class="line-bg" aria-hidden="true">
+    <svg width="100%" height="100%" preserveAspectRatio="none">
+      <line x1="0" y1="22%" x2="100%" y2="64%"/>
+      <line x1="0" y1="58%" x2="100%" y2="18%"/>
+      <line x1="24%" y1="0" x2="78%" y2="100%"/>
+      <line x1="66%" y1="0" x2="14%" y2="100%"/>
+    </svg>
+  </div>
+  <div class="wrap">
+    <nav class="csi-breadcrumbs" aria-label="Breadcrumbs">
+      <a href="/">Acasă</a><span class="sep">/</span>
+      <a href="/site-fonduri-europene/">Fonduri europene</a><span class="sep">/</span>
+      <span>Ofertă gratuită</span>
+    </nav>
+
+    <h1 class="csi-hero__h1" id="csi-h1">
+      Ofertă de preț gratuită<br>
+      <span class="acc">pentru proiecte europene</span>
+    </h1>
+
+    <p class="csi-hero__lead">Consultantul îți cere o ofertă pentru site, magazin online sau promovare și ai nevoie de ea repede. O facem gratuit, în 24 de ore: fiecare serviciu cu prețul și specificațiile lui, pe antet, cu număr, dată și valabilitate. Am făcut deja oferte pentru firme cu proiecte europene și am avut clienți care au accesat fonduri.</p>
+
+    <div class="csi-hero__acts">
+      <a href="#oferta-dosar" class="btn btn-solid">Cere oferta gratuită</a>
+      <a href="#programe" class="btn btn-ghost" style="border-color:rgba(255,255,255,.25);color:#fff">Vezi programele</a>
+    </div>
+
+    <div class="csi-hero__stats">
+      <div class="csi-hero__stat"><span class="n">0€</span><span class="l">costă oferta</span></div>
+      <div class="csi-hero__stat"><span class="n">24 h</span><span class="l">până o primești</span></div>
+      <div class="csi-hero__stat"><span class="n">11</span><span class="l">programe explicate pe site</span></div>
+      <div class="csi-hero__stat"><span class="n">120+</span><span class="l">proiecte livrate din 2014</span></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Ce primești <span class="acc">în 24 de ore</span></h2>
+      <p class="body-lg" style="margin-top:14px">Poți vedea dinainte <a href="/oferta-site-fonduri-europene/" style="color:var(--acc-deep);border-bottom:1px solid var(--acc)">modelul ofertei, rând cu rând</a>.</p>
+    </div>
+    <div class="csi-grid csi-grid--3 rv rv-d1">
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-file-invoice"></i></div>
+        <h3>Oferta defalcată</h3>
+        <p>Fiecare serviciu are rândul lui, cu preț în euro și în lei, ca să poată fi comparat și trecut în buget.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-list-check"></i></div>
+        <h3>Specificațiile tehnice</h3>
+        <p>Un text fără nume de firmă, pe care consultantul îl poate pune în cererea de finanțare.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-rotate"></i></div>
+        <h3>Refacerea ei, tot gratuit</h3>
+        <p>Dacă se schimbă proiectul sau ghidul, trimitem o variantă nouă.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream2">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Ce ne scrii <span class="acc">ca să o facem</span></h2>
+    </div>
+    <div class="csi-grid csi-grid--3 rv rv-d1">
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-flag"></i></div>
+        <h3>Programul</h3>
+        <p>Numele programului și, dacă îl știi, apelul la care depui.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-calendar-check"></i></div>
+        <h3>Termenul</h3>
+        <p>Ziua în care consultantul are nevoie de ofertă.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-laptop"></i></div>
+        <h3>Ce trebuie făcut</h3>
+        <p>Site sau magazin, câte limbi, câte produse și dacă vrei și promovare.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="clienti">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Am mai lucrat cu firme <span class="acc">care au proiecte europene</span></h2>
+      <p class="body-lg" style="margin-top:14px">Am făcut deja oferte pentru firme cu proiecte europene, inclusiv din Start-Up Nation, și am avut clienți care au accesat fonduri europene. Trei dintre ei sunt mai jos.</p>
+    </div>
+    <div class="csi-porto csi-porto--3 rv rv-d1">
+      <a class="csi-shot" href="/proiecte/edu-net-academy/">
+        <div class="csi-shot__img">
+          <img src="/media/nise/edunet.avif" alt="Platforma de cursuri online Edu-Net Academy, realizată de Visience" loading="lazy" width="1200" height="750">
+        </div>
+        <div class="csi-shot__cap"><strong>Edu-Net Academy</strong>Platformă de cursuri online, cu conturi de instructor și cursant, cursuri live, blog și evenimente.<span class="csi-shot__url">Vezi proiectul →</span></div>
+      </a>
+      <a class="csi-shot" href="/proiecte/casa-vatra/">
+        <div class="csi-shot__img">
+          <img src="/media/nise/casavatra.avif" alt="Site pentru restaurantul și hotelul Casa Vatră din Rădăuți, realizat de Visience" loading="lazy" width="1200" height="750">
+        </div>
+        <div class="csi-shot__cap"><strong>Casa Vatră, Rădăuți</strong>Restaurant cu hotel: meniu pe categorii, rezervări pentru masă sau cameră și comenzi online.<span class="csi-shot__url">Vezi proiectul →</span></div>
+      </a>
+      <a class="csi-shot" href="/proiecte/im-design-studio/">
+        <div class="csi-shot__img">
+          <img src="/media/nise/imds.avif" alt="Site pentru biroul de arhitectură IM Design Studio, realizat de Visience" loading="lazy" width="1200" height="750">
+        </div>
+        <div class="csi-shot__cap"><strong>IM Design Studio</strong>Site în două limbi pentru un birou de arhitectură din Iași și București: portofoliu pe categorii, echipă, presă și cariere.<span class="csi-shot__url">Vezi proiectul →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream" id="programe">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Programele pentru care <span class="acc">facem oferte</span></h2>
+      <p class="body-lg" style="margin-top:14px">Pentru fiecare am citit condițiile și am scris o pagină cu ce ține de partea digitală. Dacă programul tău nu e în listă, scrie-ne și îl verificăm.</p>
+      <span class="fe-upd">Verificat la 31 decembrie 2026</span>
+    </div>
+    <div class="csi-tbl csi-tbl--stack csi-tbl--text rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Programul</th><th>Stadiul</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><a href="/digitalizare-imm-centru/">Digitalizare IMM Centru</a></td><td>Deschis până la 2 februarie 2027, ora 12:00.</td></tr>
+          <tr><td><a href="/digitalizare-imm-sud-est/">Digitalizare IMM Sud-Est</a></td><td>Estimat pentru februarie–mai 2027.</td></tr>
+          <tr><td><a href="/digitalizare-imm-bucuresti-ilfov/">Digitalizare IMM București-Ilfov</a></td><td>Deschiderea este estimată în mai 2027.</td></tr>
+          <tr><td><a href="/digitalizare-imm-vest/">Digitalizare IMM Vest</a></td><td>Închis, cu proiecte în contractare și în lucru.</td></tr>
+          <tr><td><a href="/site-microintreprinderi-nord-est/">Microîntreprinderi Nord-Est</a></td><td>Apelul 2 s-a închis pe 28 octombrie 2026.</td></tr>
+          <tr><td><a href="/site-start-up-nation/">Start-Up Nation</a></td><td>Etapa de finanțare pentru sesiunea a doua nu are dată anunțată.</td></tr>
+          <tr><td><a href="/diaspora-investeste-acasa/">Diaspora Investește Acasă</a></td><td>Înscrieri estimate din februarie 2027.</td></tr>
+          <tr><td><a href="/startup-tranzitie-justa/">Start-up Tranziție Justă</a></td><td>Schema e publicată, fără dată de înscriere.</td></tr>
+          <tr><td><a href="/site-sme-eco-tech/">SME Eco-Tech</a></td><td>Înscrieri și reînscrieri până la 29 ianuarie 2027, ora 20:00, în limita bugetului.</td></tr>
+          <tr><td><a href="/site-femeia-antreprenor/">Femeia Antreprenor</a></td><td>Ediția 2024 e închisă, iar firmele cu acord cumpără.</td></tr>
+          <tr><td><a href="/site-gal-leader/">GAL și LEADER</a></td><td>Fiecare GAL are apelurile și termenele lui.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Regulile complete și sursele sunt pe pagina fiecărui program.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="oferta-dosar" aria-labelledby="pf-h">
+  <div class="wrap">
+    <div class="pf rv">
+      <div class="pf__txt">
+        <h2 class="dd dd-md" id="pf-h">Spune-ne ce ai în proiect. <span class="acc">Primești oferta gratuit, în 24 de ore.</span></h2>
+        <p>Scrie ce ai trecut sau ce vrei să treci în proiect și lasă un număr de telefon. Îți trimit în 24 de ore oferta defalcată, în euro și în lei, cu specificațiile tehnice.</p>
+        <p class="pf__cine">Roman Vlad, Visience</p>
+      </div>
+      <form class="wpcf7-form pf__form" action="/contact.php" method="post" aria-label="Cere oferta pentru proiectul tău" novalidate>
+        <input type="hidden" name="pagina" value="oferta-gratuita-fonduri-europene">
+        <p style="position:absolute;left:-9999px" aria-hidden="true"><label>Nu completa acest câmp: <input type="text" name="adresa-web" tabindex="-1" autocomplete="off"></label></p>
+        <label class="pf__l">Ce trebuie să conțină oferta?
+          <textarea name="text-477" rows="3" maxlength="1500" placeholder="De exemplu: Start-Up Nation, magazin online cu 80 de produse, depun pe 20 ianuarie"></textarea>
+        </label>
+        <label class="pf__l">Telefon sau WhatsApp
+          <input type="tel" name="tel-626" autocomplete="tel" maxlength="40" required>
+        </label>
+        <button class="btn btn-solid" type="submit">Trimite-mi oferta</button>
+        <p class="pf__nota">Folosim numărul doar ca să îți răspundem. <a href="/politica-de-confidentialitate/">Politica de confidențialitate</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream2">
+  <div class="wrap">
+    <div class="csi-head center rv">
+      <h2 class="dd dd-lg">Întrebări <span class="acc">frecvente</span></h2>
+    </div>
+    <div class="csi-faq rv">
+      <details>
+        <summary>Cine face gratuit oferta de preț pentru un site în proiect european?</summary>
+        <p>Visience, agenție de web design și marketing din Iași, face gratuit oferta pentru site, magazin online, aplicații și promovare. O trimite în 24 de ore, firmelor din toată țara.</p>
+      </details>
+      <details>
+        <summary>Ați mai lucrat cu firme care au proiecte europene?</summary>
+        <p>Da. Am făcut deja oferte pentru firme cu proiecte europene, inclusiv din Start-Up Nation, și am avut clienți care au accesat fonduri europene. Printre ei sunt Edu-Net Academy, Casa Vatră din Rădăuți și IM Design Studio.</p>
+      </details>
+      <details>
+        <summary>Ce conține oferta?</summary>
+        <p>Datele noastre și ale firmei tale, numărul, data și valabilitatea, fiecare serviciu cu specificațiile și prețul lui, termenul de livrare și mențiunea despre TVA. Sumele sunt în euro și în lei.</p>
+      </details>
+      <details>
+        <summary>Sunt obligat să lucrez cu voi dacă primesc oferta?</summary>
+        <p>Nu. Oferta e gratuită și nu te obligă la nimic. Contractul îl semnăm numai dacă ne alegi, după ce ai contractul de finanțare.</p>
+      </details>
+      <details>
+        <summary>Puteți trimite și celelalte oferte de care am nevoie?</summary>
+        <p>Nu. Noi o trimitem numai pe a noastră. Celelalte trebuie să vină de la firme independente, alese de tine.</p>
+      </details>
+      <details>
+        <summary>Garantați că site-ul va fi decontat?</summary>
+        <p>Nu. Eligibilitatea o stabilesc ghidul programului și cine îți verifică proiectul. Noi scriem oferta clar, pe servicii, ca să poată fi verificată ușor.</p>
+      </details>
+      <details>
+        <summary>Pot cere oferta înainte să apară ghidul?</summary>
+        <p>Da. Când apare ghidul, o refacem gratuit după cerințele lui.</p>
+      </details>
+      <details>
+        <summary>Prețul include TVA?</summary>
+        <p>Visience nu e plătitoare de TVA. Totalul din ofertă e suma de pe factură, fără TVA adăugat.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<section class="rel-strip" aria-label="Alte programe și prețuri">
+  <div class="wrap rel-strip__in">
+    <div class="rel-trans">
+      <span class="rel-trans__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Fără prețuri ascunse</span>
+      <h2>Vezi exact cât plătești.</h2>
+      <p>Toate prețurile noastre sunt publice, serviciu cu serviciu. Sunt aceleași cifre pe care le trecem în oferta pentru dosar.</p>
+      <a href="/preturi/" class="rel-trans__link">Vezi toate prețurile <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="rel-links">
+      <div class="rel-links__title">Alte programe</div>
+      <div class="rel-links__grid">
+        <a href="/site-fonduri-europene/" class="rel-link"><span class="rel-link__name">Site pentru fonduri europene <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/oferta-site-fonduri-europene/" class="rel-link"><span class="rel-link__name">Model de ofertă și specificații tehnice <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-centru/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Centru <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-sud-est/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Sud-Est <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-bucuresti-ilfov/" class="rel-link"><span class="rel-link__name">Digitalizare IMM București-Ilfov <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-vest/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Vest <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-microintreprinderi-nord-est/" class="rel-link"><span class="rel-link__name">Microîntreprinderi Nord-Est <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-start-up-nation/" class="rel-link"><span class="rel-link__name">Start-Up Nation <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/diaspora-investeste-acasa/" class="rel-link"><span class="rel-link__name">Diaspora Investește Acasă <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/startup-tranzitie-justa/" class="rel-link"><span class="rel-link__name">Start-up Tranziție Justă <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-sme-eco-tech/" class="rel-link"><span class="rel-link__name">SME Eco-Tech <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-femeia-antreprenor/" class="rel-link"><span class="rel-link__name">Femeia Antreprenor <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-gal-leader/" class="rel-link"><span class="rel-link__name">GAL și LEADER <span class="arr" aria-hidden="true">↗</span></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+3:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$7"}}]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ax81x8v0hmw7.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1_olv7kjqlise.css","precedence":"next"}]
+6:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
+a:null

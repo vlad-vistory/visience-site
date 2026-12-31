@@ -1,0 +1,282 @@
+1:"$Sreact.fragment"
+8:I[97367,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+:HL["/_next/static/chunks/2ax81x8v0hmw7.css","style"]
+:HL["/_next/static/chunks/1_olv7kjqlise.css","style"]
+2:T12c2,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://visience.ro/site-microintreprinderi-nord-est/#webpage","url":"https://visience.ro/site-microintreprinderi-nord-est/","name":"Site și promovare pentru microîntreprinderile din Nord-Est","description":"Pentru firmele din Bacău, Botoșani, Iași, Neamț, Suceava și Vaslui cu proiect la apelul 2 pentru microîntreprinderi. Ofertă gratuită pentru site și promovare.","inLanguage":"ro-RO","dateModified":"2026-12-31","isPartOf":{"@id":"https://visience.ro/#website"},"about":{"@id":"https://visience.ro/site-microintreprinderi-nord-est/#service"}},{"@type":"Service","@id":"https://visience.ro/site-microintreprinderi-nord-est/#service","name":"Site și promovare pentru microîntreprinderile din Nord-Est","serviceType":"Site, magazin online și software pentru proiecte cu finanțare","description":"Pentru firmele din Bacău, Botoșani, Iași, Neamț, Suceava și Vaslui cu proiect la apelul 2 pentru microîntreprinderi. Ofertă gratuită pentru site și promovare.","url":"https://visience.ro/site-microintreprinderi-nord-est/","provider":{"@id":"https://visience.ro/#organization"},"areaServed":"Bacău, Botoșani, Iași, Neamț, Suceava, Vaslui","hasOfferCatalog":{"@type":"OfferCatalog","name":"Prețuri: Microîntreprinderi Nord-Est","itemListElement":[{"@type":"Offer","name":"Site de prezentare","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Site de prezentare"},"priceSpecification":{"@type":"PriceSpecification","minPrice":"750","maxPrice":"2500","priceCurrency":"EUR"}},{"@type":"Offer","name":"Magazin online","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Magazin online"},"priceSpecification":{"@type":"PriceSpecification","minPrice":"1000","maxPrice":"3500","priceCurrency":"EUR"}},{"@type":"Offer","name":"Campanii Google sau Meta","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Campanii Google sau Meta"},"priceSpecification":{"@type":"UnitPriceSpecification","price":"200","priceCurrency":"EUR","unitCode":"MON"}},{"@type":"Offer","name":"Profil Google Business","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Profil Google Business"},"priceSpecification":{"@type":"PriceSpecification","price":"300","priceCurrency":"EUR"}}]}},{"@type":"FAQPage","@id":"https://visience.ro/site-microintreprinderi-nord-est/#faq","mainEntity":[{"@type":"Question","name":"Se mai pot depune proiecte la apelul 2?","acceptedAnswer":{"@type":"Answer","text":"Nu. Termenul a fost 28 octombrie 2026, ora 14:00. Pagina e pentru firmele care au depus deja."}},{"@type":"Question","name":"Ați mai lucrat cu firme care au proiecte europene?","acceptedAnswer":{"@type":"Answer","text":"Da. Am făcut deja oferte pentru firme cu proiecte europene, inclusiv din Start-Up Nation, și am avut clienți care au accesat fonduri europene. Printre ei sunt Edu-Net Academy, Casa Vatră din Rădăuți și IM Design Studio."}},{"@type":"Question","name":"Oferta pentru dosar e gratuită?","acceptedAnswer":{"@type":"Answer","text":"Da. O primești în 24 de ore, defalcată pe servicii, și nu te obligă la nimic. Dacă se schimbă ceva în proiect, o refacem tot gratuit."}},{"@type":"Question","name":"Pot face un proiect numai cu site și reclame?","acceptedAnswer":{"@type":"Answer","text":"Nu. Ghidul nu acceptă proiecte care au doar active necorporale, marketing sau digitalizare. Echipamentele sunt obligatorii."}},{"@type":"Question","name":"Se decontează reclamele?","acceptedAnswer":{"@type":"Answer","text":"Ghidul acceptă promovarea vânzărilor și serviciile de social media, la marketing și branding. Contractul arată ce s-a aprobat în proiectul tău."}},{"@type":"Question","name":"Există acum un apel de digitalizare în Nord-Est?","acceptedAnswer":{"@type":"Answer","text":"Apelul de digitalizare pentru IMM-uri s-a închis pe 31 ianuarie 2025. La 31 decembrie 2026 nu am găsit anunțat altul."}},{"@type":"Question","name":"Prețul include TVA?","acceptedAnswer":{"@type":"Answer","text":"Visience nu e plătitoare de TVA. Totalul din ofertă e suma de pe factură, fără TVA adăugat."}},{"@type":"Question","name":"Scrieți și cererea de finanțare?","acceptedAnswer":{"@type":"Answer","text":"Nu. Proiectul îl scrie consultantul tău, iar noi îi trimitem oferta și specificațiile tehnice. După ce semnezi contractul de finanțare, facem partea digitală."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Fonduri europene","item":"https://visience.ro/site-fonduri-europene/"},{"@type":"ListItem","position":3,"name":"Microîntreprinderi Nord-Est","item":"https://visience.ro/site-microintreprinderi-nord-est/"}]}]}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4","$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"lD_GuJhxJ9kJTJ1VFO6v-"}
+7:T4170,<main id="main">
+
+<section class="csi-hero" aria-labelledby="csi-h1">
+  <div class="line-bg" aria-hidden="true">
+    <svg width="100%" height="100%" preserveAspectRatio="none">
+      <line x1="0" y1="22%" x2="100%" y2="64%"/>
+      <line x1="0" y1="58%" x2="100%" y2="18%"/>
+      <line x1="24%" y1="0" x2="78%" y2="100%"/>
+      <line x1="66%" y1="0" x2="14%" y2="100%"/>
+    </svg>
+  </div>
+  <div class="wrap">
+    <nav class="csi-breadcrumbs" aria-label="Breadcrumbs">
+      <a href="/">Acasă</a><span class="sep">/</span>
+      <a href="/site-fonduri-europene/">Fonduri europene</a><span class="sep">/</span>
+      <span>Microîntreprinderi Nord-Est</span>
+    </nav>
+
+    <h1 class="csi-hero__h1" id="csi-h1">
+      Site și promovare<br>
+      <span class="acc">pentru microîntreprinderile din Nord-Est</span>
+    </h1>
+
+    <p class="csi-hero__lead">Apelul 2 pentru microîntreprinderile din Nord-Est s-a închis pe 28 octombrie 2026. Pe lângă echipamente, ghidul acceptă programe informatice, marketing, branding și digitalizarea vânzărilor. Dacă ai depus un proiect, îți trimitem gratuit oferta pentru partea asta. Suntem din Iași, deci ne putem și vedea.</p>
+
+    <div class="csi-hero__acts">
+      <a href="#oferta-dosar" class="btn btn-solid">Cere oferta gratuită</a>
+      <a href="#conditii" class="btn btn-ghost" style="border-color:rgba(255,255,255,.25);color:#fff">Vezi condițiile</a>
+    </div>
+
+    <div class="csi-hero__stats">
+      <div class="csi-hero__stat"><span class="n">20,3 mil.</span><span class="l">euro, bugetul apelului</span></div>
+      <div class="csi-hero__stat"><span class="n">100–300k</span><span class="l">euro, finanțarea pe proiect</span></div>
+      <div class="csi-hero__stat"><span class="n">90%</span><span class="l">finanțare, cel mult</span></div>
+      <div class="csi-hero__stat"><span class="n">24 h</span><span class="l">oferta pentru proiect</span></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="conditii">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Regulile din ghid <span class="acc">care ating partea digitală</span></h2>
+      <p class="body-lg" style="margin-top:14px">Apelul finanțează în primul rând echipamente. Partea digitală și promovarea se adaugă lângă ele.</p>
+      <span class="fe-upd">Verificat la 31 decembrie 2026</span>
+    </div>
+    <div class="csi-tbl csi-tbl--stack csi-tbl--text rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Condiția</th><th>Ce prevede</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Apelul</td><td>Închis pe 28 octombrie 2026, ora 14:00.</td></tr>
+          <tr><td>Finanțarea</td><td>Între 100.000 și 300.000 de euro, cel mult 90% din valoarea eligibilă.</td></tr>
+          <tr><td>Partea obligatorie</td><td>Achiziția de echipamente, utilaje, mobilier sau echipamente informatice care intră la mijloace fixe.</td></tr>
+          <tr><td>Digitalizarea</td><td>Sunt eligibile activitățile de digitalizare pentru valorificarea produselor sau a serviciilor și programele informatice.</td></tr>
+          <tr><td>Promovarea</td><td>Sunt eligibile promovarea vânzărilor, serviciile de social media, strategia și identitatea de brand.</td></tr>
+          <tr><td>Prețurile</td><td>Costurile se justifică prin cel puțin 2 surse diferite, de exemplu oferte, cataloage sau site-uri.</td></tr>
+          <tr><td>După proiect</td><td>Investiția se păstrează 3 ani de la plata finală.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Sursa: <a href="https://regionordest.ro/apel-proiect/p1-investitii-pentru-modernizarea-microintreprinderilor-apel-2/" target="_blank" rel="noopener">Pagina apelului 2, Regio Nord-Est</a>. Citește varianta în vigoare înainte să depui sau să cumperi.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream2">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Ce putem face noi <span class="acc">și cât costă</span></h2>
+    </div>
+    <div class="csi-tbl csi-tbl--stack rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Serviciu</th><th>Preț</th><th>Detalii</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Site de prezentare</td><td>750€ – 2.500€</td><td>Prezintă produsele sau serviciile, inclusiv ce faci cu echipamentele noi.</td></tr>
+          <tr><td>Magazin online</td><td>1.000€ – 3.500€</td><td>Pentru firmele care vor să vândă online ce produc.</td></tr>
+          <tr><td>Campanii Google sau Meta</td><td>200€ / lună</td><td>Pe fiecare platformă, cu raport lunar pentru decont.</td></tr>
+          <tr><td>Profil Google Business</td><td>300€</td><td>Creat sau refăcut, ca firma să apară pe hartă.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Un proiect numai cu site și promovare nu se acceptă. Ele merg împreună cu echipamentele, pe rândurile aprobate în contract.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Ce urmează <span class="acc">dacă ai depus un proiect</span></h2>
+    </div>
+    <div class="csi-grid csi-grid--3 rv rv-d1">
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-hourglass-half"></i></div>
+        <h3>Cât timp e în evaluare</h3>
+        <p>Păstrează ofertele din dosar. Dacă ți se cer clarificări la preț, îți refacem gratuit oferta.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-file-signature"></i></div>
+        <h3>După semnarea contractului</h3>
+        <p>Semnăm și noi contractul, cu denumirile și sumele aprobate în buget.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-folder-open"></i></div>
+        <h3>La decont</h3>
+        <p>Primești factura, procesul-verbal, cesiunea drepturilor de autor și un raport cu capturi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream" id="oferta">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Exemplu de ofertă <span class="acc">rând cu rând</span></h2>
+      <p class="body-lg" style="margin-top:14px">Site și trei luni de campanii pentru o firmă care a cumpărat echipamente noi. Pe ofertă trecem și sumele în lei, la cursul BNR din ziua ofertei.</p>
+    </div>
+    <div class="csi-tbl csi-tbl--stack rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Serviciu</th><th>Preț</th><th>Ce conține</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Website Standard</td><td>1.200€</td><td>Site de prezentare cu 10 pagini pe orașe, 10 articole și SEO complet.</td></tr>
+          <tr><td>Pagina proiectului</td><td>inclusă</td><td>Descrierea proiectului, sprijinul primit și emblema Uniunii Europene.</td></tr>
+          <tr><td>Domeniu și găzduire, 3 ani</td><td>300€</td><td>3 × 100€, pentru perioada în care păstrezi investiția.</td></tr>
+          <tr><td>Configurarea campaniei</td><td>200€</td><td>Contul de reclame pe firma ta și conversiile măsurate.</td></tr>
+          <tr><td>Administrare Google Ads, 3 luni</td><td>600€</td><td>3 × 200€, cu raport lunar. Bugetul de afișare se plătește direct la Google.</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td>Total</td><td>2.300€</td><td>Visience nu e plătitoare de TVA, deci aceasta e suma de pe factură.</td></tr>
+        </tfoot>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Vezi și <a href="/oferta-site-fonduri-europene/">modelul complet de ofertă și specificațiile tehnice</a>.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="clienti">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Am mai lucrat cu firme <span class="acc">care au proiecte europene</span></h2>
+      <p class="body-lg" style="margin-top:14px">Am făcut deja oferte pentru firme cu proiecte europene, inclusiv din Start-Up Nation, și am avut clienți care au accesat fonduri europene. Trei dintre ei sunt mai jos.</p>
+    </div>
+    <div class="csi-porto csi-porto--3 rv rv-d1">
+      <a class="csi-shot" href="/proiecte/edu-net-academy/">
+        <div class="csi-shot__img">
+          <img src="/media/nise/edunet.avif" alt="Platforma de cursuri online Edu-Net Academy, realizată de Visience" loading="lazy" width="1200" height="750">
+        </div>
+        <div class="csi-shot__cap"><strong>Edu-Net Academy</strong>Platformă de cursuri online, cu conturi de instructor și cursant, cursuri live, blog și evenimente.<span class="csi-shot__url">Vezi proiectul →</span></div>
+      </a>
+      <a class="csi-shot" href="/proiecte/casa-vatra/">
+        <div class="csi-shot__img">
+          <img src="/media/nise/casavatra.avif" alt="Site pentru restaurantul și hotelul Casa Vatră din Rădăuți, realizat de Visience" loading="lazy" width="1200" height="750">
+        </div>
+        <div class="csi-shot__cap"><strong>Casa Vatră, Rădăuți</strong>Restaurant cu hotel: meniu pe categorii, rezervări pentru masă sau cameră și comenzi online.<span class="csi-shot__url">Vezi proiectul →</span></div>
+      </a>
+      <a class="csi-shot" href="/proiecte/im-design-studio/">
+        <div class="csi-shot__img">
+          <img src="/media/nise/imds.avif" alt="Site pentru biroul de arhitectură IM Design Studio, realizat de Visience" loading="lazy" width="1200" height="750">
+        </div>
+        <div class="csi-shot__cap"><strong>IM Design Studio</strong>Site în două limbi pentru un birou de arhitectură din Iași și București: portofoliu pe categorii, echipă, presă și cariere.<span class="csi-shot__url">Vezi proiectul →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream2" id="oferta-dosar" aria-labelledby="pf-h">
+  <div class="wrap">
+    <div class="pf rv">
+      <div class="pf__txt">
+        <h2 class="dd dd-md" id="pf-h">Ai depus la apelul 2? <span class="acc">Cere oferta gratuită pentru partea digitală.</span></h2>
+        <p>Scrie ce ai trecut sau ce vrei să treci în proiect și lasă un număr de telefon. Îți trimit în 24 de ore oferta defalcată, în euro și în lei, cu specificațiile tehnice.</p>
+        <p class="pf__cine">Roman Vlad, Visience</p>
+      </div>
+      <form class="wpcf7-form pf__form" action="/contact.php" method="post" aria-label="Cere oferta pentru proiectul tău" novalidate>
+        <input type="hidden" name="pagina" value="site-microintreprinderi-nord-est">
+        <p style="position:absolute;left:-9999px" aria-hidden="true"><label>Nu completa acest câmp: <input type="text" name="adresa-web" tabindex="-1" autocomplete="off"></label></p>
+        <label class="pf__l">Ce trebuie să conțină oferta?
+          <textarea name="text-477" rows="3" maxlength="1500" placeholder="De exemplu: tâmplărie din Pașcani, site cu lucrări și campanie Google"></textarea>
+        </label>
+        <label class="pf__l">Telefon sau WhatsApp
+          <input type="tel" name="tel-626" autocomplete="tel" maxlength="40" required>
+        </label>
+        <button class="btn btn-solid" type="submit">Trimite-mi oferta</button>
+        <p class="pf__nota">Folosim numărul doar ca să îți răspundem. <a href="/politica-de-confidentialitate/">Politica de confidențialitate</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white">
+  <div class="wrap">
+    <div class="csi-head center rv">
+      <h2 class="dd dd-lg">Întrebări <span class="acc">frecvente</span></h2>
+    </div>
+    <div class="csi-faq rv">
+      <details>
+        <summary>Se mai pot depune proiecte la apelul 2?</summary>
+        <p>Nu. Termenul a fost 28 octombrie 2026, ora 14:00. Pagina e pentru firmele care au depus deja.</p>
+      </details>
+      <details>
+        <summary>Ați mai lucrat cu firme care au proiecte europene?</summary>
+        <p>Da. Am făcut deja oferte pentru firme cu proiecte europene, inclusiv din Start-Up Nation, și am avut clienți care au accesat fonduri europene. Printre ei sunt Edu-Net Academy, Casa Vatră din Rădăuți și IM Design Studio.</p>
+      </details>
+      <details>
+        <summary>Oferta pentru dosar e gratuită?</summary>
+        <p>Da. O primești în 24 de ore, defalcată pe servicii, și nu te obligă la nimic. Dacă se schimbă ceva în proiect, o refacem tot gratuit.</p>
+      </details>
+      <details>
+        <summary>Pot face un proiect numai cu site și reclame?</summary>
+        <p>Nu. Ghidul nu acceptă proiecte care au doar active necorporale, marketing sau digitalizare. Echipamentele sunt obligatorii.</p>
+      </details>
+      <details>
+        <summary>Se decontează reclamele?</summary>
+        <p>Ghidul acceptă promovarea vânzărilor și serviciile de social media, la marketing și branding. Contractul arată ce s-a aprobat în proiectul tău.</p>
+      </details>
+      <details>
+        <summary>Există acum un apel de digitalizare în Nord-Est?</summary>
+        <p>Apelul de digitalizare pentru IMM-uri s-a închis pe 31 ianuarie 2025. La 31 decembrie 2026 nu am găsit anunțat altul.</p>
+      </details>
+      <details>
+        <summary>Prețul include TVA?</summary>
+        <p>Visience nu e plătitoare de TVA. Totalul din ofertă e suma de pe factură, fără TVA adăugat.</p>
+      </details>
+      <details>
+        <summary>Scrieți și cererea de finanțare?</summary>
+        <p>Nu. Proiectul îl scrie consultantul tău, iar noi îi trimitem oferta și specificațiile tehnice. După ce semnezi contractul de finanțare, facem partea digitală.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<section class="rel-strip" aria-label="Alte programe și prețuri">
+  <div class="wrap rel-strip__in">
+    <div class="rel-trans">
+      <span class="rel-trans__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Fără prețuri ascunse</span>
+      <h2>Vezi exact cât plătești.</h2>
+      <p>Toate prețurile noastre sunt publice, serviciu cu serviciu. Sunt aceleași cifre pe care le trecem în oferta pentru dosar.</p>
+      <a href="/preturi/" class="rel-trans__link">Vezi toate prețurile <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="rel-links">
+      <div class="rel-links__title">Alte programe</div>
+      <div class="rel-links__grid">
+        <a href="/site-fonduri-europene/" class="rel-link"><span class="rel-link__name">Site pentru fonduri europene <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/oferta-gratuita-fonduri-europene/" class="rel-link"><span class="rel-link__name">Ofertă gratuită pentru proiecte europene <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-centru/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Centru <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-sud-est/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Sud-Est <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-bucuresti-ilfov/" class="rel-link"><span class="rel-link__name">Digitalizare IMM București-Ilfov <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-vest/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Vest <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-start-up-nation/" class="rel-link"><span class="rel-link__name">Start-Up Nation <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/diaspora-investeste-acasa/" class="rel-link"><span class="rel-link__name">Diaspora Investește Acasă <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/startup-tranzitie-justa/" class="rel-link"><span class="rel-link__name">Start-up Tranziție Justă <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-sme-eco-tech/" class="rel-link"><span class="rel-link__name">SME Eco-Tech <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-femeia-antreprenor/" class="rel-link"><span class="rel-link__name">Femeia Antreprenor <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-gal-leader/" class="rel-link"><span class="rel-link__name">GAL și LEADER <span class="arr" aria-hidden="true">↗</span></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+3:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$7"}}]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ax81x8v0hmw7.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1_olv7kjqlise.css","precedence":"next"}]
+6:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
+a:null

@@ -1,0 +1,280 @@
+1:"$Sreact.fragment"
+8:I[97367,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+:HL["/_next/static/chunks/2ax81x8v0hmw7.css","style"]
+:HL["/_next/static/chunks/1_olv7kjqlise.css","style"]
+2:T11a4,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://visience.ro/site-gal-leader/#webpage","url":"https://visience.ro/site-gal-leader/","name":"Site și promovare prin GAL și LEADER","description":"Site și software în proiectele depuse la GAL, prin LEADER (AFIR), cu finanțare de până la 200.000€. Ofertă gratuită, datată și semnată, în 24 de ore.","inLanguage":"ro-RO","dateModified":"2026-12-31","isPartOf":{"@id":"https://visience.ro/#website"},"about":{"@id":"https://visience.ro/site-gal-leader/#service"}},{"@type":"Service","@id":"https://visience.ro/site-gal-leader/#service","name":"Site și promovare prin GAL și LEADER","serviceType":"Site, magazin online și software pentru proiecte cu finanțare","description":"Site și software în proiectele depuse la GAL, prin LEADER (AFIR), cu finanțare de până la 200.000€. Ofertă gratuită, datată și semnată, în 24 de ore.","url":"https://visience.ro/site-gal-leader/","provider":{"@id":"https://visience.ro/#organization"},"areaServed":"România, teritoriile GAL","hasOfferCatalog":{"@type":"OfferCatalog","name":"Prețuri: GAL și LEADER","itemListElement":[{"@type":"Offer","name":"Site de prezentare","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Site de prezentare"},"priceSpecification":{"@type":"PriceSpecification","minPrice":"750","maxPrice":"2500","priceCurrency":"EUR"}},{"@type":"Offer","name":"Magazin online","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Magazin online"},"priceSpecification":{"@type":"PriceSpecification","minPrice":"1000","maxPrice":"3500","priceCurrency":"EUR"}},{"@type":"Offer","name":"Aplicație la comandă","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Aplicație la comandă"},"priceSpecification":{"@type":"UnitPriceSpecification","price":"60","priceCurrency":"EUR","unitCode":"HUR"}},{"@type":"Offer","name":"Profil Google Business","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Profil Google Business"},"priceSpecification":{"@type":"PriceSpecification","price":"300","priceCurrency":"EUR"}}]}},{"@type":"FAQPage","@id":"https://visience.ro/site-gal-leader/#faq","mainEntity":[{"@type":"Question","name":"Poate fi finanțat un site prin GAL?","acceptedAnswer":{"@type":"Answer","text":"Se poate, dacă fișa măsurii îl acceptă. Ghidul AFIR are software-ul la cheltuielile generale eligibile, iar GAL-ul stabilește lista pentru apelul lui."}},{"@type":"Question","name":"Ați mai lucrat cu firme care au proiecte europene?","acceptedAnswer":{"@type":"Answer","text":"Da. Am făcut deja oferte pentru firme cu proiecte europene, inclusiv din Start-Up Nation, și am avut clienți care au accesat fonduri europene. Printre ei sunt Edu-Net Academy, Casa Vatră din Rădăuți și IM Design Studio."}},{"@type":"Question","name":"Oferta pentru dosar e gratuită?","acceptedAnswer":{"@type":"Answer","text":"Da. O primești în 24 de ore, defalcată pe servicii, și nu te obligă la nimic. Dacă se schimbă ceva în proiect, o refacem tot gratuit."}},{"@type":"Question","name":"Cât se poate obține printr-un GAL?","acceptedAnswer":{"@type":"Answer","text":"Cel mult 200.000 de euro pe proiect. Suma și procentul pentru apelul tău sunt în fișa măsurii."}},{"@type":"Question","name":"Când se depun proiectele?","acceptedAnswer":{"@type":"Answer","text":"Fiecare GAL are calendarul lui. Termenul se află de pe site-ul GAL-ului din zona ta."}},{"@type":"Question","name":"Ce trebuie să conțină oferta?","acceptedAnswer":{"@type":"Answer","text":"La proiectele de servicii, ghidul cere o ofertă datată, personalizată și semnată, cu specificații tehnice și preț."}},{"@type":"Question","name":"Prețul include TVA?","acceptedAnswer":{"@type":"Answer","text":"Visience nu e plătitoare de TVA. Totalul din ofertă e suma de pe factură, fără TVA adăugat."}},{"@type":"Question","name":"Scrieți și cererea de finanțare?","acceptedAnswer":{"@type":"Answer","text":"Nu. Proiectul îl scrie consultantul tău, iar noi îi trimitem oferta și specificațiile tehnice. După ce semnezi contractul de finanțare, facem partea digitală."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Fonduri europene","item":"https://visience.ro/site-fonduri-europene/"},{"@type":"ListItem","position":3,"name":"GAL și LEADER","item":"https://visience.ro/site-gal-leader/"}]}]}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4","$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"lD_GuJhxJ9kJTJ1VFO6v-"}
+7:T4067,<main id="main">
+
+<section class="csi-hero" aria-labelledby="csi-h1">
+  <div class="line-bg" aria-hidden="true">
+    <svg width="100%" height="100%" preserveAspectRatio="none">
+      <line x1="0" y1="22%" x2="100%" y2="64%"/>
+      <line x1="0" y1="58%" x2="100%" y2="18%"/>
+      <line x1="24%" y1="0" x2="78%" y2="100%"/>
+      <line x1="66%" y1="0" x2="14%" y2="100%"/>
+    </svg>
+  </div>
+  <div class="wrap">
+    <nav class="csi-breadcrumbs" aria-label="Breadcrumbs">
+      <a href="/">Acasă</a><span class="sep">/</span>
+      <a href="/site-fonduri-europene/">Fonduri europene</a><span class="sep">/</span>
+      <span>GAL și LEADER</span>
+    </nav>
+
+    <h1 class="csi-hero__h1" id="csi-h1">
+      Site și promovare<br>
+      <span class="acc">prin GAL și LEADER</span>
+    </h1>
+
+    <p class="csi-hero__lead">Ai o pensiune, un atelier sau o fermă și vrei să depui la grupul de acțiune locală din zona ta. Fiecare GAL are apelurile, sumele și lista lui de cheltuieli, iar site-ul poate intra ca software, dacă fișa măsurii îl acceptă. Îți trimitem gratuit oferta cu specificațiile de care are nevoie consultantul.</p>
+
+    <div class="csi-hero__acts">
+      <a href="#oferta-dosar" class="btn btn-solid">Cere oferta gratuită</a>
+      <a href="#conditii" class="btn btn-ghost" style="border-color:rgba(255,255,255,.25);color:#fff">Vezi condițiile</a>
+    </div>
+
+    <div class="csi-hero__stats">
+      <div class="csi-hero__stat"><span class="n">200k</span><span class="l">euro pe proiect, cel mult</span></div>
+      <div class="csi-hero__stat"><span class="n">GAL</span><span class="l">stabilește suma și termenul</span></div>
+      <div class="csi-hero__stat"><span class="n">AFIR</span><span class="l">verifică proiectul</span></div>
+      <div class="csi-hero__stat"><span class="n">24 h</span><span class="l">oferta pentru dosar</span></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="conditii">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Cum funcționează <span class="acc">finanțarea prin GAL</span></h2>
+      <p class="body-lg" style="margin-top:14px">LEADER este intervenția DR-36 din Planul Strategic PAC 2023–2027. Regulile generale sunt în ghidul AFIR, iar cele ale apelului, în documentele GAL-ului tău.</p>
+      <span class="fe-upd">Verificat la 31 decembrie 2026</span>
+    </div>
+    <div class="csi-tbl csi-tbl--stack csi-tbl--text rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Condiția</th><th>Ce prevede</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Cine poate depune</td><td>Firmele și ceilalți solicitanți acceptați în fișa măsurii, din teritoriul GAL-ului.</td></tr>
+          <tr><td>Suma</td><td>Cel mult 200.000 de euro pe proiect. GAL-ul poate stabili o sumă mai mică.</td></tr>
+          <tr><td>Procentul</td><td>Este scris în fișa măsurii și diferă după tipul proiectului.</td></tr>
+          <tr><td>Software-ul</td><td>Ghidul AFIR acceptă, la nivel general, cumpărarea sau dezvoltarea de software.</td></tr>
+          <tr><td>Promovarea</td><td>Se acceptă numai în cazurile prevăzute de ghid și de fișa măsurii. Verifică înainte să o treci în buget.</td></tr>
+          <tr><td>Oferta de servicii</td><td>Trebuie să fie datată, personalizată și semnată, cu specificații tehnice și preț.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Surse: <a href="https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-36/" target="_blank" rel="noopener">DR-36 LEADER, AFIR</a>, <a href="https://stportalafirprod.blob.core.windows.net/media/media/gbxhdr21/ghid-implementare-dr_36_editia-ii-revizia-0.pdf" target="_blank" rel="noopener">Ghidul de implementare DR-36, ediția a II-a</a>. Citește varianta în vigoare înainte să depui sau să cumperi.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream2">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Ce putem face noi <span class="acc">și cât costă</span></h2>
+    </div>
+    <div class="csi-tbl csi-tbl--stack rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Serviciu</th><th>Preț</th><th>Detalii</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Site de prezentare</td><td>750€ – 2.500€</td><td>Pagini cu poze, servicii, prețuri și drumul până la tine.</td></tr>
+          <tr><td>Magazin online</td><td>1.000€ – 3.500€</td><td>Pentru produse locale, cu plată cu cardul și livrare pe zone.</td></tr>
+          <tr><td>Aplicație la comandă</td><td>60€ / oră</td><td>Rezervări, comenzi sau evidența clienților.</td></tr>
+          <tr><td>Profil Google Business</td><td>300€</td><td>Creat sau refăcut, ca turiștii să te găsească pe hartă.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Site-ul nu este numit în lista generală din ghid. Întreabă GAL-ul dacă îl acceptă ca software și pe ce rând se trece.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Ce întrebi la GAL <span class="acc">înainte să depui</span></h2>
+    </div>
+    <div class="csi-grid csi-grid--3 rv rv-d1">
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-map-location-dot"></i></div>
+        <h3>Localitatea ta</h3>
+        <p>Află din ce GAL face parte comuna sau orașul și ce măsuri are pentru activitatea ta.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-calendar-check"></i></div>
+        <h3>Apelul și termenul</h3>
+        <p>Fiecare GAL își publică separat apelurile, cu termenele și sumele lui.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-list-check"></i></div>
+        <h3>Cheltuielile acceptate</h3>
+        <p>Cere fișa măsurii și caută software-ul, site-ul și promovarea. Trimite-ne lista și facem oferta după ea.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream" id="oferta">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Exemplu de ofertă <span class="acc">rând cu rând</span></h2>
+      <p class="body-lg" style="margin-top:14px">Site pentru o pensiune, cu profilul de pe Google Maps. Pe ofertă trecem și sumele în lei, la cursul BNR din ziua ofertei.</p>
+    </div>
+    <div class="csi-tbl csi-tbl--stack rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Serviciu</th><th>Preț</th><th>Ce conține</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Website Basic</td><td>750€</td><td>Până la 6 pagini, galerie și formular pentru rezervări.</td></tr>
+          <tr><td>Pagina proiectului</td><td>inclusă</td><td>Descrierea proiectului și a sprijinului primit, după regulile de vizibilitate AFIR.</td></tr>
+          <tr><td>Profil Google Business</td><td>300€</td><td>Servicii, poze, program și locul pe hartă.</td></tr>
+          <tr><td>Domeniu și găzduire, un an</td><td>100€</td><td>Domeniul 15€ și găzduirea 85€.</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td>Total</td><td>1.150€</td><td>Visience nu e plătitoare de TVA, deci aceasta e suma de pe factură.</td></tr>
+        </tfoot>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Vezi și <a href="/oferta-site-fonduri-europene/">modelul complet de ofertă și specificațiile tehnice</a>.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="clienti">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Am mai lucrat cu firme <span class="acc">care au proiecte europene</span></h2>
+      <p class="body-lg" style="margin-top:14px">Am făcut deja oferte pentru firme cu proiecte europene, inclusiv din Start-Up Nation, și am avut clienți care au accesat fonduri europene. Trei dintre ei sunt mai jos.</p>
+    </div>
+    <div class="csi-porto csi-porto--3 rv rv-d1">
+      <a class="csi-shot" href="/proiecte/edu-net-academy/">
+        <div class="csi-shot__img">
+          <img src="/media/nise/edunet.avif" alt="Platforma de cursuri online Edu-Net Academy, realizată de Visience" loading="lazy" width="1200" height="750">
+        </div>
+        <div class="csi-shot__cap"><strong>Edu-Net Academy</strong>Platformă de cursuri online, cu conturi de instructor și cursant, cursuri live, blog și evenimente.<span class="csi-shot__url">Vezi proiectul →</span></div>
+      </a>
+      <a class="csi-shot" href="/proiecte/casa-vatra/">
+        <div class="csi-shot__img">
+          <img src="/media/nise/casavatra.avif" alt="Site pentru restaurantul și hotelul Casa Vatră din Rădăuți, realizat de Visience" loading="lazy" width="1200" height="750">
+        </div>
+        <div class="csi-shot__cap"><strong>Casa Vatră, Rădăuți</strong>Restaurant cu hotel: meniu pe categorii, rezervări pentru masă sau cameră și comenzi online.<span class="csi-shot__url">Vezi proiectul →</span></div>
+      </a>
+      <a class="csi-shot" href="/proiecte/im-design-studio/">
+        <div class="csi-shot__img">
+          <img src="/media/nise/imds.avif" alt="Site pentru biroul de arhitectură IM Design Studio, realizat de Visience" loading="lazy" width="1200" height="750">
+        </div>
+        <div class="csi-shot__cap"><strong>IM Design Studio</strong>Site în două limbi pentru un birou de arhitectură din Iași și București: portofoliu pe categorii, echipă, presă și cariere.<span class="csi-shot__url">Vezi proiectul →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream2" id="oferta-dosar" aria-labelledby="pf-h">
+  <div class="wrap">
+    <div class="pf rv">
+      <div class="pf__txt">
+        <h2 class="dd dd-md" id="pf-h">Depui la un GAL? <span class="acc">Cere oferta gratuită pentru dosar.</span></h2>
+        <p>Scrie ce ai trecut sau ce vrei să treci în proiect și lasă un număr de telefon. Îți trimit în 24 de ore oferta defalcată, în euro și în lei, cu specificațiile tehnice.</p>
+        <p class="pf__cine">Roman Vlad, Visience</p>
+      </div>
+      <form class="wpcf7-form pf__form" action="/contact.php" method="post" aria-label="Cere oferta pentru proiectul tău" novalidate>
+        <input type="hidden" name="pagina" value="site-gal-leader">
+        <p style="position:absolute;left:-9999px" aria-hidden="true"><label>Nu completa acest câmp: <input type="text" name="adresa-web" tabindex="-1" autocomplete="off"></label></p>
+        <label class="pf__l">Ce trebuie să conțină oferta?
+          <textarea name="text-477" rows="3" maxlength="1500" placeholder="De exemplu: pensiune în Vama, site cu rezervări, GAL din zonă"></textarea>
+        </label>
+        <label class="pf__l">Telefon sau WhatsApp
+          <input type="tel" name="tel-626" autocomplete="tel" maxlength="40" required>
+        </label>
+        <button class="btn btn-solid" type="submit">Trimite-mi oferta</button>
+        <p class="pf__nota">Folosim numărul doar ca să îți răspundem. <a href="/politica-de-confidentialitate/">Politica de confidențialitate</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white">
+  <div class="wrap">
+    <div class="csi-head center rv">
+      <h2 class="dd dd-lg">Întrebări <span class="acc">frecvente</span></h2>
+    </div>
+    <div class="csi-faq rv">
+      <details>
+        <summary>Poate fi finanțat un site prin GAL?</summary>
+        <p>Se poate, dacă fișa măsurii îl acceptă. Ghidul AFIR are software-ul la cheltuielile generale eligibile, iar GAL-ul stabilește lista pentru apelul lui.</p>
+      </details>
+      <details>
+        <summary>Ați mai lucrat cu firme care au proiecte europene?</summary>
+        <p>Da. Am făcut deja oferte pentru firme cu proiecte europene, inclusiv din Start-Up Nation, și am avut clienți care au accesat fonduri europene. Printre ei sunt Edu-Net Academy, Casa Vatră din Rădăuți și IM Design Studio.</p>
+      </details>
+      <details>
+        <summary>Oferta pentru dosar e gratuită?</summary>
+        <p>Da. O primești în 24 de ore, defalcată pe servicii, și nu te obligă la nimic. Dacă se schimbă ceva în proiect, o refacem tot gratuit.</p>
+      </details>
+      <details>
+        <summary>Cât se poate obține printr-un GAL?</summary>
+        <p>Cel mult 200.000 de euro pe proiect. Suma și procentul pentru apelul tău sunt în fișa măsurii.</p>
+      </details>
+      <details>
+        <summary>Când se depun proiectele?</summary>
+        <p>Fiecare GAL are calendarul lui. Termenul se află de pe site-ul GAL-ului din zona ta.</p>
+      </details>
+      <details>
+        <summary>Ce trebuie să conțină oferta?</summary>
+        <p>La proiectele de servicii, ghidul cere o ofertă datată, personalizată și semnată, cu specificații tehnice și preț.</p>
+      </details>
+      <details>
+        <summary>Prețul include TVA?</summary>
+        <p>Visience nu e plătitoare de TVA. Totalul din ofertă e suma de pe factură, fără TVA adăugat.</p>
+      </details>
+      <details>
+        <summary>Scrieți și cererea de finanțare?</summary>
+        <p>Nu. Proiectul îl scrie consultantul tău, iar noi îi trimitem oferta și specificațiile tehnice. După ce semnezi contractul de finanțare, facem partea digitală.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<section class="rel-strip" aria-label="Alte programe și prețuri">
+  <div class="wrap rel-strip__in">
+    <div class="rel-trans">
+      <span class="rel-trans__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Fără prețuri ascunse</span>
+      <h2>Vezi exact cât plătești.</h2>
+      <p>Toate prețurile noastre sunt publice, serviciu cu serviciu. Sunt aceleași cifre pe care le trecem în oferta pentru dosar.</p>
+      <a href="/preturi/" class="rel-trans__link">Vezi toate prețurile <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="rel-links">
+      <div class="rel-links__title">Alte programe</div>
+      <div class="rel-links__grid">
+        <a href="/site-fonduri-europene/" class="rel-link"><span class="rel-link__name">Site pentru fonduri europene <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/oferta-gratuita-fonduri-europene/" class="rel-link"><span class="rel-link__name">Ofertă gratuită pentru proiecte europene <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-centru/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Centru <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-sud-est/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Sud-Est <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-bucuresti-ilfov/" class="rel-link"><span class="rel-link__name">Digitalizare IMM București-Ilfov <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-vest/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Vest <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-microintreprinderi-nord-est/" class="rel-link"><span class="rel-link__name">Microîntreprinderi Nord-Est <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-start-up-nation/" class="rel-link"><span class="rel-link__name">Start-Up Nation <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/diaspora-investeste-acasa/" class="rel-link"><span class="rel-link__name">Diaspora Investește Acasă <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/startup-tranzitie-justa/" class="rel-link"><span class="rel-link__name">Start-up Tranziție Justă <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-sme-eco-tech/" class="rel-link"><span class="rel-link__name">SME Eco-Tech <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-femeia-antreprenor/" class="rel-link"><span class="rel-link__name">Femeia Antreprenor <span class="arr" aria-hidden="true">↗</span></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+3:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$7"}}]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ax81x8v0hmw7.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1_olv7kjqlise.css","precedence":"next"}]
+6:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
+a:null

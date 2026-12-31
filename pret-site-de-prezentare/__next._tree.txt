@@ -14,4 +14,4 @@
 :HL["/_next/static/chunks/1_olv7kjqlise.css","style"]
 :HL["/_next/static/chunks/2ax81x8v0hmw7.css","style"]
 :HL["https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"pret-site-de-prezentare","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"2Vlg9syGgewnBbyKCMEo1"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"pret-site-de-prezentare","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"lD_GuJhxJ9kJTJ1VFO6v-"}

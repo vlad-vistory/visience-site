@@ -1,0 +1,281 @@
+1:"$Sreact.fragment"
+8:I[97367,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+:HL["/_next/static/chunks/2ax81x8v0hmw7.css","style"]
+:HL["/_next/static/chunks/1_olv7kjqlise.css","style"]
+2:T124f,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://visience.ro/diaspora-investeste-acasa/#webpage","url":"https://visience.ro/diaspora-investeste-acasa/","name":"Site și magazin online prin Diaspora Investește Acasă","description":"Diaspora Investește Acasă, estimat pentru februarie 2027: credit până la 500.000€ și grant până la 200.000€. Ofertă gratuită pentru site, în 24 de ore.","inLanguage":"ro-RO","dateModified":"2026-12-31","isPartOf":{"@id":"https://visience.ro/#website"},"about":{"@id":"https://visience.ro/diaspora-investeste-acasa/#service"}},{"@type":"Service","@id":"https://visience.ro/diaspora-investeste-acasa/#service","name":"Site și magazin online prin Diaspora Investește Acasă","serviceType":"Site, magazin online și software pentru proiecte cu finanțare","description":"Diaspora Investește Acasă, estimat pentru februarie 2027: credit până la 500.000€ și grant până la 200.000€. Ofertă gratuită pentru site, în 24 de ore.","url":"https://visience.ro/diaspora-investeste-acasa/","provider":{"@id":"https://visience.ro/#organization"},"areaServed":"România","hasOfferCatalog":{"@type":"OfferCatalog","name":"Prețuri: Diaspora Investește Acasă","itemListElement":[{"@type":"Offer","name":"Site de prezentare","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Site de prezentare"},"priceSpecification":{"@type":"PriceSpecification","minPrice":"750","maxPrice":"2500","priceCurrency":"EUR"}},{"@type":"Offer","name":"Magazin online","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Magazin online"},"priceSpecification":{"@type":"PriceSpecification","minPrice":"1000","maxPrice":"3500","priceCurrency":"EUR"}},{"@type":"Offer","name":"Aplicație la comandă","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Aplicație la comandă"},"priceSpecification":{"@type":"UnitPriceSpecification","price":"60","priceCurrency":"EUR","unitCode":"HUR"}},{"@type":"Offer","name":"Domeniu și găzduire","priceCurrency":"EUR","itemOffered":{"@type":"Service","name":"Domeniu și găzduire"},"priceSpecification":{"@type":"UnitPriceSpecification","price":"100","priceCurrency":"EUR","unitCode":"ANN"}}]}},{"@type":"FAQPage","@id":"https://visience.ro/diaspora-investeste-acasa/#faq","mainEntity":[{"@type":"Question","name":"Când se deschide Diaspora Investește Acasă?","acceptedAnswer":{"@type":"Answer","text":"Înscrierile sunt estimate din februarie 2027. Banca de Investiții și Dezvoltare alege întâi băncile partenere, care pot trimite cereri până la 31 martie 2027."}},{"@type":"Question","name":"Ați mai lucrat cu firme care au proiecte europene?","acceptedAnswer":{"@type":"Answer","text":"Da. Am făcut deja oferte pentru firme cu proiecte europene, inclusiv din Start-Up Nation, și am avut clienți care au accesat fonduri europene. Printre ei sunt Edu-Net Academy, Casa Vatră din Rădăuți și IM Design Studio."}},{"@type":"Question","name":"Oferta pentru dosar e gratuită?","acceptedAnswer":{"@type":"Answer","text":"Da. O primești în 24 de ore, defalcată pe servicii, și nu te obligă la nimic. Dacă se schimbă ceva în proiect, o refacem tot gratuit."}},{"@type":"Question","name":"Pot pune un site în Diaspora Investește Acasă?","acceptedAnswer":{"@type":"Answer","text":"Programul finanțează software și digitalizare, însă rezumatul ghidului nu numește separat site-ul. Banca la care depui confirmă dacă îl acceptă."}},{"@type":"Question","name":"Trebuie să am deja firma?","acceptedAnswer":{"@type":"Answer","text":"Firma trebuie să fie nouă și să o deții majoritar. Dacă nu o ai, o înființezi înainte să depui cererea de credit."}},{"@type":"Question","name":"Putem lucra dacă sunt încă în străinătate?","acceptedAnswer":{"@type":"Answer","text":"Da. Oferta, contractul, întâlnirile și predarea se fac online."}},{"@type":"Question","name":"Prețul include TVA?","acceptedAnswer":{"@type":"Answer","text":"Visience nu e plătitoare de TVA. Totalul din ofertă e suma de pe factură, fără TVA adăugat."}},{"@type":"Question","name":"Scrieți și planul de afaceri?","acceptedAnswer":{"@type":"Answer","text":"Nu. Planul îl faci tu sau consultantul tău, iar noi îți dăm oferta și specificațiile pentru partea digitală."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Fonduri europene","item":"https://visience.ro/site-fonduri-europene/"},{"@type":"ListItem","position":3,"name":"Diaspora Investește Acasă","item":"https://visience.ro/diaspora-investeste-acasa/"}]}]}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4","$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"lD_GuJhxJ9kJTJ1VFO6v-"}
+7:T42ee,<main id="main">
+
+<section class="csi-hero" aria-labelledby="csi-h1">
+  <div class="line-bg" aria-hidden="true">
+    <svg width="100%" height="100%" preserveAspectRatio="none">
+      <line x1="0" y1="22%" x2="100%" y2="64%"/>
+      <line x1="0" y1="58%" x2="100%" y2="18%"/>
+      <line x1="24%" y1="0" x2="78%" y2="100%"/>
+      <line x1="66%" y1="0" x2="14%" y2="100%"/>
+    </svg>
+  </div>
+  <div class="wrap">
+    <nav class="csi-breadcrumbs" aria-label="Breadcrumbs">
+      <a href="/">Acasă</a><span class="sep">/</span>
+      <a href="/site-fonduri-europene/">Fonduri europene</a><span class="sep">/</span>
+      <span>Diaspora Investește Acasă</span>
+    </nav>
+
+    <h1 class="csi-hero__h1" id="csi-h1">
+      Site și magazin online<br>
+      <span class="acc">prin Diaspora Investește Acasă</span>
+    </h1>
+
+    <p class="csi-hero__lead">Te întorci în țară cu o afacere nouă sau o pornești de la distanță. Programul Băncii de Investiții și Dezvoltare dă un credit cu garanție și un grant care îi scade o parte. Înscrierile sunt estimate din februarie 2027, iar pe lista de cheltuieli apar software-ul și digitalizarea. Îți trimitem gratuit oferta pentru site, ca să o pui în planul de afaceri.</p>
+
+    <div class="csi-hero__acts">
+      <a href="#oferta-dosar" class="btn btn-solid">Cere oferta gratuită</a>
+      <a href="#conditii" class="btn btn-ghost" style="border-color:rgba(255,255,255,.25);color:#fff">Vezi condițiile</a>
+    </div>
+
+    <div class="csi-hero__stats">
+      <div class="csi-hero__stat"><span class="n">feb. 2027</span><span class="l">înscrierile, estimat</span></div>
+      <div class="csi-hero__stat"><span class="n">500k</span><span class="l">euro, creditul maxim</span></div>
+      <div class="csi-hero__stat"><span class="n">200k</span><span class="l">euro, grantul maxim</span></div>
+      <div class="csi-hero__stat"><span class="n">24 h</span><span class="l">oferta pentru planul de afaceri</span></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="conditii">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Condițiile <span class="acc">programului pe scurt</span></h2>
+      <p class="body-lg" style="margin-top:14px">Ghidul Solicitantului a fost publicat pe 11 decembrie 2026. Banca parteneră analizează proiectul, inclusiv după regulile ei de creditare.</p>
+      <span class="fe-upd">Verificat la 31 decembrie 2026</span>
+    </div>
+    <div class="csi-tbl csi-tbl--stack csi-tbl--text rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Condiția</th><th>Ce prevede</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Cine poate depune</td><td>Cetățeni români care locuiesc sau au locuit în străinătate cel puțin 12 din ultimele 18 luni și au minimum 9 luni de experiență relevantă.</td></tr>
+          <tr><td>Firma</td><td>Este nouă, funcționează în România, iar tu deții majoritatea.</td></tr>
+          <tr><td>Creditul</td><td>Între 5.000 și 500.000 de euro, cu garanție de până la 80% de la BID.</td></tr>
+          <tr><td>Grantul</td><td>Până la 60% din credit, cel mult 200.000 de euro. Se acordă după ce investiția e terminată și verificată.</td></tr>
+          <tr><td>Contribuția proprie</td><td>Minimum 10% la investițiile de până la 400.000 de euro și 15% peste această sumă. Pentru asociații majoritari sub 35 de ani este 5%, până la 400.000 de euro.</td></tr>
+          <tr><td>Termenul investiției</td><td>Cel mult 3 ani de la semnarea contractului de credit.</td></tr>
+          <tr><td>Calendarul</td><td>Înscrierile sunt estimate din februarie 2027. Lista băncilor partenere apare după selecția lor.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Surse: <a href="https://www.fonduri-structurale.ro/stiri/42033/a-fost-publicat-ghidul-pentru-programul-diaspora-investeste-acasa-se-estimeaza-ca-inscrierile-vor-fi-deschise-incepand-cu-luna-februarie-2027" target="_blank" rel="noopener">Prezentarea ghidului, fonduri-structurale.ro</a>, <a href="https://oportunitati-ue.gov.ro/bid-publica-ghidul-solicitantului-privind-programul-diaspora-investeste-acasa/" target="_blank" rel="noopener">Anunțul publicării, oportunitati-ue.gov.ro</a>. Citește varianta în vigoare înainte să depui sau să cumperi.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream2">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Ce putem face noi <span class="acc">și cât costă</span></h2>
+    </div>
+    <div class="csi-tbl csi-tbl--stack rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Serviciu</th><th>Preț</th><th>Detalii</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Site de prezentare</td><td>750€ – 2.500€</td><td>Pagini pentru servicii, prețuri și contact, în una sau mai multe limbi.</td></tr>
+          <tr><td>Magazin online</td><td>1.000€ – 3.500€</td><td>Plată cu cardul, transport și panou pentru comenzi.</td></tr>
+          <tr><td>Aplicație la comandă</td><td>60€ / oră</td><td>Rezervări, comenzi sau evidența clienților. Prețul final îl scriem în ofertă.</td></tr>
+          <tr><td>Domeniu și găzduire</td><td>100€ / an</td><td>Domeniul 15€, găzduirea 85€, pe numele firmei tale.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Lista programului are „software și digitalizare”, dar nu numește separat site-ul. Întreabă banca parteneră dacă îl acceptă și pe ce rând îl treci.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Ce poți pregăti <span class="acc">până se deschid înscrierile</span></h2>
+    </div>
+    <div class="csi-grid csi-grid--3 rv rv-d1">
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-id-card"></i></div>
+        <h3>Dovezile din străinătate</h3>
+        <p>Adună actele care arată cele 12 luni de ședere și cele 9 luni de experiență. Sunt condiții de bază ale programului.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-file-invoice"></i></div>
+        <h3>Costurile din planul de afaceri</h3>
+        <p>Oferta noastră are fiecare serviciu pe rândul lui, deci suma pentru partea digitală intră direct în plan.</p>
+      </div>
+      <div class="csi-card">
+        <div class="csi-card__ico"><i class="fas fa-video"></i></div>
+        <h3>Totul de la distanță</h3>
+        <p>Discutăm la telefon sau video, iar contractul și predarea se fac online. Nu trebuie să vii în țară pentru site.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream" id="oferta">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Exemplu de ofertă <span class="acc">rând cu rând</span></h2>
+      <p class="body-lg" style="margin-top:14px">Site pentru o firmă nouă, cu profilul de pe Google Maps. Pe ofertă trecem și sumele în lei, la cursul BNR din ziua ofertei.</p>
+    </div>
+    <div class="csi-tbl csi-tbl--stack rv rv-d1">
+      <table>
+        <thead>
+          <tr><th>Serviciu</th><th>Preț</th><th>Ce conține</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Website Standard</td><td>1.200€</td><td>Site de prezentare cu 10 pagini pe orașe, 10 articole și SEO complet.</td></tr>
+          <tr><td>Profil Google Business</td><td>300€</td><td>Creat de la zero, cu servicii, poze și program.</td></tr>
+          <tr><td>Domeniu .ro, un an</td><td>15€</td><td>Înregistrat pe numele firmei tale.</td></tr>
+          <tr><td>Găzduire, un an</td><td>85€</td><td>Site-ul, emailul firmei și copiile de siguranță.</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td>Total</td><td>1.600€</td><td>Visience nu e plătitoare de TVA, deci aceasta e suma de pe factură.</td></tr>
+        </tfoot>
+      </table>
+    </div>
+    <p class="fe-tbl-note rv rv-d2">Vezi și <a href="/oferta-site-fonduri-europene/">modelul complet de ofertă și specificațiile tehnice</a>.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="clienti">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Am mai lucrat cu firme <span class="acc">care au proiecte europene</span></h2>
+      <p class="body-lg" style="margin-top:14px">Am făcut deja oferte pentru firme cu proiecte europene, inclusiv din Start-Up Nation, și am avut clienți care au accesat fonduri europene. Trei dintre ei sunt mai jos.</p>
+    </div>
+    <div class="csi-porto csi-porto--3 rv rv-d1">
+      <a class="csi-shot" href="/proiecte/edu-net-academy/">
+        <div class="csi-shot__img">
+          <img src="/media/nise/edunet.avif" alt="Platforma de cursuri online Edu-Net Academy, realizată de Visience" loading="lazy" width="1200" height="750">
+        </div>
+        <div class="csi-shot__cap"><strong>Edu-Net Academy</strong>Platformă de cursuri online, cu conturi de instructor și cursant, cursuri live, blog și evenimente.<span class="csi-shot__url">Vezi proiectul →</span></div>
+      </a>
+      <a class="csi-shot" href="/proiecte/casa-vatra/">
+        <div class="csi-shot__img">
+          <img src="/media/nise/casavatra.avif" alt="Site pentru restaurantul și hotelul Casa Vatră din Rădăuți, realizat de Visience" loading="lazy" width="1200" height="750">
+        </div>
+        <div class="csi-shot__cap"><strong>Casa Vatră, Rădăuți</strong>Restaurant cu hotel: meniu pe categorii, rezervări pentru masă sau cameră și comenzi online.<span class="csi-shot__url">Vezi proiectul →</span></div>
+      </a>
+      <a class="csi-shot" href="/proiecte/im-design-studio/">
+        <div class="csi-shot__img">
+          <img src="/media/nise/imds.avif" alt="Site pentru biroul de arhitectură IM Design Studio, realizat de Visience" loading="lazy" width="1200" height="750">
+        </div>
+        <div class="csi-shot__cap"><strong>IM Design Studio</strong>Site în două limbi pentru un birou de arhitectură din Iași și București: portofoliu pe categorii, echipă, presă și cariere.<span class="csi-shot__url">Vezi proiectul →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream2" id="oferta-dosar" aria-labelledby="pf-h">
+  <div class="wrap">
+    <div class="pf rv">
+      <div class="pf__txt">
+        <h2 class="dd dd-md" id="pf-h">Pornești o firmă în țară? <span class="acc">Cere oferta gratuită pentru site.</span></h2>
+        <p>Scrie ce ai trecut sau ce vrei să treci în proiect și lasă un număr de telefon. Îți trimit în 24 de ore oferta defalcată, în euro și în lei, cu specificațiile tehnice.</p>
+        <p class="pf__cine">Roman Vlad, Visience</p>
+      </div>
+      <form class="wpcf7-form pf__form" action="/contact.php" method="post" aria-label="Cere oferta pentru proiectul tău" novalidate>
+        <input type="hidden" name="pagina" value="diaspora-investeste-acasa">
+        <p style="position:absolute;left:-9999px" aria-hidden="true"><label>Nu completa acest câmp: <input type="text" name="adresa-web" tabindex="-1" autocomplete="off"></label></p>
+        <label class="pf__l">Ce trebuie să conțină oferta?
+          <textarea name="text-477" rows="3" maxlength="1500" placeholder="De exemplu: atelier auto în Suceava, site cu programări online"></textarea>
+        </label>
+        <label class="pf__l">Telefon sau WhatsApp
+          <input type="tel" name="tel-626" autocomplete="tel" maxlength="40" required>
+        </label>
+        <button class="btn btn-solid" type="submit">Trimite-mi oferta</button>
+        <p class="pf__nota">Folosim numărul doar ca să îți răspundem. <a href="/politica-de-confidentialitate/">Politica de confidențialitate</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white">
+  <div class="wrap">
+    <div class="csi-head center rv">
+      <h2 class="dd dd-lg">Întrebări <span class="acc">frecvente</span></h2>
+    </div>
+    <div class="csi-faq rv">
+      <details>
+        <summary>Când se deschide Diaspora Investește Acasă?</summary>
+        <p>Înscrierile sunt estimate din februarie 2027. Banca de Investiții și Dezvoltare alege întâi băncile partenere, care pot trimite cereri până la 31 martie 2027.</p>
+      </details>
+      <details>
+        <summary>Ați mai lucrat cu firme care au proiecte europene?</summary>
+        <p>Da. Am făcut deja oferte pentru firme cu proiecte europene, inclusiv din Start-Up Nation, și am avut clienți care au accesat fonduri europene. Printre ei sunt Edu-Net Academy, Casa Vatră din Rădăuți și IM Design Studio.</p>
+      </details>
+      <details>
+        <summary>Oferta pentru dosar e gratuită?</summary>
+        <p>Da. O primești în 24 de ore, defalcată pe servicii, și nu te obligă la nimic. Dacă se schimbă ceva în proiect, o refacem tot gratuit.</p>
+      </details>
+      <details>
+        <summary>Pot pune un site în Diaspora Investește Acasă?</summary>
+        <p>Programul finanțează software și digitalizare, însă rezumatul ghidului nu numește separat site-ul. Banca la care depui confirmă dacă îl acceptă.</p>
+      </details>
+      <details>
+        <summary>Trebuie să am deja firma?</summary>
+        <p>Firma trebuie să fie nouă și să o deții majoritar. Dacă nu o ai, o înființezi înainte să depui cererea de credit.</p>
+      </details>
+      <details>
+        <summary>Putem lucra dacă sunt încă în străinătate?</summary>
+        <p>Da. Oferta, contractul, întâlnirile și predarea se fac online.</p>
+      </details>
+      <details>
+        <summary>Prețul include TVA?</summary>
+        <p>Visience nu e plătitoare de TVA. Totalul din ofertă e suma de pe factură, fără TVA adăugat.</p>
+      </details>
+      <details>
+        <summary>Scrieți și planul de afaceri?</summary>
+        <p>Nu. Planul îl faci tu sau consultantul tău, iar noi îți dăm oferta și specificațiile pentru partea digitală.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<section class="rel-strip" aria-label="Alte programe și prețuri">
+  <div class="wrap rel-strip__in">
+    <div class="rel-trans">
+      <span class="rel-trans__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Fără prețuri ascunse</span>
+      <h2>Vezi exact cât plătești.</h2>
+      <p>Toate prețurile noastre sunt publice, serviciu cu serviciu. Sunt aceleași cifre pe care le trecem în oferta pentru dosar.</p>
+      <a href="/preturi/" class="rel-trans__link">Vezi toate prețurile <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="rel-links">
+      <div class="rel-links__title">Alte programe</div>
+      <div class="rel-links__grid">
+        <a href="/site-fonduri-europene/" class="rel-link"><span class="rel-link__name">Site pentru fonduri europene <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/oferta-gratuita-fonduri-europene/" class="rel-link"><span class="rel-link__name">Ofertă gratuită pentru proiecte europene <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-centru/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Centru <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-sud-est/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Sud-Est <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-bucuresti-ilfov/" class="rel-link"><span class="rel-link__name">Digitalizare IMM București-Ilfov <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/digitalizare-imm-vest/" class="rel-link"><span class="rel-link__name">Digitalizare IMM Vest <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-microintreprinderi-nord-est/" class="rel-link"><span class="rel-link__name">Microîntreprinderi Nord-Est <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-start-up-nation/" class="rel-link"><span class="rel-link__name">Start-Up Nation <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/startup-tranzitie-justa/" class="rel-link"><span class="rel-link__name">Start-up Tranziție Justă <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-sme-eco-tech/" class="rel-link"><span class="rel-link__name">SME Eco-Tech <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-femeia-antreprenor/" class="rel-link"><span class="rel-link__name">Femeia Antreprenor <span class="arr" aria-hidden="true">↗</span></span></a>
+        <a href="/site-gal-leader/" class="rel-link"><span class="rel-link__name">GAL și LEADER <span class="arr" aria-hidden="true">↗</span></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+3:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$7"}}]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ax81x8v0hmw7.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1_olv7kjqlise.css","precedence":"next"}]
+6:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
+a:null
