@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 4:I[97367,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
 5:"$Sreact.suspense"
-2:Teef6,<style>
+2:T11f18,<style>
 /* PROJECT CARDS — pj-* (reused din home) */
 .pj-card {
   padding: 10px;
@@ -950,6 +950,201 @@
         </div>
 
         <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://iasimobilier.ro/" target="_blank" rel="noopener" aria-label="Voir le site TOP Mobilă la comandă Iași">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/iasi-mobilier.avif" alt="TOP Mobilă la comandă Iași — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">TOP Mobilă la comandă Iași</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://iasimobilier.ro/" target="_blank" rel="noopener">iasimobilier.ro ↗</a>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://zugravimiasi.ro/" target="_blank" rel="noopener" aria-label="Voir le site Zugrav Iași">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/zugrav-iasi.avif" alt="Zugrav Iași — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Zugrav Iași</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://zugravimiasi.ro/" target="_blank" rel="noopener">zugravimiasi.ro ↗</a>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://zugravescu.ro/" target="_blank" rel="noopener" aria-label="Voir le site Zugrăvescu">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/zugravescu.avif" alt="Zugrăvescu — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Zugrăvescu</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <div class="cv-row pf-web-card__row"><a class="pf-web-card__url" href="https://zugravescu.ro/" target="_blank" rel="noopener">zugravescu.ro ↗</a><span class="cu-vistory">avec Vistory</span></div>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://artizanconstructii.ro/" target="_blank" rel="noopener" aria-label="Voir le site Artizan Construcții">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/artizan-constructii.avif" alt="Artizan Construcții — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Artizan Construcții</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://artizanconstructii.ro/" target="_blank" rel="noopener">artizanconstructii.ro ↗</a>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="/fr/projets/artesano-mob/" aria-label="Voir le projet Artesano Mob">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v2/artesano-mob.avif" alt="Artesano Mob — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Artesano Mob</h3>
+              <span class="pf-web-card__more">Voir le projet <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://artesanomob.ro/" target="_blank" rel="noopener">artesanomob.ro ↗</a>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://level100.ro/" target="_blank" rel="noopener" aria-label="Voir le site Level One Hundred">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/level-one-hundred.avif" alt="Level One Hundred — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Level One Hundred</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <div class="cv-row pf-web-card__row"><a class="pf-web-card__url" href="https://level100.ro/" target="_blank" rel="noopener">level100.ro ↗</a><span class="cu-vistory">avec Vistory</span></div>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://forajesiputuri.ro/" target="_blank" rel="noopener" aria-label="Voir le site Foraje și Puțuri">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/foraje-si-puturi.avif" alt="Foraje și Puțuri — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Foraje și Puțuri</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://forajesiputuri.ro/" target="_blank" rel="noopener">forajesiputuri.ro ↗</a>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://rezervoaregplpropan.ro/" target="_blank" rel="noopener" aria-label="Voir le site Rezervoare GPL Propan">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/rezervoare-gpl-propan.avif" alt="Rezervoare GPL Propan — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Rezervoare GPL Propan</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://rezervoaregplpropan.ro/" target="_blank" rel="noopener">rezervoaregplpropan.ro ↗</a>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="/fr/projets/picolina/" aria-label="Voir le projet Picolina">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/picolina-b.avif" alt="Picolina — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Picolina</h3>
+              <span class="pf-web-card__more">Voir le projet <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <div class="cv-row pf-web-card__row"><a class="pf-web-card__url" href="https://picolina.ro/" target="_blank" rel="noopener">picolina.ro ↗</a><span class="cu-vistory">avec Vistory</span></div>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="/fr/projets/armur-design/" aria-label="Voir le projet Armur Design">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/armur-design.avif" alt="Armur Design — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Armur Design</h3>
+              <span class="pf-web-card__more">Voir le projet <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <div class="cv-row pf-web-card__row"><a class="pf-web-card__url" href="https://armurdesign.ro/" target="_blank" rel="noopener">armurdesign.ro ↗</a><span class="cu-vistory">avec Vistory</span></div>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="/fr/projets/alfa-park-residence/" aria-label="Voir le projet Alfa Park Residence">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v2/alfa-park-residence.avif" alt="Alfa Park Residence — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Alfa Park Residence</h3>
+              <span class="pf-web-card__more">Voir le projet <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <div class="cv-row pf-web-card__row"><a class="pf-web-card__url" href="https://www.alfapark.ro/" target="_blank" rel="noopener">alfapark.ro ↗</a><span class="cu-vistory">avec Vistory</span></div>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="/fr/projets/grand-beetle/" aria-label="Voir le projet Grand Beetle">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/grand-beetle.avif" alt="Grand Beetle — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Grand Beetle</h3>
+              <span class="pf-web-card__more">Voir le projet <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <div class="cv-row pf-web-card__row"><a class="pf-web-card__url" href="https://www.grandbeetle.ro/" target="_blank" rel="noopener">grandbeetle.ro ↗</a><span class="cu-vistory">avec Vistory</span></div>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://atelierstan.ro/" target="_blank" rel="noopener" aria-label="Voir le site Atelier Stan">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/atelier-stan.avif" alt="Atelier Stan — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Atelier Stan</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://atelierstan.ro/" target="_blank" rel="noopener">atelierstan.ro ↗</a>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://coltderaiiasi.ro/" target="_blank" rel="noopener" aria-label="Voir le site Colț de Rai">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/colt-de-rai.avif" alt="Colț de Rai — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Colț de Rai</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://coltderaiiasi.ro/" target="_blank" rel="noopener">coltderaiiasi.ro ↗</a>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://romanvlad.com/" target="_blank" rel="noopener" aria-label="Voir le site Roman Vlad">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/roman-vlad.avif" alt="Roman Vlad — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Roman Vlad</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://romanvlad.com/" target="_blank" rel="noopener">romanvlad.com ↗</a>
+        </div>
+
+        <div class="pf-web-card">
           <a class="pf-web-card__link" href="/fr/projets/ecologica2000-italia/" aria-label="Voir le projet Ecologica 2000">
             <div class="pf-web-card__img">
             <img src="/media/tiles/v2/ecologica2000-italia.avif" alt="Ecologica 2000 — projet réalisé par Visience" width="720" height="900" loading="lazy">
@@ -1451,6 +1646,6 @@
   </div>
 </section>
 </main>
-0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https://visience.ro/fr/portfolio/#webpage\",\"url\":\"https://visience.ro/fr/portfolio/\",\"name\":\"Portfolio Visience\",\"description\":\"Une sélection de projets web, branding, réseaux sociaux et marketing réalisés par Visience pour des clients en Roumanie, en Italie, en France et en Allemagne.\",\"inLanguage\":\"fr\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https://visience.ro/fr/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Portfolio\",\"item\":\"https://visience.ro/fr/portfolio/\"}]}]}"}}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]],null,"$L3"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"4rICi3dlbMcUyo6Ken6RN"}
+0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https://visience.ro/fr/portfolio/#webpage\",\"url\":\"https://visience.ro/fr/portfolio/\",\"name\":\"Portfolio Visience\",\"description\":\"Une sélection de projets web, branding, réseaux sociaux et marketing réalisés par Visience pour des clients en Roumanie, en Italie, en France et en Allemagne.\",\"inLanguage\":\"fr\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https://visience.ro/fr/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Portfolio\",\"item\":\"https://visience.ro/fr/portfolio/\"}]}]}"}}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]],null,"$L3"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ILi8Tc7ylTEtS9wLzPIhI"}
 3:["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]
 6:null

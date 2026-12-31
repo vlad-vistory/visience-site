@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 a:I[68027,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js"],"default",1]
-:HL["/_next/static/chunks/0i9zakgbfo9ic.css","style"]
+:HL["/_next/static/chunks/2qrhqmk2kj_qw.css","style"]
 :HL["/_next/static/media/0da9c7f357bd9d4d-s.p.1975l3y3401x_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/2094fb60fd9c8287-s.p.3qxy1tqak831c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/47fe1b7cd6e6ed85-s.p.3bh2vc0w-r-ll.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -33,7 +33,7 @@ a:I[68027,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4we
   if(p)apply(!!p.a,!!p.m);
   gtag('js',new Date());gtag('config','GT-MJWWD7S8');
   var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=GT-MJWWD7S8';var f=document.getElementsByTagName('script')[0];f.parentNode.insertBefore(s,f);
-})();0:{"P":null,"c":["","fr","portfolio",""],"q":"","i":false,"f":[[["",{"children":["fr",{"children":["portfolio",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/24tr1ucicqwd8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/24ag4weogx3og.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"poppins_4a4fd412-module__BJHxKW__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","as":"style","href":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css';document.head.appendChild(l);})();"}}],["$","noscript",null,{"children":"$2"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$@8"]},null,false,"$@8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"4rICi3dlbMcUyo6Ken6RN"}
+})();0:{"P":null,"c":["","fr","portfolio",""],"q":"","i":false,"f":[[["",{"children":["fr",{"children":["portfolio",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/24tr1ucicqwd8.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/24ag4weogx3og.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"poppins_4a4fd412-module__BJHxKW__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","as":"style","href":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css';document.head.appendChild(l);})();"}}],["$","noscript",null,{"children":"$2"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$@8"]},null,false,"$@8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"ILi8Tc7ylTEtS9wLzPIhI"}
 d:I[36621,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 18:I[39756,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 19:I[37457,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
@@ -692,7 +692,7 @@ f:T2292,<footer class="footer" role="contentinfo">
 4:["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$c"}}],["$","$Ld",null,{"headerRo":"$e","footerRo":"$f","headerEn":"$10","footerEn":"$11","headerFr":"$12","footerFr":"$13","headerReclama":"<header class=\"nav nav--lp\" id=\"nav\" role=\"banner\">\r\n  <div class=\"wrap nav__in\">\r\n    <span class=\"nav__logo\">\r\n      <img class=\"nav__logo-img nav__logo-img--light\" src=\"/media/sigla-mark-visience-new-colors.avif\"\r\n           alt=\"Visience\" width=\"160\" height=\"30\" fetchpriority=\"high\">\r\n      <img class=\"nav__logo-img nav__logo-img--dark\" src=\"/media/sigla-visience-dark.avif\"\r\n           alt=\"\" aria-hidden=\"true\" width=\"160\" height=\"30\">\r\n    </span>\r\n\r\n    <div class=\"nlp\">\r\n      <a href=\"tel:+40771486499\" class=\"nlp__tel\" aria-label=\"Sună la 0771 486 499\">\r\n        <i class=\"fas fa-phone\" aria-hidden=\"true\"></i><span>0771 486 499</span>\r\n      </a>\r\n      <a href=\"https://wa.me/40771486499\" target=\"_blank\" rel=\"noopener\" class=\"nlp__wa\" aria-label=\"Scrie pe WhatsApp\">\r\n        <i class=\"fab fa-whatsapp\" aria-hidden=\"true\"></i><span>WhatsApp</span>\r\n      </a>\r\n    </div>\r\n  </div>\r\n</header>\r\n","footerReclama":"$14","children":"$L15"}],"$L16","$L17"]}]
 5:["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 6:["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-1a:Teef6,<style>
+1a:T11f18,<style>
 /* PROJECT CARDS — pj-* (reused din home) */
 .pj-card {
   padding: 10px;
@@ -1641,6 +1641,201 @@ f:T2292,<footer class="footer" role="contentinfo">
         </div>
 
         <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://iasimobilier.ro/" target="_blank" rel="noopener" aria-label="Voir le site TOP Mobilă la comandă Iași">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/iasi-mobilier.avif" alt="TOP Mobilă la comandă Iași — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">TOP Mobilă la comandă Iași</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://iasimobilier.ro/" target="_blank" rel="noopener">iasimobilier.ro ↗</a>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://zugravimiasi.ro/" target="_blank" rel="noopener" aria-label="Voir le site Zugrav Iași">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/zugrav-iasi.avif" alt="Zugrav Iași — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Zugrav Iași</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://zugravimiasi.ro/" target="_blank" rel="noopener">zugravimiasi.ro ↗</a>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://zugravescu.ro/" target="_blank" rel="noopener" aria-label="Voir le site Zugrăvescu">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/zugravescu.avif" alt="Zugrăvescu — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Zugrăvescu</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <div class="cv-row pf-web-card__row"><a class="pf-web-card__url" href="https://zugravescu.ro/" target="_blank" rel="noopener">zugravescu.ro ↗</a><span class="cu-vistory">avec Vistory</span></div>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://artizanconstructii.ro/" target="_blank" rel="noopener" aria-label="Voir le site Artizan Construcții">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/artizan-constructii.avif" alt="Artizan Construcții — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Artizan Construcții</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://artizanconstructii.ro/" target="_blank" rel="noopener">artizanconstructii.ro ↗</a>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="/fr/projets/artesano-mob/" aria-label="Voir le projet Artesano Mob">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v2/artesano-mob.avif" alt="Artesano Mob — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Artesano Mob</h3>
+              <span class="pf-web-card__more">Voir le projet <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://artesanomob.ro/" target="_blank" rel="noopener">artesanomob.ro ↗</a>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://level100.ro/" target="_blank" rel="noopener" aria-label="Voir le site Level One Hundred">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/level-one-hundred.avif" alt="Level One Hundred — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Level One Hundred</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <div class="cv-row pf-web-card__row"><a class="pf-web-card__url" href="https://level100.ro/" target="_blank" rel="noopener">level100.ro ↗</a><span class="cu-vistory">avec Vistory</span></div>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://forajesiputuri.ro/" target="_blank" rel="noopener" aria-label="Voir le site Foraje și Puțuri">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/foraje-si-puturi.avif" alt="Foraje și Puțuri — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Foraje și Puțuri</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://forajesiputuri.ro/" target="_blank" rel="noopener">forajesiputuri.ro ↗</a>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://rezervoaregplpropan.ro/" target="_blank" rel="noopener" aria-label="Voir le site Rezervoare GPL Propan">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/rezervoare-gpl-propan.avif" alt="Rezervoare GPL Propan — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Rezervoare GPL Propan</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://rezervoaregplpropan.ro/" target="_blank" rel="noopener">rezervoaregplpropan.ro ↗</a>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="/fr/projets/picolina/" aria-label="Voir le projet Picolina">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/picolina-b.avif" alt="Picolina — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Picolina</h3>
+              <span class="pf-web-card__more">Voir le projet <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <div class="cv-row pf-web-card__row"><a class="pf-web-card__url" href="https://picolina.ro/" target="_blank" rel="noopener">picolina.ro ↗</a><span class="cu-vistory">avec Vistory</span></div>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="/fr/projets/armur-design/" aria-label="Voir le projet Armur Design">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/armur-design.avif" alt="Armur Design — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Armur Design</h3>
+              <span class="pf-web-card__more">Voir le projet <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <div class="cv-row pf-web-card__row"><a class="pf-web-card__url" href="https://armurdesign.ro/" target="_blank" rel="noopener">armurdesign.ro ↗</a><span class="cu-vistory">avec Vistory</span></div>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="/fr/projets/alfa-park-residence/" aria-label="Voir le projet Alfa Park Residence">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v2/alfa-park-residence.avif" alt="Alfa Park Residence — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Alfa Park Residence</h3>
+              <span class="pf-web-card__more">Voir le projet <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <div class="cv-row pf-web-card__row"><a class="pf-web-card__url" href="https://www.alfapark.ro/" target="_blank" rel="noopener">alfapark.ro ↗</a><span class="cu-vistory">avec Vistory</span></div>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="/fr/projets/grand-beetle/" aria-label="Voir le projet Grand Beetle">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/grand-beetle.avif" alt="Grand Beetle — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Grand Beetle</h3>
+              <span class="pf-web-card__more">Voir le projet <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <div class="cv-row pf-web-card__row"><a class="pf-web-card__url" href="https://www.grandbeetle.ro/" target="_blank" rel="noopener">grandbeetle.ro ↗</a><span class="cu-vistory">avec Vistory</span></div>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://atelierstan.ro/" target="_blank" rel="noopener" aria-label="Voir le site Atelier Stan">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/atelier-stan.avif" alt="Atelier Stan — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Atelier Stan</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://atelierstan.ro/" target="_blank" rel="noopener">atelierstan.ro ↗</a>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://coltderaiiasi.ro/" target="_blank" rel="noopener" aria-label="Voir le site Colț de Rai">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/colt-de-rai.avif" alt="Colț de Rai — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Colț de Rai</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://coltderaiiasi.ro/" target="_blank" rel="noopener">coltderaiiasi.ro ↗</a>
+        </div>
+
+        <div class="pf-web-card">
+          <a class="pf-web-card__link" href="https://romanvlad.com/" target="_blank" rel="noopener" aria-label="Voir le site Roman Vlad">
+            <div class="pf-web-card__img">
+            <img src="/media/tiles/v3/roman-vlad.avif" alt="Roman Vlad — projet réalisé par Visience" width="720" height="900" loading="lazy">
+          </div>
+            <div class="pf-web-card__body">
+              <h3 class="pf-web-card__title">Roman Vlad</h3>
+              <span class="pf-web-card__more">Voir le site <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+          <a class="pf-web-card__url" href="https://romanvlad.com/" target="_blank" rel="noopener">romanvlad.com ↗</a>
+        </div>
+
+        <div class="pf-web-card">
           <a class="pf-web-card__link" href="/fr/projets/ecologica2000-italia/" aria-label="Voir le projet Ecologica 2000">
             <div class="pf-web-card__img">
             <img src="/media/tiles/v2/ecologica2000-italia.avif" alt="Ecologica 2000 — projet réalisé par Visience" width="720" height="900" loading="lazy">
@@ -2146,7 +2341,7 @@ f:T2292,<footer class="footer" role="contentinfo">
 1c:[]
 8:"$W1c"
 9:["$","$1","h",{"children":[null,["$","$L1d",null,{"children":"$L1e"}],["$","div",null,{"hidden":true,"children":["$","$L1f",null,{"children":["$","$20",null,{"name":"Next.Metadata","children":"$L21"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0i9zakgbfo9ic.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 22:I[27961,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 23:I[11015,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 24:I[97367,["/_next/static/chunks/24tr1ucicqwd8.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
