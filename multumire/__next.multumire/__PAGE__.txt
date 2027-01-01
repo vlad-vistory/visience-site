@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 4:I[97367,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
 5:"$Sreact.suspense"
-2:T276b,<style>
+2:T2943,<style>
 .ty-page {
   background: var(--cream);
   min-height: calc(100vh - var(--nav-h));
@@ -353,7 +353,12 @@
     </div>
   </section>
 
+<script>
+try{if(sessionStorage.getItem('v_verificare')){sessionStorage.removeItem('v_verificare');
+document.querySelector('.ty-hero__sub').textContent='Punem cele cinci întrebări în ChatGPT și îți trimitem răspunsurile pe email, împreună cu ce am schimba prima dată pe site.';
+document.querySelector('.ty-steps').hidden=true;document.querySelectorAll('a[href="#urmatorii-pasi"]').forEach(function(a){a.hidden=true;a.style.display='none'});}}catch(e){}
+</script>
 </main>
-0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],null,"$L3"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Zi7Ezm7Lb19TqQrYlStBo"}
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],null,"$L3"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"YA3wrJx7vQzW7iIBPfeb9"}
 3:["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]
 6:null

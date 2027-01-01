@@ -1,0 +1,168 @@
+1:"$Sreact.fragment"
+9:I[97367,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
+a:"$Sreact.suspense"
+:HL["/_next/static/chunks/2ax81x8v0hmw7.css","style"]
+:HL["/_next/static/chunks/1_olv7kjqlise.css","style"]
+:HL["/_next/static/chunks/0uashf6t79-q5.css","style"]
+2:Te85,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://visience.ro/vizibilitate-chatgpt/#webpage","url":"https://visience.ro/vizibilitate-chatgpt/","name":"Vizibilitate în ChatGPT și Google pentru firme","description":"Scriem pe site ce caută clienții, ținem la zi profilul Google și verificăm lunar dacă firma ta apare în ChatGPT. 250 € pe lună, cu prima verificare gratuită.","inLanguage":"ro-RO","dateModified":"2027-01-01","isPartOf":{"@id":"https://visience.ro/#website"},"about":{"@id":"https://visience.ro/vizibilitate-chatgpt/#service"}},{"@type":"Service","@id":"https://visience.ro/vizibilitate-chatgpt/#service","name":"Vizibilitate în ChatGPT și Google","serviceType":"Optimizare pentru ChatGPT și profil Google","description":"Scriem pe site ce caută clienții, ținem la zi profilul Google și verificăm lunar dacă firma ta apare în ChatGPT. 250 € pe lună, cu prima verificare gratuită.","url":"https://visience.ro/vizibilitate-chatgpt/","provider":{"@id":"https://visience.ro/#organization"},"areaServed":"România","offers":[{"@type":"Offer","name":"Abonament lunar, minimum trei luni","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","price":"250","priceCurrency":"EUR","unitCode":"MON"}},{"@type":"Offer","name":"Verificare cu cinci întrebări","price":"0","priceCurrency":"EUR"}]},{"@type":"FAQPage","@id":"https://visience.ro/vizibilitate-chatgpt/#faq","mainEntity":[{"@type":"Question","name":"Puteți garanta că ChatGPT îmi va recomanda firma?","acceptedAnswer":{"@type":"Answer","text":"Nu. OpenAI scrie în documentația ei că plasarea nu este garantată, iar răspunsurile diferă de la o zi la alta. Noi răspundem de ce lucrăm în fiecare lună și îți arătăm rezultatul, chiar și când nu s-a schimbat nimic."}},{"@type":"Question","name":"Cât costă vizibilitatea în ChatGPT?","acceptedAnswer":{"@type":"Answer","text":"La Visience costă 250 € pe lună, pe minimum trei luni, adică 750 € pentru prima perioadă. Visience nu este plătitoare de TVA, deci aceasta este suma de pe factură."}},{"@type":"Question","name":"Ce conține verificarea gratuită?","acceptedAnswer":{"@type":"Answer","text":"Punem în ChatGPT cinci întrebări pe care le-ar pune clienții tăi și îți trimitem pe email răspunsurile, cu firmele care apar. Îți scriem și ce am schimba prima dată pe site. Nu te obligă la nimic."}},{"@type":"Question","name":"Am nevoie de un site?","acceptedAnswer":{"@type":"Answer","text":"Da, pentru că paginile noi se publică pe site-ul tău. Dacă nu ai unul, un site de prezentare pornește de la 750 €."}},{"@type":"Question","name":"Prin ce diferă de strategia SEO de 600 € pe lună?","acceptedAnswer":{"@type":"Answer","text":"Strategia SEO urmărește pozițiile din Google și conține analiza cuvintelor cheie, optimizarea continuă a site-ului și link building. Abonamentul de 250 € se ocupă de întrebările din ChatGPT, de două pagini pe lună și de profilul Google."}},{"@type":"Question","name":"Ce se întâmplă dacă mă opresc după trei luni?","acceptedAnswer":{"@type":"Answer","text":"Paginile rămân pe site-ul tău, iar profilul Google rămâne al tău. Se opresc verificările, textele noi și raportul."}},{"@type":"Question","name":"Lucrați cu firme din toată țara?","acceptedAnswer":{"@type":"Answer","text":"Da. Suntem din Iași, iar tot ce ține de acest serviciu se face online."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Vizibilitate în ChatGPT","item":"https://visience.ro/vizibilitate-chatgpt/"}]}]}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4","$L5","$L6"],"$L7"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"YA3wrJx7vQzW7iIBPfeb9"}
+8:T28fe,<main id="main">
+
+<section class="csi-hero vc-hero" aria-labelledby="csi-h1">
+  <div class="wrap vc-hero__in">
+    <div>
+      <nav class="csi-breadcrumbs" aria-label="Breadcrumbs">
+        <a href="/">Acasă</a><span class="sep">/</span>
+        <a href="/#servicii">Servicii</a><span class="sep">/</span>
+        <span>Vizibilitate în ChatGPT</span>
+      </nav>
+      <h1 class="csi-hero__h1" id="csi-h1">Fă-ți firma ușor de găsit în <span class="acc">ChatGPT</span> și Google</h1>
+      <p class="csi-hero__lead">Scriem pe site ce caută clienții tăi, ținem la zi profilul Google și verificăm în fiecare lună dacă apari. Costă 250 € pe lună, pe minimum trei luni.</p>
+      <div class="csi-hero__acts">
+        <a href="#verificare" class="btn btn-solid">Cere verificarea gratuită</a>
+      </div>
+    </div>
+    <figure class="vc-cap">
+      <div class="vc-cap__img"><img src="/media/chatgpt/raspuns-chatgpt.webp" width="800" height="1083" fetchpriority="high" alt="Răspunsul ChatGPT la întrebarea „Cine face mobilă la comandă în Craiova?”, cu numele firmelor acoperite"></div>
+      <figcaption>Răspuns primit pe 1 ianuarie 2027. Am acoperit numele firmelor.</figcaption>
+    </figure>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Lângă fiecare nume, <span class="acc">ChatGPT scrie și de ce</span></h2>
+      <p class="body-lg" style="margin-top:14px">În răspunsul de mai sus sunt cinci ateliere de mobilă. La fiecare apar informații pe care le poți pune și tu la vedere.</p>
+    </div>
+    <div class="csi-grid csi-grid--3 rv rv-d1">
+      <div class="csi-card"><p class="vc-cit">„4.9 (127)”</p><h3>Nota și recenziile</h3><p>Toate cele cinci firme au lângă nume nota și numărul de recenzii.</p></div>
+      <div class="csi-card"><p class="vc-cit">„Măsurători la domiciliu și montaj”</p><h3>Ce face firma, concret</h3><p>Lucrările și serviciile sunt scrise pe nume, nu prin „calitate și seriozitate”.</p></div>
+      <div class="csi-card"><p class="vc-cit">„Activitate începută în 2003”</p><h3>Ce o deosebește</h3><p>Apar vechimea, producția proprie și proiectarea 3D, acolo unde firma le are.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream" id="lunar">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">Ce primești <span class="acc">în fiecare lună</span></h2>
+    </div>
+    <ol class="vc-pasi rv rv-d1">
+      <li><span class="vc-nr">15</span><div><h3>Întrebări puse în ChatGPT</h3><p>Sunt întrebările pe care le-ar pune clienții tăi, cu serviciul și orașul. Notăm dacă apari și ce firme apar în locul tău.</p></div></li>
+      <li><span class="vc-nr">2</span><div><h3>Pagini scrise sau rescrise pe site</h3><p>Răspund la întrebările unde lipsești: ce lucrezi, în ce zonă, de la ce preț și în cât timp. Le aprobi înainte să le publicăm.</p></div></li>
+      <li><span class="vc-nr"><i class="fas fa-location-dot" aria-hidden="true"></i></span><div><h3>Profilul Google ținut la zi</h3><p>Actualizăm pozele, serviciile și programul, cu aceleași date ca pe site.</p></div></li>
+      <li><span class="vc-nr"><i class="fas fa-file-lines" aria-hidden="true"></i></span><div><h3>Un raport scurt, pe email</h3><p>Vezi unde apăreai luna trecută, unde apari acum, ce am lucrat și câte cereri ai primit.</p></div></li>
+    </ol>
+    <p class="vc-sub rv">În prima lună verificăm și dacă site-ul lasă să intre robotul de căutare al ChatGPT. Un site care îl blochează nu apare în răspunsurile lui, <a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener" style="color:var(--acc-deep);border-bottom:1px solid var(--acc)">conform OpenAI</a>.</p>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white" id="verificare" aria-labelledby="pf-h">
+  <div class="wrap">
+    <div class="pf rv">
+      <div class="pf__txt">
+        <h2 class="dd dd-md" id="pf-h">Îți arătăm gratuit <span class="acc">ce răspunde ChatGPT despre domeniul tău</span></h2>
+        <p>Punem cinci întrebări pe care le-ar pune clienții tăi și îți trimitem răspunsurile pe email, împreună cu ce am schimba prima dată pe site.</p>
+        <p>Și la Visience au ajuns clienți care ne-au găsit prin ChatGPT.</p>
+        <p class="pf__cine">Roman Vlad, Visience</p>
+      </div>
+      <form class="wpcf7-form pf__form" action="/contact.php" method="post" aria-label="Cere verificarea gratuită în ChatGPT" novalidate onsubmit="try{sessionStorage.setItem('v_verificare','1')}catch(e){}">
+        <input type="hidden" name="pagina" value="vizibilitate-chatgpt">
+        <p style="position:absolute;left:-9999px" aria-hidden="true"><label>Nu completa acest câmp: <input type="text" name="adresa-web" tabindex="-1" autocomplete="off"></label></p>
+        <label class="pf__l">Firma, site-ul, ce faci și în ce oraș
+          <textarea name="text-477" rows="3" maxlength="1500" placeholder="De exemplu: Mobila Ta, mobilata.ro, bucătării la comandă, Iași"></textarea>
+        </label>
+        <label class="pf__l">Emailul la care îți trimitem răspunsurile
+          <input type="email" name="your-email" autocomplete="email" maxlength="120" required>
+        </label>
+        <button class="btn btn-solid" type="submit">Trimite-mi verificarea</button>
+        <p class="pf__nota">Îți răspundem în scris. Folosim adresa doar pentru această cerere. <a href="/politica-de-confidentialitate/">Politica de confidențialitate</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream" id="pret">
+  <div class="wrap">
+    <div class="csi-head rv">
+      <h2 class="dd dd-lg">250 € pe lună, <span class="acc">pe minimum trei luni</span></h2>
+      <p class="body-lg" style="margin-top:14px">Prima perioadă costă 750 €. După ea continui de la o lună la alta sau te oprești, iar paginile rămân pe site-ul tău.</p>
+    </div>
+    <div class="csi-tbl csi-tbl--stack csi-tbl--text rv rv-d1">
+      <table>
+        <thead><tr><th>Ce cauți</th><th>Ce ți se potrivește</th></tr></thead>
+        <tbody>
+          <tr><td>Să apari în răspunsurile ChatGPT și pe Google, în orașul tău</td><td>Acest abonament, 250 € pe lună, pe minimum trei luni.</td></tr>
+          <tr><td>Poziții mai bune în Google la căutări cu multă concurență</td><td><a href="/optimizare-seo/">Strategia SEO</a>, 600 € pe lună, pe minimum șase luni, cu link building.</td></tr>
+          <tr><td>Cereri cât mai repede</td><td><a href="/google-meta-ads/">Reclame Google sau Meta</a>, 200 € pe lună pe platformă, plus bugetul de reclamă.</td></tr>
+          <tr><td>Un site pe care să publicăm paginile</td><td><a href="/creare-site-prezentare/">Site de prezentare</a>, de la 750 €.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-white">
+  <div class="wrap vc-doua">
+    <div class="rv">
+      <h2 class="dd dd-md">Merită dacă un singur client <span class="acc">acoperă cele trei luni</span></h2>
+      <p>Este cazul firmelor de acoperișuri, de construcții, de piscine sau de mobilă la comandă, unde o lucrare valorează mult mai mult de 750 €.</p>
+      <p>Dacă vinzi produse ieftine sau servicii de câteva zeci de lei, banii se recuperează greu. Îți spunem asta de la verificarea gratuită.</p>
+    </div>
+    <div class="rv rv-d1">
+      <h2 class="dd dd-md">Recomandarea <span class="acc">nu o poate garanta nimeni</span></h2>
+      <p>OpenAI scrie că în căutarea din ChatGPT <a href="https://help.openai.com/en/articles/9237897-chatgpt-search" target="_blank" rel="noopener" style="color:var(--acc-deep);border-bottom:1px solid var(--acc)">plasarea nu este garantată</a>. Răspunsurile se schimbă și de la o zi la alta.</p>
+      <p>De aceea repetăm aceleași întrebări în fiecare lună și îți arătăm rezultatul, chiar și când nu s-a schimbat nimic.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="csi-sec bg-cream2">
+  <div class="wrap">
+    <div class="csi-head center rv"><h2 class="dd dd-lg">Întrebări <span class="acc">frecvente</span></h2></div>
+    <div class="csi-faq rv">
+      <details>
+        <summary>Puteți garanta că ChatGPT îmi va recomanda firma?</summary>
+        <p>Nu. OpenAI scrie în documentația ei că plasarea nu este garantată, iar răspunsurile diferă de la o zi la alta. Noi răspundem de ce lucrăm în fiecare lună și îți arătăm rezultatul, chiar și când nu s-a schimbat nimic.</p>
+      </details>
+      <details>
+        <summary>Cât costă vizibilitatea în ChatGPT?</summary>
+        <p>La Visience costă 250 € pe lună, pe minimum trei luni, adică 750 € pentru prima perioadă. Visience nu este plătitoare de TVA, deci aceasta este suma de pe factură.</p>
+      </details>
+      <details>
+        <summary>Ce conține verificarea gratuită?</summary>
+        <p>Punem în ChatGPT cinci întrebări pe care le-ar pune clienții tăi și îți trimitem pe email răspunsurile, cu firmele care apar. Îți scriem și ce am schimba prima dată pe site. Nu te obligă la nimic.</p>
+      </details>
+      <details>
+        <summary>Am nevoie de un site?</summary>
+        <p>Da, pentru că paginile noi se publică pe site-ul tău. Dacă nu ai unul, un site de prezentare pornește de la 750 €.</p>
+      </details>
+      <details>
+        <summary>Prin ce diferă de strategia SEO de 600 € pe lună?</summary>
+        <p>Strategia SEO urmărește pozițiile din Google și conține analiza cuvintelor cheie, optimizarea continuă a site-ului și link building. Abonamentul de 250 € se ocupă de întrebările din ChatGPT, de două pagini pe lună și de profilul Google.</p>
+      </details>
+      <details>
+        <summary>Ce se întâmplă dacă mă opresc după trei luni?</summary>
+        <p>Paginile rămân pe site-ul tău, iar profilul Google rămâne al tău. Se opresc verificările, textele noi și raportul.</p>
+      </details>
+      <details>
+        <summary>Lucrați cu firme din toată țara?</summary>
+        <p>Da. Suntem din Iași, iar tot ce ține de acest serviciu se face online.</p>
+      </details>
+    </div>
+    <p class="vc-sub" style="text-align:center;margin-left:auto;margin-right:auto">ChatGPT este un produs OpenAI. Visience nu este afiliată cu OpenAI.</p>
+  </div>
+</section>
+</main>
+3:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$8"}}]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2ax81x8v0hmw7.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1_olv7kjqlise.css","precedence":"next"}]
+6:["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/0uashf6t79-q5.css","precedence":"next"}]
+7:["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]
+b:null
