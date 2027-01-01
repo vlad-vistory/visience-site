@@ -2,8 +2,8 @@
 7:I[97367,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
 8:"$Sreact.suspense"
 :HL["/_next/static/chunks/1_olv7kjqlise.css","style"]
-2:T20c7,{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://visience.ro/preturi/#service","name":"Servicii de marketing digital, web design și software","serviceType":"Agenție de marketing digital","provider":{"@id":"https://visience.ro/#organization"},"areaServed":[{"@type":"Country","name":"România"},{"@type":"City","name":"Iași"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Prețuri servicii Visience","itemListElement":[{"@type":"Offer","priceCurrency":"EUR","price":"500","itemOffered":{"@type":"Service","name":"Landing page de campanie"}},{"@type":"Offer","priceCurrency":"EUR","price":"500","itemOffered":{"@type":"Service","name":"Tur virtual 3D și randări, per apartament"}},{"@type":"Offer","priceCurrency":"EUR","price":"2500","itemOffered":{"@type":"Service","name":"Raport de validare comercială"}},{"@type":"Offer","priceCurrency":"EUR","price":"750","itemOffered":{"@type":"Service","name":"Site de prezentare"}},{"@type":"Offer","priceCurrency":"EUR","price":"1200","itemOffered":{"@type":"Service","name":"Website Standard"}},{"@type":"Offer","priceCurrency":"EUR","price":"2500","itemOffered":{"@type":"Service","name":"Website Premium"}},{"@type":"Offer","priceCurrency":"EUR","price":"1000","itemOffered":{"@type":"Service","name":"Magazin online WooCommerce"}},{"@type":"Offer","priceCurrency":"EUR","price":"3500","itemOffered":{"@type":"Service","name":"Magazin online Premium"}},{"@type":"Offer","priceCurrency":"EUR","price":"500","itemOffered":{"@type":"Service","name":"Logo profesional"}},{"@type":"Offer","priceCurrency":"EUR","price":"1200","itemOffered":{"@type":"Service","name":"Branding complet"}},{"@type":"Offer","priceCurrency":"EUR","price":"200","itemOffered":{"@type":"Service","name":"Management campanii Google Ads (lunar, oricâte campanii)"}},{"@type":"Offer","priceCurrency":"EUR","price":"200","itemOffered":{"@type":"Service","name":"Management campanii Meta Ads (lunar, oricâte campanii)"}},{"@type":"Offer","priceCurrency":"EUR","price":"200","itemOffered":{"@type":"Service","name":"Setup campanie și tracking"}},{"@type":"Offer","priceCurrency":"EUR","price":"100","itemOffered":{"@type":"Service","name":"Google Shopping"}},{"@type":"Offer","priceCurrency":"EUR","price":"200","itemOffered":{"@type":"Service","name":"Remarketing"}},{"@type":"Offer","priceCurrency":"EUR","price":"300","itemOffered":{"@type":"Service","name":"Automatizări"}},{"@type":"Offer","priceCurrency":"EUR","price":"200","itemOffered":{"@type":"Service","name":"Management social media (lunar)"}},{"@type":"Offer","priceCurrency":"EUR","price":"100","itemOffered":{"@type":"Service","name":"Research influenceri"}},{"@type":"Offer","priceCurrency":"EUR","price":"300","itemOffered":{"@type":"Service","name":"Automatizări email"}},{"@type":"Offer","priceCurrency":"EUR","price":"60","itemOffered":{"@type":"Service","name":"SEO tehnic (oră)"}},{"@type":"Offer","priceCurrency":"EUR","price":"600","itemOffered":{"@type":"Service","name":"Strategie SEO lunară"}},{"@type":"Offer","priceCurrency":"EUR","price":"1000","itemOffered":{"@type":"Service","name":"Strategie de marketing pe 2 ani"}},{"@type":"Offer","priceCurrency":"EUR","price":"60","itemOffered":{"@type":"Service","name":"Dezvoltare software (oră)"}}]}},{"@type":"FAQPage","@id":"https://visience.ro/preturi/#faq","mainEntity":[{"@type":"Question","name":"Cât costă un site de prezentare?","acceptedAnswer":{"@type":"Answer","text":"Un site de prezentare de până la 6 pagini costă 750€, pachetul Standard 1.200€, iar Premium 2.500€+. Un landing page de campanie costă 500€. La fiecare se adaugă 15€ domeniul și 85€/an găzduirea."}},{"@type":"Question","name":"Cât costă un magazin online?","acceptedAnswer":{"@type":"Answer","text":"Un magazin online pe WooCommerce costă de la 1.000€ pentru pachetul Basic, 1.800€ pentru Standard și 3.500€ pentru Premium, cu integrări complete de plată (card, transfer, ramburs) și curierat. Costuri suplimentare: 15€ domeniu și 85€/an găzduire."}},{"@type":"Question","name":"Cât costă un website specializat (anunțuri, imobiliare, auto, cursuri)?","acceptedAnswer":{"@type":"Answer","text":"Platformele specializate — site de anunțuri, portal imobiliar, marketplace auto sau platformă de cursuri online — pornesc de la 1.200€ pentru pachetul Standard. Funcționalitățile de tip marketplace sau monetizare prin Google AdSense se adaugă de la 200€ la 500€."}},{"@type":"Question","name":"Cât costă un logo profesional?","acceptedAnswer":{"@type":"Answer","text":"Pentru o identitate vizuală completă oferim branding cu BrandBook, paletă, animație logo și materiale, la 1.200€ (Standard) și 2.500€ (Premium). Dacă ai nevoie doar de logo, pachetul Logo Basic pornește de la 500€ și include mai multe propuneri, revizii și toate formatele de fișiere."}},{"@type":"Question","name":"Cât costă design grafic personalizat?","acceptedAnswer":{"@type":"Answer","text":"Materialele grafice se lucrează la pachet: un pachet de print (flyere, broșuri, afișe, bannere) pornește de la 500€ și include ilustrații și copywriting. Pentru proiecte custom sau cereri punctuale, tariful orar este de 50€/oră."}},{"@type":"Question","name":"Cât costă o campanie Google Ads?","acceptedAnswer":{"@type":"Answer","text":"Managementul campaniilor costă 200€ pe lună pentru Google Ads și 200€ pe lună pentru Meta (Facebook și Instagram), oricâte campanii pe fiecare platformă, cu un angajament minim de 3 luni. Pe amândouă, 400€ pe lună. Setup-ul inițial de campanie și tracking (cont, pixel, conversii, GA4) costă 200€ o singură dată și e gratuit la un contract pe 12 luni. Remarketingul costă 200€, automatizările 300€ pe secvență, iar Google Shopping 100€. Bugetul de publicitate plătit platformelor este separat de costul de management."}},{"@type":"Question","name":"Cât costă gestionarea rețelelor sociale?","acceptedAnswer":{"@type":"Answer","text":"Strategia de social media (analiză public, calendar editorial 12 luni) costă 300€ o singură dată. Pachetele de postări organice pornesc de la 200€/lună (Start, 8 postări), 450€/lună (15 postări), iar managementul complet de la 700€/lună."}},{"@type":"Question","name":"Cât costă un research de influenceri?","acceptedAnswer":{"@type":"Answer","text":"Un raport complet de research influenceri costă 100€ și include lista de influenceri relevanți, prețurile lor pentru postări și story-uri, statistici de audiență, rata de engagement și recomandări de relevanță pentru brandul tău."}},{"@type":"Question","name":"Cât costă un newsletter profesional?","acceptedAnswer":{"@type":"Answer","text":"Email marketingul se lucrează în două formule: automatizările (onboarding, fidelizare, coș abandonat) pornesc de la 300€ per secvență, iar managementul lunar al campaniilor — newslettere, segmentare, rapoarte — costă 300€/lună."}},{"@type":"Question","name":"Cât costă optimizarea SEO?","acceptedAnswer":{"@type":"Answer","text":"SEO-ul tehnic se tarifează cu 60€/oră, strategia SEO completă (on-page și off-page) costă 600€/lună cu un angajament minim de 6 luni, iar SEO-ul pentru magazine online pornește de la 1.500€. La acestea se pot adăuga servicii de link building extern."}},{"@type":"Question","name":"Cât costă o strategie de marketing?","acceptedAnswer":{"@type":"Answer","text":"O strategie de marketing personalizată pe 2 ani (analiză SWOT, buyer personas, obiective SMART, calendar de conținut și buget) costă de la 1.000€. Optimizarea prezenței online (Google Business, social media) costă 300€, iar campaniile de concursuri și fidelizare 500€/campanie."}},{"@type":"Question","name":"Cât costă dezvoltarea de software?","acceptedAnswer":{"@type":"Answer","text":"Serviciile de software și IT — consultanță, software custom (ERP, CRM), aplicații mobile, cloud, AI, DevOps și automatizare RPA — se tarifează cu 60€/oră. Prețul final se stabilește după o analiză inițială gratuită a nevoilor și complexității proiectului."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Prețuri","item":"https://visience.ro/preturi/"}]}]}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4"],"$L5"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"lD_GuJhxJ9kJTJ1VFO6v-"}
-6:T16a50,<style>
+2:T20c7,{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://visience.ro/preturi/#service","name":"Servicii de marketing digital, web design și software","serviceType":"Agenție de marketing digital","provider":{"@id":"https://visience.ro/#organization"},"areaServed":[{"@type":"Country","name":"România"},{"@type":"City","name":"Iași"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Prețuri servicii Visience","itemListElement":[{"@type":"Offer","priceCurrency":"EUR","price":"500","itemOffered":{"@type":"Service","name":"Landing page de campanie"}},{"@type":"Offer","priceCurrency":"EUR","price":"500","itemOffered":{"@type":"Service","name":"Tur virtual 3D și randări, per apartament"}},{"@type":"Offer","priceCurrency":"EUR","price":"2500","itemOffered":{"@type":"Service","name":"Raport de validare comercială"}},{"@type":"Offer","priceCurrency":"EUR","price":"750","itemOffered":{"@type":"Service","name":"Site de prezentare"}},{"@type":"Offer","priceCurrency":"EUR","price":"1200","itemOffered":{"@type":"Service","name":"Website Standard"}},{"@type":"Offer","priceCurrency":"EUR","price":"2500","itemOffered":{"@type":"Service","name":"Website Premium"}},{"@type":"Offer","priceCurrency":"EUR","price":"1000","itemOffered":{"@type":"Service","name":"Magazin online WooCommerce"}},{"@type":"Offer","priceCurrency":"EUR","price":"3500","itemOffered":{"@type":"Service","name":"Magazin online Premium"}},{"@type":"Offer","priceCurrency":"EUR","price":"500","itemOffered":{"@type":"Service","name":"Logo profesional"}},{"@type":"Offer","priceCurrency":"EUR","price":"1200","itemOffered":{"@type":"Service","name":"Branding complet"}},{"@type":"Offer","priceCurrency":"EUR","price":"200","itemOffered":{"@type":"Service","name":"Management campanii Google Ads (lunar, oricâte campanii)"}},{"@type":"Offer","priceCurrency":"EUR","price":"200","itemOffered":{"@type":"Service","name":"Management campanii Meta Ads (lunar, oricâte campanii)"}},{"@type":"Offer","priceCurrency":"EUR","price":"200","itemOffered":{"@type":"Service","name":"Setup campanie și tracking"}},{"@type":"Offer","priceCurrency":"EUR","price":"100","itemOffered":{"@type":"Service","name":"Google Shopping"}},{"@type":"Offer","priceCurrency":"EUR","price":"200","itemOffered":{"@type":"Service","name":"Remarketing"}},{"@type":"Offer","priceCurrency":"EUR","price":"300","itemOffered":{"@type":"Service","name":"Automatizări"}},{"@type":"Offer","priceCurrency":"EUR","price":"200","itemOffered":{"@type":"Service","name":"Management social media (lunar)"}},{"@type":"Offer","priceCurrency":"EUR","price":"100","itemOffered":{"@type":"Service","name":"Research influenceri"}},{"@type":"Offer","priceCurrency":"EUR","price":"300","itemOffered":{"@type":"Service","name":"Automatizări email"}},{"@type":"Offer","priceCurrency":"EUR","price":"60","itemOffered":{"@type":"Service","name":"SEO tehnic (oră)"}},{"@type":"Offer","priceCurrency":"EUR","price":"600","itemOffered":{"@type":"Service","name":"Strategie SEO lunară"}},{"@type":"Offer","priceCurrency":"EUR","price":"1000","itemOffered":{"@type":"Service","name":"Strategie de marketing pe 2 ani"}},{"@type":"Offer","priceCurrency":"EUR","price":"60","itemOffered":{"@type":"Service","name":"Dezvoltare software (oră)"}}]}},{"@type":"FAQPage","@id":"https://visience.ro/preturi/#faq","mainEntity":[{"@type":"Question","name":"Cât costă un site de prezentare?","acceptedAnswer":{"@type":"Answer","text":"Un site de prezentare de până la 6 pagini costă 750€, pachetul Standard 1.200€, iar Premium 2.500€+. Un landing page de campanie costă 500€. La fiecare se adaugă 15€ domeniul și 85€/an găzduirea."}},{"@type":"Question","name":"Cât costă un magazin online?","acceptedAnswer":{"@type":"Answer","text":"Un magazin online pe WooCommerce costă de la 1.000€ pentru pachetul Basic, 1.800€ pentru Standard și 3.500€ pentru Premium, cu integrări complete de plată (card, transfer, ramburs) și curierat. Costuri suplimentare: 15€ domeniu și 85€/an găzduire."}},{"@type":"Question","name":"Cât costă un website specializat (anunțuri, imobiliare, auto, cursuri)?","acceptedAnswer":{"@type":"Answer","text":"Platformele specializate — site de anunțuri, portal imobiliar, marketplace auto sau platformă de cursuri online — pornesc de la 1.200€ pentru pachetul Standard. Funcționalitățile de tip marketplace sau monetizare prin Google AdSense se adaugă de la 200€ la 500€."}},{"@type":"Question","name":"Cât costă un logo profesional?","acceptedAnswer":{"@type":"Answer","text":"Pentru o identitate vizuală completă oferim branding cu BrandBook, paletă, animație logo și materiale, la 1.200€ (Standard) și 2.500€ (Premium). Dacă ai nevoie doar de logo, pachetul Logo Basic pornește de la 500€ și include mai multe propuneri, revizii și toate formatele de fișiere."}},{"@type":"Question","name":"Cât costă design grafic personalizat?","acceptedAnswer":{"@type":"Answer","text":"Materialele grafice se lucrează la pachet: un pachet de print (flyere, broșuri, afișe, bannere) pornește de la 500€ și include ilustrații și copywriting. Pentru proiecte custom sau cereri punctuale, tariful orar este de 50€/oră."}},{"@type":"Question","name":"Cât costă o campanie Google Ads?","acceptedAnswer":{"@type":"Answer","text":"Managementul campaniilor costă 200€ pe lună pentru Google Ads și 200€ pe lună pentru Meta (Facebook și Instagram), oricâte campanii pe fiecare platformă, cu un angajament minim de 3 luni. Pe amândouă, 400€ pe lună. Setup-ul inițial de campanie și tracking (cont, pixel, conversii, GA4) costă 200€ o singură dată și e gratuit la un contract pe 12 luni. Remarketingul costă 200€, automatizările 300€ pe secvență, iar Google Shopping 100€. Bugetul de publicitate plătit platformelor este separat de costul de management."}},{"@type":"Question","name":"Cât costă gestionarea rețelelor sociale?","acceptedAnswer":{"@type":"Answer","text":"Strategia de social media (analiză public, calendar editorial 12 luni) costă 300€ o singură dată. Pachetele de postări organice pornesc de la 200€/lună (Start, 8 postări), 450€/lună (15 postări), iar managementul complet de la 700€/lună."}},{"@type":"Question","name":"Cât costă un research de influenceri?","acceptedAnswer":{"@type":"Answer","text":"Un raport complet de research influenceri costă 100€ și include lista de influenceri relevanți, prețurile lor pentru postări și story-uri, statistici de audiență, rata de engagement și recomandări de relevanță pentru brandul tău."}},{"@type":"Question","name":"Cât costă un newsletter profesional?","acceptedAnswer":{"@type":"Answer","text":"Email marketingul se lucrează în două formule: automatizările (onboarding, fidelizare, coș abandonat) pornesc de la 300€ per secvență, iar managementul lunar al campaniilor — newslettere, segmentare, rapoarte — costă 300€/lună."}},{"@type":"Question","name":"Cât costă optimizarea SEO?","acceptedAnswer":{"@type":"Answer","text":"SEO-ul tehnic se tarifează cu 60€/oră, strategia SEO completă (on-page și off-page) costă 600€/lună cu un angajament minim de 6 luni, iar SEO-ul pentru magazine online pornește de la 1.500€. La acestea se pot adăuga servicii de link building extern."}},{"@type":"Question","name":"Cât costă o strategie de marketing?","acceptedAnswer":{"@type":"Answer","text":"O strategie de marketing personalizată pe 2 ani (analiză SWOT, buyer personas, obiective SMART, calendar de conținut și buget) costă de la 1.000€. Optimizarea prezenței online (Google Business, social media) costă 300€, iar campaniile de concursuri și fidelizare 500€/campanie."}},{"@type":"Question","name":"Cât costă dezvoltarea de software?","acceptedAnswer":{"@type":"Answer","text":"Serviciile de software și IT — consultanță, software custom (ERP, CRM), aplicații mobile, cloud, AI, DevOps și automatizare RPA — se tarifează cu 60€/oră. Prețul final se stabilește după o analiză inițială gratuită a nevoilor și complexității proiectului."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Prețuri","item":"https://visience.ro/preturi/"}]}]}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4"],"$L5"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Zi7Ezm7Lb19TqQrYlStBo"}
+6:T17cd5,<style>
 .pr-hero {
   position: relative;
   padding: calc(var(--nav-h) + 90px) 0 80px;
@@ -654,7 +654,7 @@
       <strong>Website Avansat</strong> — preț la cerere, în funcție de complexitatea proiectului. Costuri suplimentare: <strong>15€</strong> domeniu, <strong>85€/an</strong> găzduire.
       <br><a href="/cine-iti-face-site-ul/" style="color:var(--acc-deep);border-bottom:1px solid var(--acc)">Vezi într-un tabel ce intră în fiecare variantă și cum se compară cu un freelancer, cu Wix sau cu o agenție mare</a>.
     </p>
-
+    <p class="gar-nota">Timp de 12 luni de la predare, reparăm gratuit orice nu funcționează cum a fost livrat. Dacă întârziem din vina noastră, scădem 5% din preț pe săptămână, cel mult 20%. <a href="#garantii">Vezi condițiile</a></p>
   </div>
 </section>
 
@@ -732,7 +732,7 @@
     <p class="pr-seo-intro rv rv-d2" style="margin-top:36px;text-align:center;font-size:14px">
       <strong>Magazin Avansat</strong> — preț la cerere, în funcție de complexitate. Adăugarea de produse se negociază separat. Costuri suplimentare: <strong>15€</strong> domeniu + <strong>85€/an</strong> găzduire.
     </p>
-
+    <p class="gar-nota">Timp de 12 luni de la predare, reparăm gratuit orice nu funcționează cum a fost livrat. Dacă întârziem din vina noastră, scădem 5% din preț pe săptămână, cel mult 20%. <a href="#garantii">Vezi condițiile</a></p>
   </div>
 </section>
 
@@ -943,6 +943,7 @@
       </div>
 
     </div>
+    <p class="gar-nota">Dacă nu îți place nicio propunere de logo din primul set, facem gratuit încă un set, o singură dată. <a href="#garantii">Vezi condițiile</a></p>
   </div>
 </section>
 
@@ -1064,6 +1065,7 @@
       </div>
 
     </div>
+    <p class="gar-nota">Dacă după șase luni de campanii nu am ajuns la numărul de cereri stabilit împreună, lucrăm gratuit încă o lună, cel mult două. <a href="#garantii">Vezi condițiile</a></p>
   </div>
 </section>
 
@@ -1147,6 +1149,7 @@
       </div>
 
     </div>
+    <p class="gar-nota">Dacă lipsește o postare din luna plătită, o facem luna următoare și mai adăugăm una gratuit. <a href="#garantii">Vezi condițiile</a></p>
   </div>
 </section>
 
@@ -1352,7 +1355,7 @@
       DA 30–50 → 20–50€ · DA 50–70 → 50–100€ · DA 70+ → 100–200€.
       Acest cost se adaugă la tariful de creare articol.
     </p>
-
+    <p class="gar-nota">Dacă după șase luni de strategie SEO clickurile din Google nu au crescut, lucrăm o lună gratuit. <a href="#garantii">Vezi condițiile</a></p>
   </div>
 </section>
 
@@ -1645,6 +1648,56 @@
       </div>
     </div>
 
+  </div>
+</section>
+
+
+<section class="gar" id="garantii" aria-labelledby="gar-h">
+  <div class="wrap">
+    <h2 class="dd dd-md" id="gar-h">Ce garantăm <span class="acc">la fiecare serviciu</span></h2>
+    <div class="gar__l">
+      <div class="gar__r">
+        <h3>Reclame Google și Meta</h3>
+        <div><p class="gar__p">Dacă după șase luni de campanii nu am ajuns la numărul de cereri stabilit împreună, administrăm campaniile gratuit încă o lună. Dacă nici atunci nu ajungem, mai lucrăm gratuit o lună.</p><ul class="gar__c">
+          <li>Se aplică atunci când lucrăm împreună cel puțin șase luni. Minimul de colaborare rămâne de 3 luni.</li>
+          <li>Numărul de cereri îl stabilim în scris după prima lună, din datele campaniilor. Numărăm formularele, apelurile și mesajele.</li>
+          <li>Bugetul de reclamă îl plătești în continuare, cel puțin 500€ pe lună, și în lunile gratuite.</li>
+          <li>Răspunzi la cereri în cel mult o zi lucrătoare.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>SEO</h3>
+        <div><p class="gar__p">Dacă după șase luni de strategie SEO clickurile din Google nu au crescut, lucrăm o lună gratuit.</p><ul class="gar__c">
+          <li>Comparăm, în Google Search Console, ultimele 28 de zile cu cele 28 de zile dinaintea începerii.</li>
+          <li>Avem acces la site și la Search Console pe toată perioada, iar recomandările tehnice ajung pe site.</li>
+          <li>Poziția exactă o decide Google. Noi urmărim creșterea clickurilor.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>Site și magazin online</h3>
+        <div><p class="gar__p">Timp de 12 luni de la predare, reparăm gratuit orice nu funcționează cum a fost livrat. Dacă întârziem din vina noastră, scădem 5% din prețul site-ului pentru fiecare săptămână de întârziere, cel mult 20%.</p><ul class="gar__c">
+          <li>Termenul de predare e cel scris în ofertă și curge de când avem avansul și toate materialele de la tine.</li>
+          <li>Sunt acoperite paginile, formularele, butoanele și afișarea pe telefon și pe calculator. La magazin, garanția acoperă și coșul, și plata.</li>
+          <li>Textele noi, funcțiile noi și reparațiile după modificări făcute de altcineva se plătesc separat.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>Logo și branding</h3>
+        <div><p class="gar__p">Dacă nu îți place nicio propunere de logo din primul set, facem gratuit încă un set, o singură dată.</p><ul class="gar__c">
+          <li>Ne scrii ce nu ți se potrivește, ca al doilea set să plece de la observațiile tale.</li>
+          <li>Al doilea set are tot atâtea propuneri ca primul.</li>
+          <li>Reviziile incluse în preț îți rămân toate.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>Social media</h3>
+        <div><p class="gar__p">Dacă lipsește o postare din luna plătită, o facem luna următoare și mai adăugăm una gratuit.</p><ul class="gar__c">
+          <li>Numărăm postările din planul lunar pe care l-ai aprobat.</li>
+          <li>Postările amânate pentru că așteptăm aprobarea sau materialele tale se mută în luna următoare, fără postare în plus.</li>
+        </ul></div>
+      </div>
+    </div>
+    <p class="gar__t">Condițiile complete sunt în <a href="/termeni-si-conditii/#garantii">Termeni și condiții</a>.</p>
   </div>
 </section>
 

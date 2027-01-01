@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 9:I[68027,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default",1]
-:HL["/_next/static/chunks/2qrhqmk2kj_qw.css","style"]
+:HL["/_next/static/chunks/3d-hozvqk_jgn.css","style"]
 :HL["/_next/static/media/0da9c7f357bd9d4d-s.p.1975l3y3401x_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/2094fb60fd9c8287-s.p.3qxy1tqak831c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/47fe1b7cd6e6ed85-s.p.3bh2vc0w-r-ll.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -34,7 +34,7 @@
   if(p)apply(!!p.a,!!p.m);
   gtag('js',new Date());gtag('config','GT-MJWWD7S8');
   var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=GT-MJWWD7S8';var f=document.getElementsByTagName('script')[0];f.parentNode.insertBefore(s,f);
-})();0:{"P":null,"c":["","preturi",""],"q":"","i":false,"f":[[["",{"children":["preturi",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1nkb4arw-z71x.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/24ag4weogx3og.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"poppins_4a4fd412-module__BJHxKW__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","as":"style","href":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css';document.head.appendChild(l);})();"}}],["$","noscript",null,{"children":"$2"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{},null,false,null]},null,false,"$@7"]},null,false,null],"$L8",false]],"m":"$undefined","G":["$9",["$La"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"lD_GuJhxJ9kJTJ1VFO6v-"}
+})();0:{"P":null,"c":["","preturi",""],"q":"","i":false,"f":[[["",{"children":["preturi",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3d-hozvqk_jgn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1nkb4arw-z71x.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/24ag4weogx3og.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"poppins_4a4fd412-module__BJHxKW__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","as":"style","href":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css';document.head.appendChild(l);})();"}}],["$","noscript",null,{"children":"$2"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{},null,false,null]},null,false,"$@7"]},null,false,null],"$L8",false]],"m":"$undefined","G":["$9",["$La"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Zi7Ezm7Lb19TqQrYlStBo"}
 c:I[36621,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 17:I[39756,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 18:I[37457,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
@@ -123,7 +123,7 @@ b:T698,{"@context":"https://schema.org","@graph":[{"@type":["Organization","Loca
     </div>
   </div>
 </nav>
-e:T2292,<footer class="footer" role="contentinfo">
+e:T22d0,<footer class="footer" role="contentinfo">
   <div class="wrap">
 
     <div class="footer__grid">
@@ -245,6 +245,7 @@ e:T2292,<footer class="footer" role="contentinfo">
       <nav aria-label="Legal">
         <div class="footer__col-title">Legal &amp; GDPR</div>
         <ul class="footer__links">
+          <li><a href="/preturi/#garantii">Garanții</a></li>
           <li><a href="/termeni-si-conditii/">Termeni și Condiții</a></li>
           <li><a href="/politica-de-confidentialitate/">Politică Confidențialitate</a></li>
           <li><a href="/politica-cookies/">Politică Cookies</a></li>
@@ -348,7 +349,7 @@ f:Tf55,<header class="nav" id="nav" role="banner">
     </div>
   </div>
 </nav>
-10:T1a33,<footer class="footer" role="contentinfo">
+10:T1a75,<footer class="footer" role="contentinfo">
   <div class="wrap">
 
     <div class="footer__grid">
@@ -440,6 +441,7 @@ f:Tf55,<header class="nav" id="nav" role="banner">
       <nav aria-label="Legal">
         <div class="footer__col-title">Legal &amp; GDPR</div>
         <ul class="footer__links">
+          <li><a href="/en/pricing/#garantii">Guarantees</a></li>
           <li><a href="/en/terms/">Terms &amp; conditions</a></li>
           <li><a href="/en/privacy/">Privacy policy</a></li>
           <li><a href="/en/cookies/">Cookie policy</a></li>
@@ -542,7 +544,7 @@ f:Tf55,<header class="nav" id="nav" role="banner">
     </div>
   </div>
 </nav>
-12:T1afa,<footer class="footer" role="contentinfo">
+12:T1b3a,<footer class="footer" role="contentinfo">
   <div class="wrap">
 
     <div class="footer__grid">
@@ -634,6 +636,7 @@ f:Tf55,<header class="nav" id="nav" role="banner">
       <nav aria-label="Mentions légales">
         <div class="footer__col-title">Mentions légales &amp; RGPD</div>
         <ul class="footer__links">
+          <li><a href="/fr/tarifs/#garantii">Garanties</a></li>
           <li><a href="/fr/conditions-generales/">Conditions générales</a></li>
           <li><a href="/fr/confidentialite/">Politique de confidentialité</a></li>
           <li><a href="/fr/cookies/">Politique de cookies</a></li>
@@ -696,14 +699,14 @@ f:Tf55,<header class="nav" id="nav" role="banner">
 1d:[]
 7:"$W1d"
 8:["$","$1","h",{"children":[null,["$","$L1e",null,{"children":"$L1f"}],["$","div",null,{"hidden":true,"children":["$","$L20",null,{"children":["$","$21",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3d-hozvqk_jgn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 23:I[27961,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 24:I[11015,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 26:I[97367,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
 14:["$","$L17",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L18",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]
 15:["$","$L23",null,{}]
 16:["$","$L24",null,{}]
-25:T16a50,<style>
+25:T17cd5,<style>
 .pr-hero {
   position: relative;
   padding: calc(var(--nav-h) + 90px) 0 80px;
@@ -1354,7 +1357,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw
       <strong>Website Avansat</strong> — preț la cerere, în funcție de complexitatea proiectului. Costuri suplimentare: <strong>15€</strong> domeniu, <strong>85€/an</strong> găzduire.
       <br><a href="/cine-iti-face-site-ul/" style="color:var(--acc-deep);border-bottom:1px solid var(--acc)">Vezi într-un tabel ce intră în fiecare variantă și cum se compară cu un freelancer, cu Wix sau cu o agenție mare</a>.
     </p>
-
+    <p class="gar-nota">Timp de 12 luni de la predare, reparăm gratuit orice nu funcționează cum a fost livrat. Dacă întârziem din vina noastră, scădem 5% din preț pe săptămână, cel mult 20%. <a href="#garantii">Vezi condițiile</a></p>
   </div>
 </section>
 
@@ -1432,7 +1435,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw
     <p class="pr-seo-intro rv rv-d2" style="margin-top:36px;text-align:center;font-size:14px">
       <strong>Magazin Avansat</strong> — preț la cerere, în funcție de complexitate. Adăugarea de produse se negociază separat. Costuri suplimentare: <strong>15€</strong> domeniu + <strong>85€/an</strong> găzduire.
     </p>
-
+    <p class="gar-nota">Timp de 12 luni de la predare, reparăm gratuit orice nu funcționează cum a fost livrat. Dacă întârziem din vina noastră, scădem 5% din preț pe săptămână, cel mult 20%. <a href="#garantii">Vezi condițiile</a></p>
   </div>
 </section>
 
@@ -1643,6 +1646,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw
       </div>
 
     </div>
+    <p class="gar-nota">Dacă nu îți place nicio propunere de logo din primul set, facem gratuit încă un set, o singură dată. <a href="#garantii">Vezi condițiile</a></p>
   </div>
 </section>
 
@@ -1764,6 +1768,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw
       </div>
 
     </div>
+    <p class="gar-nota">Dacă după șase luni de campanii nu am ajuns la numărul de cereri stabilit împreună, lucrăm gratuit încă o lună, cel mult două. <a href="#garantii">Vezi condițiile</a></p>
   </div>
 </section>
 
@@ -1847,6 +1852,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw
       </div>
 
     </div>
+    <p class="gar-nota">Dacă lipsește o postare din luna plătită, o facem luna următoare și mai adăugăm una gratuit. <a href="#garantii">Vezi condițiile</a></p>
   </div>
 </section>
 
@@ -2052,7 +2058,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw
       DA 30–50 → 20–50€ · DA 50–70 → 50–100€ · DA 70+ → 100–200€.
       Acest cost se adaugă la tariful de creare articol.
     </p>
-
+    <p class="gar-nota">Dacă după șase luni de strategie SEO clickurile din Google nu au crescut, lucrăm o lună gratuit. <a href="#garantii">Vezi condițiile</a></p>
   </div>
 </section>
 
@@ -2345,6 +2351,56 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw
       </div>
     </div>
 
+  </div>
+</section>
+
+
+<section class="gar" id="garantii" aria-labelledby="gar-h">
+  <div class="wrap">
+    <h2 class="dd dd-md" id="gar-h">Ce garantăm <span class="acc">la fiecare serviciu</span></h2>
+    <div class="gar__l">
+      <div class="gar__r">
+        <h3>Reclame Google și Meta</h3>
+        <div><p class="gar__p">Dacă după șase luni de campanii nu am ajuns la numărul de cereri stabilit împreună, administrăm campaniile gratuit încă o lună. Dacă nici atunci nu ajungem, mai lucrăm gratuit o lună.</p><ul class="gar__c">
+          <li>Se aplică atunci când lucrăm împreună cel puțin șase luni. Minimul de colaborare rămâne de 3 luni.</li>
+          <li>Numărul de cereri îl stabilim în scris după prima lună, din datele campaniilor. Numărăm formularele, apelurile și mesajele.</li>
+          <li>Bugetul de reclamă îl plătești în continuare, cel puțin 500€ pe lună, și în lunile gratuite.</li>
+          <li>Răspunzi la cereri în cel mult o zi lucrătoare.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>SEO</h3>
+        <div><p class="gar__p">Dacă după șase luni de strategie SEO clickurile din Google nu au crescut, lucrăm o lună gratuit.</p><ul class="gar__c">
+          <li>Comparăm, în Google Search Console, ultimele 28 de zile cu cele 28 de zile dinaintea începerii.</li>
+          <li>Avem acces la site și la Search Console pe toată perioada, iar recomandările tehnice ajung pe site.</li>
+          <li>Poziția exactă o decide Google. Noi urmărim creșterea clickurilor.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>Site și magazin online</h3>
+        <div><p class="gar__p">Timp de 12 luni de la predare, reparăm gratuit orice nu funcționează cum a fost livrat. Dacă întârziem din vina noastră, scădem 5% din prețul site-ului pentru fiecare săptămână de întârziere, cel mult 20%.</p><ul class="gar__c">
+          <li>Termenul de predare e cel scris în ofertă și curge de când avem avansul și toate materialele de la tine.</li>
+          <li>Sunt acoperite paginile, formularele, butoanele și afișarea pe telefon și pe calculator. La magazin, garanția acoperă și coșul, și plata.</li>
+          <li>Textele noi, funcțiile noi și reparațiile după modificări făcute de altcineva se plătesc separat.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>Logo și branding</h3>
+        <div><p class="gar__p">Dacă nu îți place nicio propunere de logo din primul set, facem gratuit încă un set, o singură dată.</p><ul class="gar__c">
+          <li>Ne scrii ce nu ți se potrivește, ca al doilea set să plece de la observațiile tale.</li>
+          <li>Al doilea set are tot atâtea propuneri ca primul.</li>
+          <li>Reviziile incluse în preț îți rămân toate.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>Social media</h3>
+        <div><p class="gar__p">Dacă lipsește o postare din luna plătită, o facem luna următoare și mai adăugăm una gratuit.</p><ul class="gar__c">
+          <li>Numărăm postările din planul lunar pe care l-ai aprobat.</li>
+          <li>Postările amânate pentru că așteptăm aprobarea sau materialele tale se mută în luna următoare, fără postare în plus.</li>
+        </ul></div>
+      </div>
+    </div>
+    <p class="gar__t">Condițiile complete sunt în <a href="/termeni-si-conditii/#garantii">Termeni și condiții</a>.</p>
   </div>
 </section>
 

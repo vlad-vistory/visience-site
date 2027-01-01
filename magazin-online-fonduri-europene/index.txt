@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 9:I[68027,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default",1]
-:HL["/_next/static/chunks/2qrhqmk2kj_qw.css","style"]
+:HL["/_next/static/chunks/3d-hozvqk_jgn.css","style"]
 :HL["/_next/static/media/0da9c7f357bd9d4d-s.p.1975l3y3401x_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/2094fb60fd9c8287-s.p.3qxy1tqak831c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/47fe1b7cd6e6ed85-s.p.3bh2vc0w-r-ll.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -34,7 +34,7 @@
   if(p)apply(!!p.a,!!p.m);
   gtag('js',new Date());gtag('config','GT-MJWWD7S8');
   var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=GT-MJWWD7S8';var f=document.getElementsByTagName('script')[0];f.parentNode.insertBefore(s,f);
-})();0:{"P":null,"c":["","magazin-online-fonduri-europene",""],"q":"","i":false,"f":[[["",{"children":["magazin-online-fonduri-europene",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1nkb4arw-z71x.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/24ag4weogx3og.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"poppins_4a4fd412-module__BJHxKW__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","as":"style","href":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css';document.head.appendChild(l);})();"}}],["$","noscript",null,{"children":"$2"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{},null,false,null]},null,false,"$@7"]},null,false,null],"$L8",false]],"m":"$undefined","G":["$9",["$La"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"lD_GuJhxJ9kJTJ1VFO6v-"}
+})();0:{"P":null,"c":["","magazin-online-fonduri-europene",""],"q":"","i":false,"f":[[["",{"children":["magazin-online-fonduri-europene",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3d-hozvqk_jgn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1nkb4arw-z71x.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/24ag4weogx3og.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"poppins_4a4fd412-module__BJHxKW__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","as":"style","href":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css';document.head.appendChild(l);})();"}}],["$","noscript",null,{"children":"$2"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{},null,false,null]},null,false,"$@7"]},null,false,null],"$L8",false]],"m":"$undefined","G":["$9",["$La"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Zi7Ezm7Lb19TqQrYlStBo"}
 c:I[36621,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 17:I[39756,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 18:I[37457,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
@@ -123,7 +123,7 @@ b:T698,{"@context":"https://schema.org","@graph":[{"@type":["Organization","Loca
     </div>
   </div>
 </nav>
-e:T2292,<footer class="footer" role="contentinfo">
+e:T22d0,<footer class="footer" role="contentinfo">
   <div class="wrap">
 
     <div class="footer__grid">
@@ -245,6 +245,7 @@ e:T2292,<footer class="footer" role="contentinfo">
       <nav aria-label="Legal">
         <div class="footer__col-title">Legal &amp; GDPR</div>
         <ul class="footer__links">
+          <li><a href="/preturi/#garantii">Garanții</a></li>
           <li><a href="/termeni-si-conditii/">Termeni și Condiții</a></li>
           <li><a href="/politica-de-confidentialitate/">Politică Confidențialitate</a></li>
           <li><a href="/politica-cookies/">Politică Cookies</a></li>
@@ -348,7 +349,7 @@ f:Tf55,<header class="nav" id="nav" role="banner">
     </div>
   </div>
 </nav>
-10:T1a33,<footer class="footer" role="contentinfo">
+10:T1a75,<footer class="footer" role="contentinfo">
   <div class="wrap">
 
     <div class="footer__grid">
@@ -440,6 +441,7 @@ f:Tf55,<header class="nav" id="nav" role="banner">
       <nav aria-label="Legal">
         <div class="footer__col-title">Legal &amp; GDPR</div>
         <ul class="footer__links">
+          <li><a href="/en/pricing/#garantii">Guarantees</a></li>
           <li><a href="/en/terms/">Terms &amp; conditions</a></li>
           <li><a href="/en/privacy/">Privacy policy</a></li>
           <li><a href="/en/cookies/">Cookie policy</a></li>
@@ -542,7 +544,7 @@ f:Tf55,<header class="nav" id="nav" role="banner">
     </div>
   </div>
 </nav>
-12:T1afa,<footer class="footer" role="contentinfo">
+12:T1b3a,<footer class="footer" role="contentinfo">
   <div class="wrap">
 
     <div class="footer__grid">
@@ -634,6 +636,7 @@ f:Tf55,<header class="nav" id="nav" role="banner">
       <nav aria-label="Mentions légales">
         <div class="footer__col-title">Mentions légales &amp; RGPD</div>
         <ul class="footer__links">
+          <li><a href="/fr/tarifs/#garantii">Garanties</a></li>
           <li><a href="/fr/conditions-generales/">Conditions générales</a></li>
           <li><a href="/fr/confidentialite/">Politique de confidentialité</a></li>
           <li><a href="/fr/cookies/">Politique de cookies</a></li>
@@ -696,7 +699,7 @@ f:Tf55,<header class="nav" id="nav" role="banner">
 1d:[]
 7:"$W1d"
 8:["$","$1","h",{"children":[null,["$","$L1e",null,{"children":"$L1f"}],["$","div",null,{"hidden":true,"children":["$","$L20",null,{"children":["$","$21",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3d-hozvqk_jgn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 23:I[27961,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 24:I[11015,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 26:I[97367,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]

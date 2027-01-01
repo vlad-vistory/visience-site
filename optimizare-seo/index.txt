@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 9:I[68027,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default",1]
-:HL["/_next/static/chunks/2qrhqmk2kj_qw.css","style"]
+:HL["/_next/static/chunks/3d-hozvqk_jgn.css","style"]
 :HL["/_next/static/media/0da9c7f357bd9d4d-s.p.1975l3y3401x_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/2094fb60fd9c8287-s.p.3qxy1tqak831c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/47fe1b7cd6e6ed85-s.p.3bh2vc0w-r-ll.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -33,7 +33,7 @@
   if(p)apply(!!p.a,!!p.m);
   gtag('js',new Date());gtag('config','GT-MJWWD7S8');
   var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=GT-MJWWD7S8';var f=document.getElementsByTagName('script')[0];f.parentNode.insertBefore(s,f);
-})();0:{"P":null,"c":["","optimizare-seo",""],"q":"","i":false,"f":[[["",{"children":["optimizare-seo",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1nkb4arw-z71x.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/24ag4weogx3og.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"poppins_4a4fd412-module__BJHxKW__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","as":"style","href":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css';document.head.appendChild(l);})();"}}],["$","noscript",null,{"children":"$2"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{},null,false,null]},null,false,"$@7"]},null,false,null],"$L8",false]],"m":"$undefined","G":["$9",["$La"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"lD_GuJhxJ9kJTJ1VFO6v-"}
+})();0:{"P":null,"c":["","optimizare-seo",""],"q":"","i":false,"f":[[["",{"children":["optimizare-seo",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3d-hozvqk_jgn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1nkb4arw-z71x.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/24ag4weogx3og.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"poppins_4a4fd412-module__BJHxKW__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","as":"style","href":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css';document.head.appendChild(l);})();"}}],["$","noscript",null,{"children":"$2"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{},null,false,null]},null,false,"$@7"]},null,false,null],"$L8",false]],"m":"$undefined","G":["$9",["$La"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Zi7Ezm7Lb19TqQrYlStBo"}
 c:I[36621,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 17:I[39756,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 18:I[37457,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
@@ -122,7 +122,7 @@ b:T698,{"@context":"https://schema.org","@graph":[{"@type":["Organization","Loca
     </div>
   </div>
 </nav>
-e:T2292,<footer class="footer" role="contentinfo">
+e:T22d0,<footer class="footer" role="contentinfo">
   <div class="wrap">
 
     <div class="footer__grid">
@@ -244,6 +244,7 @@ e:T2292,<footer class="footer" role="contentinfo">
       <nav aria-label="Legal">
         <div class="footer__col-title">Legal &amp; GDPR</div>
         <ul class="footer__links">
+          <li><a href="/preturi/#garantii">Garanții</a></li>
           <li><a href="/termeni-si-conditii/">Termeni și Condiții</a></li>
           <li><a href="/politica-de-confidentialitate/">Politică Confidențialitate</a></li>
           <li><a href="/politica-cookies/">Politică Cookies</a></li>
@@ -347,7 +348,7 @@ f:Tf55,<header class="nav" id="nav" role="banner">
     </div>
   </div>
 </nav>
-10:T1a33,<footer class="footer" role="contentinfo">
+10:T1a75,<footer class="footer" role="contentinfo">
   <div class="wrap">
 
     <div class="footer__grid">
@@ -439,6 +440,7 @@ f:Tf55,<header class="nav" id="nav" role="banner">
       <nav aria-label="Legal">
         <div class="footer__col-title">Legal &amp; GDPR</div>
         <ul class="footer__links">
+          <li><a href="/en/pricing/#garantii">Guarantees</a></li>
           <li><a href="/en/terms/">Terms &amp; conditions</a></li>
           <li><a href="/en/privacy/">Privacy policy</a></li>
           <li><a href="/en/cookies/">Cookie policy</a></li>
@@ -541,7 +543,7 @@ f:Tf55,<header class="nav" id="nav" role="banner">
     </div>
   </div>
 </nav>
-12:T1afa,<footer class="footer" role="contentinfo">
+12:T1b3a,<footer class="footer" role="contentinfo">
   <div class="wrap">
 
     <div class="footer__grid">
@@ -633,6 +635,7 @@ f:Tf55,<header class="nav" id="nav" role="banner">
       <nav aria-label="Mentions légales">
         <div class="footer__col-title">Mentions légales &amp; RGPD</div>
         <ul class="footer__links">
+          <li><a href="/fr/tarifs/#garantii">Garanties</a></li>
           <li><a href="/fr/conditions-generales/">Conditions générales</a></li>
           <li><a href="/fr/confidentialite/">Politique de confidentialité</a></li>
           <li><a href="/fr/cookies/">Politique de cookies</a></li>
@@ -691,18 +694,18 @@ f:Tf55,<header class="nav" id="nav" role="banner">
 </footer>
 4:["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$b"}}],["$","$Lc",null,{"headerRo":"$d","footerRo":"$e","headerEn":"$f","footerEn":"$10","headerFr":"$11","footerFr":"$12","headerReclama":"<header class=\"nav nav--lp\" id=\"nav\" role=\"banner\">\r\n  <div class=\"wrap nav__in\">\r\n    <span class=\"nav__logo\">\r\n      <img class=\"nav__logo-img nav__logo-img--light\" src=\"/media/sigla-mark-visience-new-colors.avif\"\r\n           alt=\"Visience\" width=\"160\" height=\"30\" fetchpriority=\"high\">\r\n      <img class=\"nav__logo-img nav__logo-img--dark\" src=\"/media/sigla-visience-dark.avif\"\r\n           alt=\"\" aria-hidden=\"true\" width=\"160\" height=\"30\">\r\n    </span>\r\n\r\n    <div class=\"nlp\">\r\n      <a href=\"tel:+40771486499\" class=\"nlp__tel\" aria-label=\"Sună la 0771 486 499\">\r\n        <i class=\"fas fa-phone\" aria-hidden=\"true\"></i><span>0771 486 499</span>\r\n      </a>\r\n      <a href=\"https://wa.me/40771486499\" target=\"_blank\" rel=\"noopener\" class=\"nlp__wa\" aria-label=\"Scrie pe WhatsApp\">\r\n        <i class=\"fab fa-whatsapp\" aria-hidden=\"true\"></i><span>WhatsApp</span>\r\n      </a>\r\n    </div>\r\n  </div>\r\n</header>\r\n","footerReclama":"$13","children":"$L14"}],"$L15","$L16"]}]
 5:["$","$1","c",{"children":[null,["$","$L17",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L18",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-19:T1483,{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://visience.ro/optimizare-seo/#service","name":"Optimizare SEO și content marketing","serviceType":"SEO, content marketing și link building","description":"Optimizare SEO tehnic on-page, strategie SEO continuă on-page și off-page, backlinking de calitate, plus newsletter și email marketing, pentru vizibilitate organică pe termen lung în Google.","provider":{"@id":"https://visience.ro/#organization"},"areaServed":[{"@type":"Country","name":"România"},{"@type":"City","name":"Iași"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Pachete optimizare SEO","itemListElement":[{"@type":"Offer","name":"Strategie SEO completă","description":"Colaborare lunară (minim 6 luni): analiză cuvinte cheie, optimizare on-page, link building strategic, conținut SEO și raport lunar.","price":"600","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","price":"600","priceCurrency":"EUR","unitText":"lună"}},{"@type":"Offer","name":"SEO Magazin Online","description":"SEO produse și categorii, schema Product, faceted search, canonical și paginare, optimizare viteză.","price":"1500","priceCurrency":"EUR"},{"@type":"Offer","name":"SEO Tehnic","description":"Audit tehnic, sitemap și robots, schema markup, optimizare viteză, corectare broken links.","price":"60","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","price":"60","priceCurrency":"EUR","unitText":"oră"}}]}},{"@type":"FAQPage","@id":"https://visience.ro/optimizare-seo/#faq","mainEntity":[{"@type":"Question","name":"Cât durează până apar rezultatele SEO?","acceptedAnswer":{"@type":"Answer","text":"SEO-ul este o investiție pe termen lung, nu un rezultat instant. În general, primele îmbunătățiri de poziții apar în 2-3 luni, iar rezultatele consistente în trafic organic se văd, de obicei, după 4-6 luni de lucru constant. De aceea recomandăm o strategie pe minim 6 luni — este intervalul în care optimizările tehnice, conținutul și autoritatea construită încep să compună rezultate stabile."}},{"@type":"Question","name":"Garantați poziția 1 în Google?","acceptedAnswer":{"@type":"Answer","text":"Nu, și ar trebui să te ferești de oricine îți promite asta. Pozițiile în Google sunt decise de algoritmul Google, în funcție de sute de factori și de concurența din nișa ta — niciun specialist serios nu le poate garanta. Ce garantăm însă este munca corectă: audit tehnic, optimizare on-page, conținut de calitate, link building curat și un raport lunar prin care vezi exact ce am lucrat și cum evoluează pozițiile. Folosim doar tehnici conforme cu ghidurile Google, fără scurtături care riscă penalizări."}},{"@type":"Question","name":"Ce include strategia SEO lunară?","acceptedAnswer":{"@type":"Answer","text":"Pachetul de 600€/lună (minim 6 luni) include analiză de cuvinte cheie, optimizare on-page continuă, link building strategic, conținut SEO lunar și un raport lunar de performanță. Practic, ne ocupăm de tot ce ține de creșterea organică a site-ului tău, lună de lună, și ajustăm direcția în funcție de rezultate."}},{"@type":"Question","name":"Faceți SEO local (Google Business)?","acceptedAnswer":{"@type":"Answer","text":"Da. Pentru afacerile cu prezență fizică sau care vizează clienți dintr-o anumită zonă, SEO local este esențial. Optimizăm profilul Google Business, asigurăm consistența datelor de contact (NAP), lucrăm cuvinte cheie locale și structurăm site-ul pentru căutările de tip „serviciu + oraș”, ca să apari în rezultatele și pe harta din zona ta."}},{"@type":"Question","name":"Oferiți audit SEO înainte de start?","acceptedAnswer":{"@type":"Answer","text":"Da. Orice colaborare pornește de la o analiză a site-ului tău, ca să înțelegem unde te afli și ce are cel mai mare impact. Auditul tehnic face parte din serviciu, iar pentru intervenții punctuale poți alege și pachetul SEO Tehnic la 60€/oră, fără o colaborare lunară."}},{"@type":"Question","name":"Lucrați și SEO pentru magazine online?","acceptedAnswer":{"@type":"Answer","text":"Da. SEO-ul pentru magazine online are particularitățile lui și îl tratăm ca proiect dedicat, de la 1.500€: optimizare de produse și categorii, schema Product, faceted search corect, gestionarea canonical și a paginării, plus optimizarea vitezei. Toate site-urile pe care le construim sunt deja optimizate SEO din construcție, iar pentru poziționare avansată adăugăm strategia continuă."}},{"@type":"Question","name":"Faceți optimizare pentru ChatGPT și pentru răspunsurile AI din Google?","acceptedAnswer":{"@type":"Answer","text":"Da. Verificăm ce spun asistenții AI despre firma ta, scriem pe pagini răspunsuri directe, adăugăm date structurate și fișierul llms.txt și înscriem site-ul în Bing. Lucrul acesta intră în strategia SEO de 600€ pe lună sau se face separat, la 60€ pe oră."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Optimizare SEO","item":"https://visience.ro/optimizare-seo/"}]}]}6:["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$19"}}],"$L1a"],null,"$L1b"]}]
+19:T14d8,{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://visience.ro/optimizare-seo/#service","name":"Optimizare SEO și content marketing","serviceType":"SEO, content marketing și link building","description":"Optimizare SEO tehnic on-page, strategie SEO continuă on-page și off-page, backlinking de calitate, plus newsletter și email marketing, pentru vizibilitate organică pe termen lung în Google.","provider":{"@id":"https://visience.ro/#organization"},"areaServed":[{"@type":"Country","name":"România"},{"@type":"City","name":"Iași"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Pachete optimizare SEO","itemListElement":[{"@type":"Offer","name":"Strategie SEO completă","description":"Colaborare lunară (minim 6 luni): analiză cuvinte cheie, optimizare on-page, link building strategic, conținut SEO și raport lunar.","price":"600","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","price":"600","priceCurrency":"EUR","unitText":"lună"}},{"@type":"Offer","name":"SEO Magazin Online","description":"SEO produse și categorii, schema Product, faceted search, canonical și paginare, optimizare viteză.","price":"1500","priceCurrency":"EUR"},{"@type":"Offer","name":"SEO Tehnic","description":"Audit tehnic, sitemap și robots, schema markup, optimizare viteză, corectare broken links.","price":"60","priceCurrency":"EUR","priceSpecification":{"@type":"UnitPriceSpecification","price":"60","priceCurrency":"EUR","unitText":"oră"}}]}},{"@type":"FAQPage","@id":"https://visience.ro/optimizare-seo/#faq","mainEntity":[{"@type":"Question","name":"Cât durează până apar rezultatele SEO?","acceptedAnswer":{"@type":"Answer","text":"SEO-ul este o investiție pe termen lung, nu un rezultat instant. În general, primele îmbunătățiri de poziții apar în 2-3 luni, iar rezultatele consistente în trafic organic se văd, de obicei, după 4-6 luni de lucru constant. De aceea recomandăm o strategie pe minim 6 luni — este intervalul în care optimizările tehnice, conținutul și autoritatea construită încep să compună rezultate stabile."}},{"@type":"Question","name":"Garantați poziția 1 în Google?","acceptedAnswer":{"@type":"Answer","text":"Nu, și ar trebui să te ferești de oricine îți promite asta. Pozițiile în Google sunt decise de algoritmul Google, în funcție de sute de factori și de concurența din nișa ta — niciun specialist serios nu le poate garanta. Ce garantăm însă este munca corectă: audit tehnic, optimizare on-page, conținut de calitate, link building curat și un raport lunar prin care vezi exact ce am lucrat și cum evoluează pozițiile. Folosim doar tehnici conforme cu ghidurile Google, fără scurtături care riscă penalizări. Dacă după șase luni clickurile din Google nu au crescut, lucrăm o lună gratuit."}},{"@type":"Question","name":"Ce include strategia SEO lunară?","acceptedAnswer":{"@type":"Answer","text":"Pachetul de 600€/lună (minim 6 luni) include analiză de cuvinte cheie, optimizare on-page continuă, link building strategic, conținut SEO lunar și un raport lunar de performanță. Practic, ne ocupăm de tot ce ține de creșterea organică a site-ului tău, lună de lună, și ajustăm direcția în funcție de rezultate."}},{"@type":"Question","name":"Faceți SEO local (Google Business)?","acceptedAnswer":{"@type":"Answer","text":"Da. Pentru afacerile cu prezență fizică sau care vizează clienți dintr-o anumită zonă, SEO local este esențial. Optimizăm profilul Google Business, asigurăm consistența datelor de contact (NAP), lucrăm cuvinte cheie locale și structurăm site-ul pentru căutările de tip „serviciu + oraș”, ca să apari în rezultatele și pe harta din zona ta."}},{"@type":"Question","name":"Oferiți audit SEO înainte de start?","acceptedAnswer":{"@type":"Answer","text":"Da. Orice colaborare pornește de la o analiză a site-ului tău, ca să înțelegem unde te afli și ce are cel mai mare impact. Auditul tehnic face parte din serviciu, iar pentru intervenții punctuale poți alege și pachetul SEO Tehnic la 60€/oră, fără o colaborare lunară."}},{"@type":"Question","name":"Lucrați și SEO pentru magazine online?","acceptedAnswer":{"@type":"Answer","text":"Da. SEO-ul pentru magazine online are particularitățile lui și îl tratăm ca proiect dedicat, de la 1.500€: optimizare de produse și categorii, schema Product, faceted search corect, gestionarea canonical și a paginării, plus optimizarea vitezei. Toate site-urile pe care le construim sunt deja optimizate SEO din construcție, iar pentru poziționare avansată adăugăm strategia continuă."}},{"@type":"Question","name":"Faceți optimizare pentru ChatGPT și pentru răspunsurile AI din Google?","acceptedAnswer":{"@type":"Answer","text":"Da. Verificăm ce spun asistenții AI despre firma ta, scriem pe pagini răspunsuri directe, adăugăm date structurate și fișierul llms.txt și înscriem site-ul în Bing. Lucrul acesta intră în strategia SEO de 600€ pe lună sau se face separat, la 60€ pe oră."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Acasă","item":"https://visience.ro/"},{"@type":"ListItem","position":2,"name":"Optimizare SEO","item":"https://visience.ro/optimizare-seo/"}]}]}6:["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$19"}}],"$L1a"],null,"$L1b"]}]
 1c:[]
 7:"$W1c"
 8:["$","$1","h",{"children":[null,["$","$L1d",null,{"children":"$L1e"}],["$","div",null,{"hidden":true,"children":["$","$L1f",null,{"children":["$","$20",null,{"name":"Next.Metadata","children":"$L21"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3d-hozvqk_jgn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 22:I[27961,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 23:I[11015,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 25:I[97367,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
 14:["$","$L17",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L18",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]
 15:["$","$L22",null,{}]
 16:["$","$L23",null,{}]
-24:T98be,<style>
+24:T9cb3,<style>
 .seo-hero {
   position: relative;
   padding: calc(var(--nav-h) + 90px) 0 90px;
@@ -1591,6 +1594,23 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw
   </div>
 </section>
 
+<section class="gar" aria-labelledby="gar-h">
+  <div class="wrap">
+    <div class="gar__in">
+      <h2 class="dd dd-md" id="gar-h">Garanția <span class="acc">la SEO</span></h2>
+      <div>
+        <p class="gar__p">Dacă după șase luni de strategie SEO clickurile din Google nu au crescut, lucrăm o lună gratuit.</p>
+        <ul class="gar__c">
+          <li>Comparăm, în Google Search Console, ultimele 28 de zile cu cele 28 de zile dinaintea începerii.</li>
+          <li>Avem acces la site și la Search Console pe toată perioada, iar recomandările tehnice ajung pe site.</li>
+          <li>Poziția exactă o decide Google. Noi urmărim creșterea clickurilor.</li>
+        </ul>
+        <p class="gar__t">Condițiile complete sunt în <a href="/termeni-si-conditii/#garantii">Termeni și condiții</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <section class="seo-incl" id="ai" aria-labelledby="seo-ai-h2">
   <div class="wrap">
@@ -1708,7 +1728,7 @@ a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw
 
       <details class="seo-faq-item">
         <summary>Garantați poziția 1 în Google?</summary>
-        <p>Nu, și ar trebui să te ferești de oricine îți promite asta. Pozițiile în Google sunt decise de algoritmul Google, în funcție de sute de factori și de concurența din nișa ta, așa că niciun specialist serios nu le poate garanta. Ce garantăm însă este munca corectă: audit tehnic, optimizare on-page, conținut de calitate, link building curat și un raport lunar prin care vezi exact ce am lucrat și cum evoluează pozițiile. Folosim doar tehnici conforme cu ghidurile Google, fără scurtături care riscă penalizări.</p>
+        <p>Nu, și ar trebui să te ferești de oricine îți promite asta. Pozițiile în Google sunt decise de algoritmul Google, în funcție de sute de factori și de concurența din nișa ta, așa că niciun specialist serios nu le poate garanta. Ce garantăm însă este munca corectă: audit tehnic, optimizare on-page, conținut de calitate, link building curat și un raport lunar prin care vezi exact ce am lucrat și cum evoluează pozițiile. Folosim doar tehnici conforme cu ghidurile Google, fără scurtături care riscă penalizări. Dacă după șase luni clickurile din Google nu au crescut, lucrăm o lună gratuit.</p>
       </details>
 
       <details class="seo-faq-item">

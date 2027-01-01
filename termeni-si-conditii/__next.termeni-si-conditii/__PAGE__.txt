@@ -2,7 +2,7 @@
 5:I[97367,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
 6:"$Sreact.suspense"
 :HL["/_next/static/chunks/28or4npab1wgt.css","style"]
-2:T1313,<h2>1. Cine suntem</h2>
+2:T1efd,<h2>1. Cine suntem</h2>
 <p>Site-ul www.visience.ro este operat de <strong>Visience Creative Experience SRL</strong>, cu sediul în Bulevardul Nicolae Iorga 18, Iași 700224, România, CUI 44755311, denumită în continuare „Visience". Ne poți contacta la <a href="mailto:contact@visience.ro">contact@visience.ro</a> sau la +40 771 486 499.</p>
 
 <h2>2. Acceptarea termenilor</h2>
@@ -30,21 +30,55 @@
 <h2>8. Obligațiile clientului</h2>
 <p>Clientul se obligă să furnizeze informații corecte și complete, materialele necesare proiectului (texte, imagini, acces la conturi, unde este cazul) și să dețină drepturile de utilizare asupra materialelor puse la dispoziție. Visience nu răspunde pentru conținutul furnizat de client.</p>
 
-<h2>9. Limitarea răspunderii</h2>
-<p>Visience depune toate diligențele pentru servicii de calitate, însă nu poate garanta rezultate comerciale specifice (poziții în motoarele de căutare, volum de vânzări sau de lead-uri), acestea depinzând de factori externi. Răspunderea Visience este limitată la valoarea serviciilor contractate.</p>
+<h2 id="garantii">9. Garanții</h2>
+<p>Garanțiile de mai jos se aplică ofertelor acceptate începând cu 1 ianuarie 2027, cât timp facturile sunt achitate la termen. Ele înseamnă muncă suplimentară gratuită sau o reducere de preț, nu restituirea sumelor plătite.</p>
+<p><strong>Reclame Google și Meta.</strong> Dacă după șase luni de campanii nu am ajuns la numărul de cereri stabilit împreună, administrăm campaniile gratuit încă o lună. Dacă nici atunci nu ajungem, mai lucrăm gratuit o lună.</p>
+<ul>
+<li>Se aplică atunci când lucrăm împreună cel puțin șase luni. Minimul de colaborare rămâne de 3 luni.</li>
+<li>Numărul de cereri îl stabilim în scris după prima lună, din datele campaniilor. Numărăm formularele, apelurile și mesajele.</li>
+<li>Bugetul de reclamă îl plătești în continuare, cel puțin 500€ pe lună, și în lunile gratuite.</li>
+<li>Răspunzi la cereri în cel mult o zi lucrătoare.</li>
+</ul>
+<p><strong>SEO.</strong> Dacă după șase luni de strategie SEO clickurile din Google nu au crescut, lucrăm o lună gratuit.</p>
+<ul>
+<li>Comparăm, în Google Search Console, ultimele 28 de zile cu cele 28 de zile dinaintea începerii.</li>
+<li>Avem acces la site și la Search Console pe toată perioada, iar recomandările tehnice ajung pe site.</li>
+<li>Poziția exactă o decide Google. Noi urmărim creșterea clickurilor.</li>
+</ul>
+<p><strong>Site și magazin online.</strong> Timp de 12 luni de la predare, reparăm gratuit orice nu funcționează cum a fost livrat. Dacă întârziem din vina noastră, scădem 5% din prețul site-ului pentru fiecare săptămână de întârziere, cel mult 20%.</p>
+<ul>
+<li>Termenul de predare e cel scris în ofertă și curge de când avem avansul și toate materialele de la tine.</li>
+<li>Sunt acoperite paginile, formularele, butoanele și afișarea pe telefon și pe calculator. La magazin, garanția acoperă și coșul, și plata.</li>
+<li>Textele noi, funcțiile noi și reparațiile după modificări făcute de altcineva se plătesc separat.</li>
+</ul>
+<p><strong>Logo și branding.</strong> Dacă nu îți place nicio propunere de logo din primul set, facem gratuit încă un set, o singură dată.</p>
+<ul>
+<li>Ne scrii ce nu ți se potrivește, ca al doilea set să plece de la observațiile tale.</li>
+<li>Al doilea set are tot atâtea propuneri ca primul.</li>
+<li>Reviziile incluse în preț îți rămân toate.</li>
+</ul>
+<p><strong>Social media.</strong> Dacă lipsește o postare din luna plătită, o facem luna următoare și mai adăugăm una gratuit.</p>
+<ul>
+<li>Numărăm postările din planul lunar pe care l-ai aprobat.</li>
+<li>Postările amânate pentru că așteptăm aprobarea sau materialele tale se mută în luna următoare, fără postare în plus.</li>
+</ul>
+<p>În proiectele cu finanțare europeană se aplică condițiile din oferta depusă la dosar. Drepturile pe care consumatorii le au prin lege rămân neschimbate.</p>
+
+<h2>10. Limitarea răspunderii</h2>
+<p>Visience depune toate diligențele pentru servicii de calitate, însă nu poate garanta rezultate comerciale specifice (poziții în motoarele de căutare, volum de vânzări sau de lead-uri), acestea depinzând de factori externi. Garanțiile de la punctul 9 se aplică în condițiile scrise acolo. Răspunderea Visience este limitată la valoarea serviciilor contractate.</p>
 <p>Site-ul poate conține linkuri către site-uri terțe. Visience nu răspunde pentru conținutul sau practicile acestora.</p>
 
-<h2>10. Protecția datelor</h2>
+<h2>11. Protecția datelor</h2>
 <p>Prelucrarea datelor cu caracter personal este descrisă în <a href="/politica-de-confidentialitate/">Politica de confidențialitate</a> și în pagina <a href="/gdpr/">GDPR</a>.</p>
 
-<h2>11. Legea aplicabilă și soluționarea litigiilor</h2>
+<h2>12. Legea aplicabilă și soluționarea litigiilor</h2>
 <p>Prezentele Termeni și Condiții sunt guvernate de legea română. Orice neînțelegere se rezolvă pe cale amiabilă, iar dacă acest lucru nu este posibil, de instanțele competente din Iași.</p>
 <p>Consumatorii se pot adresa Autorității Naționale pentru Protecția Consumatorilor (<a href="https://anpc.ro/" target="_blank" rel="noopener noreferrer">anpc.ro</a>) sau platformei europene de soluționare online a litigiilor (<a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener noreferrer">SOL</a>).</p>
 
-<h2>12. Modificări</h2>
+<h2>13. Modificări</h2>
 <p>Visience poate actualiza acești termeni. Versiunea curentă este publicată pe această pagină, cu data ultimei actualizări.</p>
-<p>Ultima actualizare: 29 iunie 2026.</p>
-0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"blog-article","children":["$","div",null,{"className":"wrap blog-article__in","children":[["$","nav",null,{"className":"blog-bc","aria-label":"Breadcrumbs","children":[["$","a",null,{"href":"/","children":"Acasă"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"children":"Termeni și Condiții"}]]}],["$","header",null,{"className":"blog-article__head","children":["$","h1",null,{"children":"Termeni și Condiții"}]}],["$","div",null,{"className":"blog-prose","dangerouslySetInnerHTML":{"__html":"$2"}}]]}]}],["$L3"],"$L4"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"lD_GuJhxJ9kJTJ1VFO6v-"}
+<p>Ultima actualizare: 1 ianuarie 2027.</p>
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"blog-article","children":["$","div",null,{"className":"wrap blog-article__in","children":[["$","nav",null,{"className":"blog-bc","aria-label":"Breadcrumbs","children":[["$","a",null,{"href":"/","children":"Acasă"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"children":"Termeni și Condiții"}]]}],["$","header",null,{"className":"blog-article__head","children":["$","h1",null,{"children":"Termeni și Condiții"}]}],["$","div",null,{"className":"blog-prose","dangerouslySetInnerHTML":{"__html":"$2"}}]]}]}],["$L3"],"$L4"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Zi7Ezm7Lb19TqQrYlStBo"}
 3:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/28or4npab1wgt.css","precedence":"next"}]
 4:["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]
 7:null

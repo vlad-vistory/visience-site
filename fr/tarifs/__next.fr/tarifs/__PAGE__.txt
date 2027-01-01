@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 5:I[97367,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
 6:"$Sreact.suspense"
-2:T992,{"@context":"https://schema.org","@graph":[{"@type":"OfferCatalog","@id":"https://visience.ro/fr/tarifs/#catalog","name":"Services et tarifs Visience","inLanguage":"fr","itemListElement":[{"@type":"Offer","priceCurrency":"EUR","price":"500","itemOffered":{"@type":"Service","name":"Landing page de campagne"}},{"@type":"Offer","priceCurrency":"EUR","price":"750","itemOffered":{"@type":"Service","name":"Site vitrine Basic, jusqu'à 6 pages"}},{"@type":"Offer","priceCurrency":"EUR","price":"1200","itemOffered":{"@type":"Service","name":"Site vitrine Standard, 10 pages avec SEO on-page complet"}},{"@type":"Offer","priceCurrency":"EUR","price":"2500","itemOffered":{"@type":"Service","name":"Site vitrine Premium"}},{"@type":"Offer","priceCurrency":"EUR","price":"1000","itemOffered":{"@type":"Service","name":"Boutique en ligne Basic"}},{"@type":"Offer","priceCurrency":"EUR","price":"1800","itemOffered":{"@type":"Service","name":"Boutique en ligne Standard"}},{"@type":"Offer","priceCurrency":"EUR","price":"3500","itemOffered":{"@type":"Service","name":"Boutique en ligne Premium"}},{"@type":"Offer","priceCurrency":"EUR","price":"500","itemOffered":{"@type":"Service","name":"Logo Basic"}},{"@type":"Offer","priceCurrency":"EUR","price":"1200","itemOffered":{"@type":"Service","name":"Identité visuelle complète"}},{"@type":"Offer","priceCurrency":"EUR","price":"2500","itemOffered":{"@type":"Service","name":"Brand book avec logo animé"}},{"@type":"Offer","priceCurrency":"EUR","price":"200","itemOffered":{"@type":"Service","name":"Gestion de campagnes Google Ads, mensuel, autant de campagnes que nécessaire"}},{"@type":"Offer","priceCurrency":"EUR","price":"200","itemOffered":{"@type":"Service","name":"Gestion de campagnes Meta Ads (Facebook et Instagram), mensuel, autant de campagnes que nécessaire"}},{"@type":"Offer","priceCurrency":"EUR","price":"200","itemOffered":{"@type":"Service","name":"Configuration de campagne et mesure"}},{"@type":"Offer","priceCurrency":"EUR","price":"600","itemOffered":{"@type":"Service","name":"Stratégie SEO complète, mensuel"}},{"@type":"Offer","priceCurrency":"EUR","price":"450","itemOffered":{"@type":"Service","name":"Réseaux sociaux, 15 publications par mois"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://visience.ro/fr/"},{"@type":"ListItem","position":2,"name":"Tarifs","item":"https://visience.ro/fr/tarifs/"}]}]}3:T16ba6,<style>
+2:T992,{"@context":"https://schema.org","@graph":[{"@type":"OfferCatalog","@id":"https://visience.ro/fr/tarifs/#catalog","name":"Services et tarifs Visience","inLanguage":"fr","itemListElement":[{"@type":"Offer","priceCurrency":"EUR","price":"500","itemOffered":{"@type":"Service","name":"Landing page de campagne"}},{"@type":"Offer","priceCurrency":"EUR","price":"750","itemOffered":{"@type":"Service","name":"Site vitrine Basic, jusqu'à 6 pages"}},{"@type":"Offer","priceCurrency":"EUR","price":"1200","itemOffered":{"@type":"Service","name":"Site vitrine Standard, 10 pages avec SEO on-page complet"}},{"@type":"Offer","priceCurrency":"EUR","price":"2500","itemOffered":{"@type":"Service","name":"Site vitrine Premium"}},{"@type":"Offer","priceCurrency":"EUR","price":"1000","itemOffered":{"@type":"Service","name":"Boutique en ligne Basic"}},{"@type":"Offer","priceCurrency":"EUR","price":"1800","itemOffered":{"@type":"Service","name":"Boutique en ligne Standard"}},{"@type":"Offer","priceCurrency":"EUR","price":"3500","itemOffered":{"@type":"Service","name":"Boutique en ligne Premium"}},{"@type":"Offer","priceCurrency":"EUR","price":"500","itemOffered":{"@type":"Service","name":"Logo Basic"}},{"@type":"Offer","priceCurrency":"EUR","price":"1200","itemOffered":{"@type":"Service","name":"Identité visuelle complète"}},{"@type":"Offer","priceCurrency":"EUR","price":"2500","itemOffered":{"@type":"Service","name":"Brand book avec logo animé"}},{"@type":"Offer","priceCurrency":"EUR","price":"200","itemOffered":{"@type":"Service","name":"Gestion de campagnes Google Ads, mensuel, autant de campagnes que nécessaire"}},{"@type":"Offer","priceCurrency":"EUR","price":"200","itemOffered":{"@type":"Service","name":"Gestion de campagnes Meta Ads (Facebook et Instagram), mensuel, autant de campagnes que nécessaire"}},{"@type":"Offer","priceCurrency":"EUR","price":"200","itemOffered":{"@type":"Service","name":"Configuration de campagne et mesure"}},{"@type":"Offer","priceCurrency":"EUR","price":"600","itemOffered":{"@type":"Service","name":"Stratégie SEO complète, mensuel"}},{"@type":"Offer","priceCurrency":"EUR","price":"450","itemOffered":{"@type":"Service","name":"Réseaux sociaux, 15 publications par mois"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://visience.ro/fr/"},{"@type":"ListItem","position":2,"name":"Tarifs","item":"https://visience.ro/fr/tarifs/"}]}]}3:T1802d,<style>
 .pr-hero {
   position: relative;
   padding: calc(var(--nav-h) + 90px) 0 80px;
@@ -651,7 +651,7 @@
     <p class="pr-seo-intro rv rv-d2" style="margin-top:36px;text-align:center;font-size:14px">
       <strong>Website Avancé</strong> — tarif sur demande, selon la complexité du projet. Coûts supplémentaires : <strong>15€</strong> domaine, <strong>85 €/an</strong> hébergement.
     </p>
-
+    <p class="gar-nota">Pendant 12 mois après la livraison, nous réparons gratuitement tout ce qui ne fonctionne pas comme livré. Si nous sommes en retard par notre faute, nous déduisons 5 % du prix par semaine, 20 % au maximum. <a href="#garantii">Voir les conditions</a></p>
   </div>
 </section>
 
@@ -729,7 +729,7 @@
     <p class="pr-seo-intro rv rv-d2" style="margin-top:36px;text-align:center;font-size:14px">
       <strong>Boutique Avancée</strong> — tarif sur demande, selon la complexité. L’ajout des produits se négocie à part. Coûts supplémentaires : <strong>15€</strong> domaine + <strong>85 €/an</strong> hébergement.
     </p>
-
+    <p class="gar-nota">Pendant 12 mois après la livraison, nous réparons gratuitement tout ce qui ne fonctionne pas comme livré. Si nous sommes en retard par notre faute, nous déduisons 5 % du prix par semaine, 20 % au maximum. <a href="#garantii">Voir les conditions</a></p>
   </div>
 </section>
 
@@ -940,6 +940,7 @@
       </div>
 
     </div>
+    <p class="gar-nota">Si aucune proposition de logo de la première série ne vous plaît, nous en faisons une deuxième gratuitement, une seule fois. <a href="#garantii">Voir les conditions</a></p>
   </div>
 </section>
 
@@ -1061,6 +1062,7 @@
       </div>
 
     </div>
+    <p class="gar-nota">Si, après six mois de campagnes, nous n’avons pas atteint le nombre de demandes fixé ensemble, nous travaillons gratuitement un mois de plus, deux au maximum. <a href="#garantii">Voir les conditions</a></p>
   </div>
 </section>
 
@@ -1144,6 +1146,7 @@
       </div>
 
     </div>
+    <p class="gar-nota">S’il manque une publication dans un mois payé, nous la faisons le mois suivant et nous en ajoutons une gratuitement. <a href="#garantii">Voir les conditions</a></p>
   </div>
 </section>
 
@@ -1349,7 +1352,7 @@
       DA 30–50 → 20–50€ · DA 50–70 → 50–100€ · DA 70+ → 100–200€.
       Ce coût s’ajoute au tarif de rédaction de l’article.
     </p>
-
+    <p class="gar-nota">Si, après six mois de stratégie SEO, les clics venus de Google n’ont pas augmenté, nous travaillons un mois gratuitement. <a href="#garantii">Voir les conditions</a></p>
   </div>
 </section>
 
@@ -1646,6 +1649,56 @@
 </section>
 
 
+<section class="gar" id="garantii" aria-labelledby="gar-h">
+  <div class="wrap">
+    <h2 class="dd dd-md" id="gar-h">Ce que nous garantissons <span class="acc">pour chaque service</span></h2>
+    <div class="gar__l">
+      <div class="gar__r">
+        <h3>Publicité Google et Meta</h3>
+        <div><p class="gar__p">Si, après six mois de campagnes, nous n’avons pas atteint le nombre de demandes fixé ensemble, nous gérons les campagnes gratuitement un mois de plus. Si cela ne suffit pas, nous travaillons encore un mois gratuitement.</p><ul class="gar__c">
+          <li>Elle s’applique lorsque nous travaillons ensemble au moins six mois. La durée minimale reste de 3 mois.</li>
+          <li>Nous fixons le nombre de demandes par écrit après le premier mois, à partir des données des campagnes. Nous comptons les formulaires, les appels et les messages.</li>
+          <li>Vous continuez à payer le budget publicitaire, au moins 500 € par mois, y compris pendant les mois gratuits.</li>
+          <li>Vous répondez aux demandes sous un jour ouvré.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>SEO</h3>
+        <div><p class="gar__p">Si, après six mois de stratégie SEO, les clics venus de Google n’ont pas augmenté, nous travaillons un mois gratuitement.</p><ul class="gar__c">
+          <li>Nous comparons, dans Google Search Console, les 28 derniers jours aux 28 jours précédant le début du travail.</li>
+          <li>Nous avons accès au site et à la Search Console pendant toute la période, et les recommandations techniques sont appliquées sur le site.</li>
+          <li>La position exacte est décidée par Google. Nous suivons la hausse des clics.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>Site et boutique en ligne</h3>
+        <div><p class="gar__p">Pendant 12 mois après la livraison, nous réparons gratuitement tout ce qui ne fonctionne pas comme livré. Si nous sommes en retard par notre faute, nous déduisons 5 % du prix du site par semaine de retard, 20 % au maximum.</p><ul class="gar__c">
+          <li>Le délai de livraison est celui du devis et court dès que nous avons l’acompte et tous vos contenus.</li>
+          <li>Les pages, les formulaires, les boutons et l’affichage sur téléphone et ordinateur sont couverts et, pour une boutique, le panier et le paiement aussi.</li>
+          <li>Les nouveaux textes, les nouvelles fonctions et les réparations après des modifications faites par un tiers sont facturés à part.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>Logo et identité visuelle</h3>
+        <div><p class="gar__p">Si aucune proposition de logo de la première série ne vous plaît, nous en faisons une deuxième gratuitement, une seule fois.</p><ul class="gar__c">
+          <li>Vous nous écrivez ce qui ne vous convient pas, pour que la deuxième série parte de vos remarques.</li>
+          <li>La deuxième série compte autant de propositions que la première.</li>
+          <li>Vous gardez toutes les révisions incluses dans le prix.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>Réseaux sociaux</h3>
+        <div><p class="gar__p">S’il manque une publication dans un mois payé, nous la faisons le mois suivant et nous en ajoutons une gratuitement.</p><ul class="gar__c">
+          <li>Nous comptons les publications du plan mensuel que vous avez approuvé.</li>
+          <li>Les publications retardées parce que nous attendons votre accord ou vos contenus passent au mois suivant, sans publication supplémentaire.</li>
+        </ul></div>
+      </div>
+    </div>
+    <p class="gar__t">Les conditions complètes figurent dans nos <a href="/fr/conditions-generales/#garantii">Conditions générales</a>.</p>
+  </div>
+</section>
+
+
 <section class="pr-final" id="contact" aria-labelledby="final-h2">
 
   <div class="line-bg" aria-hidden="true">
@@ -1739,6 +1792,6 @@
   </div>
 </section>
 </main>
-0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]],null,"$L4"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"lD_GuJhxJ9kJTJ1VFO6v-"}
+0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]],null,"$L4"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Zi7Ezm7Lb19TqQrYlStBo"}
 4:["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]
 7:null

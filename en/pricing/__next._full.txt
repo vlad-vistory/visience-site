@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 a:I[68027,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default",1]
-:HL["/_next/static/chunks/2qrhqmk2kj_qw.css","style"]
+:HL["/_next/static/chunks/3d-hozvqk_jgn.css","style"]
 :HL["/_next/static/media/0da9c7f357bd9d4d-s.p.1975l3y3401x_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/2094fb60fd9c8287-s.p.3qxy1tqak831c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/47fe1b7cd6e6ed85-s.p.3bh2vc0w-r-ll.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -33,7 +33,7 @@ a:I[68027,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4we
   if(p)apply(!!p.a,!!p.m);
   gtag('js',new Date());gtag('config','GT-MJWWD7S8');
   var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=GT-MJWWD7S8';var f=document.getElementsByTagName('script')[0];f.parentNode.insertBefore(s,f);
-})();0:{"P":null,"c":["","en","pricing",""],"q":"","i":false,"f":[[["",{"children":["en",{"children":["pricing",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1nkb4arw-z71x.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/24ag4weogx3og.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"poppins_4a4fd412-module__BJHxKW__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","as":"style","href":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css';document.head.appendChild(l);})();"}}],["$","noscript",null,{"children":"$2"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$@8"]},null,false,"$@8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"lD_GuJhxJ9kJTJ1VFO6v-"}
+})();0:{"P":null,"c":["","en","pricing",""],"q":"","i":false,"f":[[["",{"children":["en",{"children":["pricing",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3d-hozvqk_jgn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1nkb4arw-z71x.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/24ag4weogx3og.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ro","className":"poppins_4a4fd412-module__BJHxKW__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","as":"style","href":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css';document.head.appendChild(l);})();"}}],["$","noscript",null,{"children":"$2"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]]}],"$L4"]}]]}],{"children":["$L5",{"children":["$L6",{"children":["$L7",{},null,false,null]},null,false,"$@8"]},null,false,"$@8"]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Zi7Ezm7Lb19TqQrYlStBo"}
 d:I[36621,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 18:I[39756,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 19:I[37457,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
@@ -122,7 +122,7 @@ c:T698,{"@context":"https://schema.org","@graph":[{"@type":["Organization","Loca
     </div>
   </div>
 </nav>
-f:T2292,<footer class="footer" role="contentinfo">
+f:T22d0,<footer class="footer" role="contentinfo">
   <div class="wrap">
 
     <div class="footer__grid">
@@ -244,6 +244,7 @@ f:T2292,<footer class="footer" role="contentinfo">
       <nav aria-label="Legal">
         <div class="footer__col-title">Legal &amp; GDPR</div>
         <ul class="footer__links">
+          <li><a href="/preturi/#garantii">Garanții</a></li>
           <li><a href="/termeni-si-conditii/">Termeni și Condiții</a></li>
           <li><a href="/politica-de-confidentialitate/">Politică Confidențialitate</a></li>
           <li><a href="/politica-cookies/">Politică Cookies</a></li>
@@ -347,7 +348,7 @@ f:T2292,<footer class="footer" role="contentinfo">
     </div>
   </div>
 </nav>
-11:T1a33,<footer class="footer" role="contentinfo">
+11:T1a75,<footer class="footer" role="contentinfo">
   <div class="wrap">
 
     <div class="footer__grid">
@@ -439,6 +440,7 @@ f:T2292,<footer class="footer" role="contentinfo">
       <nav aria-label="Legal">
         <div class="footer__col-title">Legal &amp; GDPR</div>
         <ul class="footer__links">
+          <li><a href="/en/pricing/#garantii">Guarantees</a></li>
           <li><a href="/en/terms/">Terms &amp; conditions</a></li>
           <li><a href="/en/privacy/">Privacy policy</a></li>
           <li><a href="/en/cookies/">Cookie policy</a></li>
@@ -541,7 +543,7 @@ f:T2292,<footer class="footer" role="contentinfo">
     </div>
   </div>
 </nav>
-13:T1afa,<footer class="footer" role="contentinfo">
+13:T1b3a,<footer class="footer" role="contentinfo">
   <div class="wrap">
 
     <div class="footer__grid">
@@ -633,6 +635,7 @@ f:T2292,<footer class="footer" role="contentinfo">
       <nav aria-label="Mentions légales">
         <div class="footer__col-title">Mentions légales &amp; RGPD</div>
         <ul class="footer__links">
+          <li><a href="/fr/tarifs/#garantii">Garanties</a></li>
           <li><a href="/fr/conditions-generales/">Conditions générales</a></li>
           <li><a href="/fr/confidentialite/">Politique de confidentialité</a></li>
           <li><a href="/fr/cookies/">Politique de cookies</a></li>
@@ -692,7 +695,7 @@ f:T2292,<footer class="footer" role="contentinfo">
 4:["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$c"}}],["$","$Ld",null,{"headerRo":"$e","footerRo":"$f","headerEn":"$10","footerEn":"$11","headerFr":"$12","footerFr":"$13","headerReclama":"<header class=\"nav nav--lp\" id=\"nav\" role=\"banner\">\r\n  <div class=\"wrap nav__in\">\r\n    <span class=\"nav__logo\">\r\n      <img class=\"nav__logo-img nav__logo-img--light\" src=\"/media/sigla-mark-visience-new-colors.avif\"\r\n           alt=\"Visience\" width=\"160\" height=\"30\" fetchpriority=\"high\">\r\n      <img class=\"nav__logo-img nav__logo-img--dark\" src=\"/media/sigla-visience-dark.avif\"\r\n           alt=\"\" aria-hidden=\"true\" width=\"160\" height=\"30\">\r\n    </span>\r\n\r\n    <div class=\"nlp\">\r\n      <a href=\"tel:+40771486499\" class=\"nlp__tel\" aria-label=\"Sună la 0771 486 499\">\r\n        <i class=\"fas fa-phone\" aria-hidden=\"true\"></i><span>0771 486 499</span>\r\n      </a>\r\n      <a href=\"https://wa.me/40771486499\" target=\"_blank\" rel=\"noopener\" class=\"nlp__wa\" aria-label=\"Scrie pe WhatsApp\">\r\n        <i class=\"fab fa-whatsapp\" aria-hidden=\"true\"></i><span>WhatsApp</span>\r\n      </a>\r\n    </div>\r\n  </div>\r\n</header>\r\n","footerReclama":"$14","children":"$L15"}],"$L16","$L17"]}]
 5:["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 6:["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-1a:T932,{"@context":"https://schema.org","@graph":[{"@type":"OfferCatalog","@id":"https://visience.ro/en/pricing/#catalog","name":"Visience services and prices","inLanguage":"en","itemListElement":[{"@type":"Offer","priceCurrency":"USD","price":"600","itemOffered":{"@type":"Service","name":"Campaign landing page"}},{"@type":"Offer","priceCurrency":"USD","price":"870","itemOffered":{"@type":"Service","name":"Website Basic, up to 6 pages"}},{"@type":"Offer","priceCurrency":"USD","price":"1400","itemOffered":{"@type":"Service","name":"Website Standard, 10 pages with full on-page SEO"}},{"@type":"Offer","priceCurrency":"USD","price":"2900","itemOffered":{"@type":"Service","name":"Website Premium"}},{"@type":"Offer","priceCurrency":"USD","price":"1160","itemOffered":{"@type":"Service","name":"Online store Basic"}},{"@type":"Offer","priceCurrency":"USD","price":"2100","itemOffered":{"@type":"Service","name":"Online store Standard"}},{"@type":"Offer","priceCurrency":"USD","price":"4060","itemOffered":{"@type":"Service","name":"Online store Premium"}},{"@type":"Offer","priceCurrency":"USD","price":"600","itemOffered":{"@type":"Service","name":"Logo Basic"}},{"@type":"Offer","priceCurrency":"USD","price":"1400","itemOffered":{"@type":"Service","name":"Full visual identity"}},{"@type":"Offer","priceCurrency":"USD","price":"2900","itemOffered":{"@type":"Service","name":"Brand book with animated logo"}},{"@type":"Offer","priceCurrency":"USD","price":"230","itemOffered":{"@type":"Service","name":"Google Ads campaign management, monthly, any number of campaigns"}},{"@type":"Offer","priceCurrency":"USD","price":"230","itemOffered":{"@type":"Service","name":"Meta Ads campaign management (Facebook and Instagram), monthly, any number of campaigns"}},{"@type":"Offer","priceCurrency":"USD","price":"230","itemOffered":{"@type":"Service","name":"Campaign and tracking setup"}},{"@type":"Offer","priceCurrency":"USD","price":"700","itemOffered":{"@type":"Service","name":"Full SEO strategy, monthly"}},{"@type":"Offer","priceCurrency":"USD","price":"520","itemOffered":{"@type":"Service","name":"Social media, 15 posts monthly"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://visience.ro/en/"},{"@type":"ListItem","position":2,"name":"Pricing","item":"https://visience.ro/en/pricing/"}]}]}1b:T15997,<style>
+1a:T932,{"@context":"https://schema.org","@graph":[{"@type":"OfferCatalog","@id":"https://visience.ro/en/pricing/#catalog","name":"Visience services and prices","inLanguage":"en","itemListElement":[{"@type":"Offer","priceCurrency":"USD","price":"600","itemOffered":{"@type":"Service","name":"Campaign landing page"}},{"@type":"Offer","priceCurrency":"USD","price":"870","itemOffered":{"@type":"Service","name":"Website Basic, up to 6 pages"}},{"@type":"Offer","priceCurrency":"USD","price":"1400","itemOffered":{"@type":"Service","name":"Website Standard, 10 pages with full on-page SEO"}},{"@type":"Offer","priceCurrency":"USD","price":"2900","itemOffered":{"@type":"Service","name":"Website Premium"}},{"@type":"Offer","priceCurrency":"USD","price":"1160","itemOffered":{"@type":"Service","name":"Online store Basic"}},{"@type":"Offer","priceCurrency":"USD","price":"2100","itemOffered":{"@type":"Service","name":"Online store Standard"}},{"@type":"Offer","priceCurrency":"USD","price":"4060","itemOffered":{"@type":"Service","name":"Online store Premium"}},{"@type":"Offer","priceCurrency":"USD","price":"600","itemOffered":{"@type":"Service","name":"Logo Basic"}},{"@type":"Offer","priceCurrency":"USD","price":"1400","itemOffered":{"@type":"Service","name":"Full visual identity"}},{"@type":"Offer","priceCurrency":"USD","price":"2900","itemOffered":{"@type":"Service","name":"Brand book with animated logo"}},{"@type":"Offer","priceCurrency":"USD","price":"230","itemOffered":{"@type":"Service","name":"Google Ads campaign management, monthly, any number of campaigns"}},{"@type":"Offer","priceCurrency":"USD","price":"230","itemOffered":{"@type":"Service","name":"Meta Ads campaign management (Facebook and Instagram), monthly, any number of campaigns"}},{"@type":"Offer","priceCurrency":"USD","price":"230","itemOffered":{"@type":"Service","name":"Campaign and tracking setup"}},{"@type":"Offer","priceCurrency":"USD","price":"700","itemOffered":{"@type":"Service","name":"Full SEO strategy, monthly"}},{"@type":"Offer","priceCurrency":"USD","price":"520","itemOffered":{"@type":"Service","name":"Social media, 15 posts monthly"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://visience.ro/en/"},{"@type":"ListItem","position":2,"name":"Pricing","item":"https://visience.ro/en/pricing/"}]}]}1b:T16b92,<style>
 .pr-hero {
   position: relative;
   padding: calc(var(--nav-h) + 90px) 0 80px;
@@ -1342,7 +1345,7 @@ f:T2292,<footer class="footer" role="contentinfo">
     <p class="pr-seo-intro rv rv-d2" style="margin-top:36px;text-align:center;font-size:14px">
       <strong>Website Advanced</strong> — priced on request, depending on how complex the project is. Additional costs: <strong>$15</strong> domain, <strong>$100 a year</strong> hosting.
     </p>
-
+    <p class="gar-nota">For 12 months after handover, we repair free of charge anything that does not work as delivered. If we are late through our own fault, we take 5% off the price per week, up to 20%. <a href="#garantii">See the conditions</a></p>
   </div>
 </section>
 
@@ -1420,7 +1423,7 @@ f:T2292,<footer class="footer" role="contentinfo">
     <p class="pr-seo-intro rv rv-d2" style="margin-top:36px;text-align:center;font-size:14px">
       <strong>Store Advanced</strong> — priced on request, depending on complexity. Adding products is agreed separately. Additional costs: <strong>$15</strong> domain + <strong>$100 a year</strong> hosting.
     </p>
-
+    <p class="gar-nota">For 12 months after handover, we repair free of charge anything that does not work as delivered. If we are late through our own fault, we take 5% off the price per week, up to 20%. <a href="#garantii">See the conditions</a></p>
   </div>
 </section>
 
@@ -1631,6 +1634,7 @@ f:T2292,<footer class="footer" role="contentinfo">
       </div>
 
     </div>
+    <p class="gar-nota">If you do not like any logo proposal in the first set, we make one more set free of charge, once. <a href="#garantii">See the conditions</a></p>
   </div>
 </section>
 
@@ -1752,6 +1756,7 @@ f:T2292,<footer class="footer" role="contentinfo">
       </div>
 
     </div>
+    <p class="gar-nota">If after six months of campaigns we have not reached the number of enquiries we agreed on, we work free for one more month, two at most. <a href="#garantii">See the conditions</a></p>
   </div>
 </section>
 
@@ -1835,6 +1840,7 @@ f:T2292,<footer class="footer" role="contentinfo">
       </div>
 
     </div>
+    <p class="gar-nota">If a post is missing from a month you paid for, we make it the following month and add one more free. <a href="#garantii">See the conditions</a></p>
   </div>
 </section>
 
@@ -2040,7 +2046,7 @@ f:T2292,<footer class="footer" role="contentinfo">
       DA 30–50 → $25–$60 · DA 50–70 → $60–$120 · DA 70+ → $120–$230.
       This sits on top of the article writing fee.
     </p>
-
+    <p class="gar-nota">If clicks from Google have not grown after six months of SEO strategy, we work one month free. <a href="#garantii">See the conditions</a></p>
   </div>
 </section>
 
@@ -2337,6 +2343,56 @@ f:T2292,<footer class="footer" role="contentinfo">
 </section>
 
 
+<section class="gar" id="garantii" aria-labelledby="gar-h">
+  <div class="wrap">
+    <h2 class="dd dd-md" id="gar-h">What we guarantee <span class="acc">for each service</span></h2>
+    <div class="gar__l">
+      <div class="gar__r">
+        <h3>Google and Meta ads</h3>
+        <div><p class="gar__p">If after six months of campaigns we have not reached the number of enquiries we agreed on, we manage the campaigns free for one more month. If we are still short after that, we work one more month free.</p><ul class="gar__c">
+          <li>It applies when we work together for at least six months. The minimum term is still 3 months.</li>
+          <li>We set the number of enquiries in writing after the first month, from the campaign data. We count forms, calls and messages.</li>
+          <li>You keep paying the ad budget, at least $600 a month, during the free months too.</li>
+          <li>You answer enquiries within one working day.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>SEO</h3>
+        <div><p class="gar__p">If clicks from Google have not grown after six months of SEO strategy, we work one month free.</p><ul class="gar__c">
+          <li>We compare the last 28 days in Google Search Console with the 28 days before we started.</li>
+          <li>We have access to the site and to Search Console throughout, and the technical recommendations go live on the site.</li>
+          <li>The exact position is decided by Google. What we track is growth in clicks.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>Websites and online stores</h3>
+        <div><p class="gar__p">For 12 months after handover, we repair free of charge anything that does not work as delivered. If we are late through our own fault, we take 5% off the price of the site for each week of delay, up to 20%.</p><ul class="gar__c">
+          <li>The handover date is the one in your quote and it runs from the day we have the deposit and all your materials.</li>
+          <li>Pages, forms, buttons and display on phone and desktop are covered and, for stores, the cart and payments too.</li>
+          <li>New copy, new features and repairs after changes made by someone else are paid separately.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>Logo and branding</h3>
+        <div><p class="gar__p">If you do not like any logo proposal in the first set, we make one more set free of charge, once.</p><ul class="gar__c">
+          <li>You tell us in writing what does not suit you, so the second set starts from your notes.</li>
+          <li>The second set has as many proposals as the first.</li>
+          <li>You keep all the revisions included in the price.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>Social media</h3>
+        <div><p class="gar__p">If a post is missing from a month you paid for, we make it the following month and add one more free.</p><ul class="gar__c">
+          <li>We count the posts in the monthly plan you approved.</li>
+          <li>Posts delayed because we are waiting for your approval or materials move to the following month, without an extra post.</li>
+        </ul></div>
+      </div>
+    </div>
+    <p class="gar__t">The full conditions are in our <a href="/en/terms/#garantii">Terms &amp; conditions</a>.</p>
+  </div>
+</section>
+
+
 <section class="pr-final" id="contact" aria-labelledby="final-h2">
 
   <div class="line-bg" aria-hidden="true">
@@ -2434,7 +2490,7 @@ f:T2292,<footer class="footer" role="contentinfo">
 1d:[]
 8:"$W1d"
 9:["$","$1","h",{"children":[null,["$","$L1e",null,{"children":"$L1f"}],["$","div",null,{"hidden":true,"children":["$","$L20",null,{"children":["$","$21",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qrhqmk2kj_qw.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3d-hozvqk_jgn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 23:I[27961,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 24:I[11015,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"default"]
 25:I[97367,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]

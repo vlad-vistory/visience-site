@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 5:I[97367,["/_next/static/chunks/1nkb4arw-z71x.js","/_next/static/chunks/24ag4weogx3og.js"],"OutletBoundary"]
 6:"$Sreact.suspense"
-2:T932,{"@context":"https://schema.org","@graph":[{"@type":"OfferCatalog","@id":"https://visience.ro/en/pricing/#catalog","name":"Visience services and prices","inLanguage":"en","itemListElement":[{"@type":"Offer","priceCurrency":"USD","price":"600","itemOffered":{"@type":"Service","name":"Campaign landing page"}},{"@type":"Offer","priceCurrency":"USD","price":"870","itemOffered":{"@type":"Service","name":"Website Basic, up to 6 pages"}},{"@type":"Offer","priceCurrency":"USD","price":"1400","itemOffered":{"@type":"Service","name":"Website Standard, 10 pages with full on-page SEO"}},{"@type":"Offer","priceCurrency":"USD","price":"2900","itemOffered":{"@type":"Service","name":"Website Premium"}},{"@type":"Offer","priceCurrency":"USD","price":"1160","itemOffered":{"@type":"Service","name":"Online store Basic"}},{"@type":"Offer","priceCurrency":"USD","price":"2100","itemOffered":{"@type":"Service","name":"Online store Standard"}},{"@type":"Offer","priceCurrency":"USD","price":"4060","itemOffered":{"@type":"Service","name":"Online store Premium"}},{"@type":"Offer","priceCurrency":"USD","price":"600","itemOffered":{"@type":"Service","name":"Logo Basic"}},{"@type":"Offer","priceCurrency":"USD","price":"1400","itemOffered":{"@type":"Service","name":"Full visual identity"}},{"@type":"Offer","priceCurrency":"USD","price":"2900","itemOffered":{"@type":"Service","name":"Brand book with animated logo"}},{"@type":"Offer","priceCurrency":"USD","price":"230","itemOffered":{"@type":"Service","name":"Google Ads campaign management, monthly, any number of campaigns"}},{"@type":"Offer","priceCurrency":"USD","price":"230","itemOffered":{"@type":"Service","name":"Meta Ads campaign management (Facebook and Instagram), monthly, any number of campaigns"}},{"@type":"Offer","priceCurrency":"USD","price":"230","itemOffered":{"@type":"Service","name":"Campaign and tracking setup"}},{"@type":"Offer","priceCurrency":"USD","price":"700","itemOffered":{"@type":"Service","name":"Full SEO strategy, monthly"}},{"@type":"Offer","priceCurrency":"USD","price":"520","itemOffered":{"@type":"Service","name":"Social media, 15 posts monthly"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://visience.ro/en/"},{"@type":"ListItem","position":2,"name":"Pricing","item":"https://visience.ro/en/pricing/"}]}]}3:T15997,<style>
+2:T932,{"@context":"https://schema.org","@graph":[{"@type":"OfferCatalog","@id":"https://visience.ro/en/pricing/#catalog","name":"Visience services and prices","inLanguage":"en","itemListElement":[{"@type":"Offer","priceCurrency":"USD","price":"600","itemOffered":{"@type":"Service","name":"Campaign landing page"}},{"@type":"Offer","priceCurrency":"USD","price":"870","itemOffered":{"@type":"Service","name":"Website Basic, up to 6 pages"}},{"@type":"Offer","priceCurrency":"USD","price":"1400","itemOffered":{"@type":"Service","name":"Website Standard, 10 pages with full on-page SEO"}},{"@type":"Offer","priceCurrency":"USD","price":"2900","itemOffered":{"@type":"Service","name":"Website Premium"}},{"@type":"Offer","priceCurrency":"USD","price":"1160","itemOffered":{"@type":"Service","name":"Online store Basic"}},{"@type":"Offer","priceCurrency":"USD","price":"2100","itemOffered":{"@type":"Service","name":"Online store Standard"}},{"@type":"Offer","priceCurrency":"USD","price":"4060","itemOffered":{"@type":"Service","name":"Online store Premium"}},{"@type":"Offer","priceCurrency":"USD","price":"600","itemOffered":{"@type":"Service","name":"Logo Basic"}},{"@type":"Offer","priceCurrency":"USD","price":"1400","itemOffered":{"@type":"Service","name":"Full visual identity"}},{"@type":"Offer","priceCurrency":"USD","price":"2900","itemOffered":{"@type":"Service","name":"Brand book with animated logo"}},{"@type":"Offer","priceCurrency":"USD","price":"230","itemOffered":{"@type":"Service","name":"Google Ads campaign management, monthly, any number of campaigns"}},{"@type":"Offer","priceCurrency":"USD","price":"230","itemOffered":{"@type":"Service","name":"Meta Ads campaign management (Facebook and Instagram), monthly, any number of campaigns"}},{"@type":"Offer","priceCurrency":"USD","price":"230","itemOffered":{"@type":"Service","name":"Campaign and tracking setup"}},{"@type":"Offer","priceCurrency":"USD","price":"700","itemOffered":{"@type":"Service","name":"Full SEO strategy, monthly"}},{"@type":"Offer","priceCurrency":"USD","price":"520","itemOffered":{"@type":"Service","name":"Social media, 15 posts monthly"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://visience.ro/en/"},{"@type":"ListItem","position":2,"name":"Pricing","item":"https://visience.ro/en/pricing/"}]}]}3:T16b92,<style>
 .pr-hero {
   position: relative;
   padding: calc(var(--nav-h) + 90px) 0 80px;
@@ -651,7 +651,7 @@
     <p class="pr-seo-intro rv rv-d2" style="margin-top:36px;text-align:center;font-size:14px">
       <strong>Website Advanced</strong> — priced on request, depending on how complex the project is. Additional costs: <strong>$15</strong> domain, <strong>$100 a year</strong> hosting.
     </p>
-
+    <p class="gar-nota">For 12 months after handover, we repair free of charge anything that does not work as delivered. If we are late through our own fault, we take 5% off the price per week, up to 20%. <a href="#garantii">See the conditions</a></p>
   </div>
 </section>
 
@@ -729,7 +729,7 @@
     <p class="pr-seo-intro rv rv-d2" style="margin-top:36px;text-align:center;font-size:14px">
       <strong>Store Advanced</strong> — priced on request, depending on complexity. Adding products is agreed separately. Additional costs: <strong>$15</strong> domain + <strong>$100 a year</strong> hosting.
     </p>
-
+    <p class="gar-nota">For 12 months after handover, we repair free of charge anything that does not work as delivered. If we are late through our own fault, we take 5% off the price per week, up to 20%. <a href="#garantii">See the conditions</a></p>
   </div>
 </section>
 
@@ -940,6 +940,7 @@
       </div>
 
     </div>
+    <p class="gar-nota">If you do not like any logo proposal in the first set, we make one more set free of charge, once. <a href="#garantii">See the conditions</a></p>
   </div>
 </section>
 
@@ -1061,6 +1062,7 @@
       </div>
 
     </div>
+    <p class="gar-nota">If after six months of campaigns we have not reached the number of enquiries we agreed on, we work free for one more month, two at most. <a href="#garantii">See the conditions</a></p>
   </div>
 </section>
 
@@ -1144,6 +1146,7 @@
       </div>
 
     </div>
+    <p class="gar-nota">If a post is missing from a month you paid for, we make it the following month and add one more free. <a href="#garantii">See the conditions</a></p>
   </div>
 </section>
 
@@ -1349,7 +1352,7 @@
       DA 30–50 → $25–$60 · DA 50–70 → $60–$120 · DA 70+ → $120–$230.
       This sits on top of the article writing fee.
     </p>
-
+    <p class="gar-nota">If clicks from Google have not grown after six months of SEO strategy, we work one month free. <a href="#garantii">See the conditions</a></p>
   </div>
 </section>
 
@@ -1646,6 +1649,56 @@
 </section>
 
 
+<section class="gar" id="garantii" aria-labelledby="gar-h">
+  <div class="wrap">
+    <h2 class="dd dd-md" id="gar-h">What we guarantee <span class="acc">for each service</span></h2>
+    <div class="gar__l">
+      <div class="gar__r">
+        <h3>Google and Meta ads</h3>
+        <div><p class="gar__p">If after six months of campaigns we have not reached the number of enquiries we agreed on, we manage the campaigns free for one more month. If we are still short after that, we work one more month free.</p><ul class="gar__c">
+          <li>It applies when we work together for at least six months. The minimum term is still 3 months.</li>
+          <li>We set the number of enquiries in writing after the first month, from the campaign data. We count forms, calls and messages.</li>
+          <li>You keep paying the ad budget, at least $600 a month, during the free months too.</li>
+          <li>You answer enquiries within one working day.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>SEO</h3>
+        <div><p class="gar__p">If clicks from Google have not grown after six months of SEO strategy, we work one month free.</p><ul class="gar__c">
+          <li>We compare the last 28 days in Google Search Console with the 28 days before we started.</li>
+          <li>We have access to the site and to Search Console throughout, and the technical recommendations go live on the site.</li>
+          <li>The exact position is decided by Google. What we track is growth in clicks.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>Websites and online stores</h3>
+        <div><p class="gar__p">For 12 months after handover, we repair free of charge anything that does not work as delivered. If we are late through our own fault, we take 5% off the price of the site for each week of delay, up to 20%.</p><ul class="gar__c">
+          <li>The handover date is the one in your quote and it runs from the day we have the deposit and all your materials.</li>
+          <li>Pages, forms, buttons and display on phone and desktop are covered and, for stores, the cart and payments too.</li>
+          <li>New copy, new features and repairs after changes made by someone else are paid separately.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>Logo and branding</h3>
+        <div><p class="gar__p">If you do not like any logo proposal in the first set, we make one more set free of charge, once.</p><ul class="gar__c">
+          <li>You tell us in writing what does not suit you, so the second set starts from your notes.</li>
+          <li>The second set has as many proposals as the first.</li>
+          <li>You keep all the revisions included in the price.</li>
+        </ul></div>
+      </div>
+      <div class="gar__r">
+        <h3>Social media</h3>
+        <div><p class="gar__p">If a post is missing from a month you paid for, we make it the following month and add one more free.</p><ul class="gar__c">
+          <li>We count the posts in the monthly plan you approved.</li>
+          <li>Posts delayed because we are waiting for your approval or materials move to the following month, without an extra post.</li>
+        </ul></div>
+      </div>
+    </div>
+    <p class="gar__t">The full conditions are in our <a href="/en/terms/#garantii">Terms &amp; conditions</a>.</p>
+  </div>
+</section>
+
+
 <section class="pr-final" id="contact" aria-labelledby="final-h2">
 
   <div class="line-bg" aria-hidden="true">
@@ -1739,6 +1792,6 @@
   </div>
 </section>
 </main>
-0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]],null,"$L4"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"lD_GuJhxJ9kJTJ1VFO6v-"}
+0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}]],null,"$L4"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Zi7Ezm7Lb19TqQrYlStBo"}
 4:["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]
 7:null
